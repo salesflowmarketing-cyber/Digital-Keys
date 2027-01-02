@@ -5,9 +5,11 @@ import android.content.Intent
 import android.os.CancellationSignal
 import android.service.autofill.AutofillService
 import android.service.autofill.Dataset
+import android.service.autofill.FillCallback
 import android.service.autofill.FillRequest
 import android.service.autofill.FillResponse
 import android.service.autofill.SaveRequest
+import android.service.autofill.SaveCallback
 import android.app.assist.AssistStructure
 import android.view.autofill.AutofillId
 import android.widget.RemoteViews
@@ -49,7 +51,7 @@ class VaultAutofillService : AutofillService() {
     override fun onFillRequest(
         request: FillRequest,
         cancellationSignal: CancellationSignal,
-        callback: AutofillService.FillCallback,
+        callback: FillCallback,
     ) {
         try {
             val contexts = request.fillContexts ?: emptyList()
@@ -88,7 +90,7 @@ class VaultAutofillService : AutofillService() {
         }
     }
 
-    override fun onSaveRequest(request: SaveRequest, callback: AutofillService.SaveCallback) {
+    override fun onSaveRequest(request: SaveRequest, callback: SaveCallback) {
         // Saving a credential from an autofill prompt would be a silent
         // write. New credentials enter through `dk add`, deliberately.
         callback.onFailure("Digital Keys does not save credentials from autofill prompts")
