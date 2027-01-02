@@ -1,1 +1,491 @@
-IiIiCmRpZ2l0YWxfa2V5cy52YXVsdCAtIHRoZSBlbmNyeXB0ZWQgc3RvcmUuCgpUd28gaWRlYXMgZHJpdmUgdGhpcyBmaWxlLgoKMS4gVGhlIHZhdWx0IGlzIFNFQUxFRCBieSBkZWZhdWx0LiBDcmVhdGluZyBhbiBvYmplY3QgZG9lcyBub3QgZGVjcnlwdAogICBhbnl0aGluZy4gWW91IG11c3QgY2FsbCBgdW5sb2NrKHBhc3NwaHJhc2UpYCBhbmQgaXQgaGFuZHMgYmFjayBhbiAqb3BlbioKICAgaGFuZGxlOyB0aGF0IGhhbmRsZSBpcyBhIGNvbnRleHQgbWFuYWdlciBhbmQgaXQgc2VhbHMgaXRzZWxmIG9uIGV4aXQsIG5vCiAgIG1hdHRlciBob3cgeW91IGxlYXZlLiBUaGVyZSBpcyBubyAidW5sb2NrZWQgdmF1bHQiIHZhcmlhYmxlIHRoYXQgb3V0bGl2ZXMgYQogICBmdW5jdGlvbiBjYWxsIGJ5IGFjY2lkZW50LCBhbmQgbm8gYHNlc3Npb25fdGltZW91dGAga25vYi4gVGhhdCB3YXMgYW4KICAgZXhwbGljaXQgcHJvZHVjdCBkZWNpc2lvbjogb25lIGF1dGhlbnRpY2F0aW9uLCBvbmUgY3JlZGVudGlhbCwgc2VhbGVkIGFnYWluLgoKMi4gQSBmYWlsZWQgdW5sb2NrIHRlbGxzIHlvdSBub3RoaW5nLiBUaGUgb25seSB0aGluZyBhbiBhdHRhY2tlciBsZWFybnMgZnJvbSBhCiAgIHdyb25nIHBhc3NwaHJhc2UgaXMgdGhhdCBhIGd1ZXNzIHdhcyB3cm9uZywgc2FtZSBhcyBhIGNvcnJlY3Qgb25lIHdvdWxkIGhhdmUKICAgYmVlbi4gVW5sb2NrIGNvc3QgaXMgcmVhbCBBcmdvbjJpZCB3b3JrIGVpdGhlciB3YXksIGFuZCB0aGUgdmVyaWZpY2F0aW9uIHRhZwogICBpcyBjaGVja2VkIGJlZm9yZSBhbnkgcmVjb3JkIGlzIHRvdWNoZWQuCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IGNvbnRleHRsaWIKaW1wb3J0IG9zCmltcG9ydCB0ZW1wZmlsZQppbXBvcnQgdGhyZWFkaW5nCmltcG9ydCB1dWlkCmZyb20gZGF0YWNsYXNzZXMgaW1wb3J0IGRhdGFjbGFzcwpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZSwgdGltZXpvbmUKZnJvbSB0eXBpbmcgaW1wb3J0IEl0ZXJhdG9yCgpmcm9tIC5jcnlwdG8gaW1wb3J0ICgKICAgIElORk9fVkFVTFRfREFUQSwKICAgIEtkZlBhcmFtcywKICAgIFVuc3VwcG9ydGVkVmF1bHQsCiAgICBWYXVsdENvcnJ1cHQsCiAgICBiNjRkLAogICAgYjY0ZSwKICAgIGRlY3J5cHQsCiAgICBkZXJpdmVfc3Via2V5LAogICAgZW5jcnlwdCwKICAgIHJhbmRvbV9ieXRlcywKICAgIFNBTFRfTEVOLAogICAgc3RyZXRjaCwKKQpmcm9tIC5yZWNvcmRzIGltcG9ydCBDYXRlZ29yeSwgUHJvdmlkZXIsIFJlY29yZCwgU2VjcmV0S2luZAoKRk9STUFUX1ZFUlNJT04gPSAxCkZJTEVfTU9ERSA9IDBvNjAwCkRJUl9NT0RFID0gMG83MDAKClZBVUxUX0FBRF9QUkVGSVggPSBiImRpZ2l0YWwta2V5cy92MS92YXVsdCIKCgpkZWYgX3V0Y25vdygpIC0+IHN0cjoKICAgIHJldHVybiBkYXRldGltZS5ub3codGltZXpvbmUudXRjKS5zdHJmdGltZSgiJVktJW0tJWRUJUg6JU06JVNaIikKCgpjbGFzcyBWYXVsdFNlYWxlZChFeGNlcHRpb24pOgogICAgIiIiUmFpc2VkIHdoZW4gc29tZXRoaW5nIHRyaWVzIHRvIHJlYWQgYSByZWNvcmQgd2hpbGUgc2VhbGVkLiIiIgoKCmNsYXNzIFZhdWx0TG9ja2VkKEV4Y2VwdGlvbik6CiAgICAiIiJSYWlzZWQgd2hlbiBhIGNhbGxlciB1c2VzIGEgaGFuZGxlIGFmdGVyIGl0cyBjb250ZXh0IG1hbmFnZXIgZXhpdGVkLiIiIgoKCkBkYXRhY2xhc3MKY2xhc3MgVmF1bHRGaWxlOgogICAgIiIiVGhlIG9uLWRpc2sgZG9jdW1lbnQuIEV2ZXJ5dGhpbmcgaGVyZSBpcyBzYWZlIHRvIGxvb2sgYXQuIiIiCgogICAgdmVyc2lvbjogaW50CiAgICBrZGY6IGRpY3QKICAgIHNhbHQ6IHN0cgogICAgIyBFYWNoIHNsb3QgaXMgZW5jcnlwdGVkIHVuZGVyIGEgZGlzdGluY3Qgbm9uY2UuIEJvdGggaG9sZCBBRVMtR0NNIG91dHB1dC4KICAgIGRhdGFfbm9uY2U6IHN0cgogICAgZGF0YV9jdDogc3RyCiAgICBjaGVja19ub25jZTogc3RyCiAgICBjaGVja19jdDogc3RyCiAgICBnZW5lcmF0aW9uOiBpbnQKCiAgICBkZWYgdG9fanNvbihzZWxmKSAtPiBzdHI6CiAgICAgICAgaW1wb3J0IGpzb24KCiAgICAgICAgcmV0dXJuIGpzb24uZHVtcHMoCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICJmb3JtYXQiOiAiZGlnaXRhbC1rZXlzIiwKICAgICAgICAgICAgICAgICJ2ZXJzaW9uIjogc2VsZi52ZXJzaW9uLAogICAgICAgICAgICAgICAgImtkZiI6IHNlbGYua2RmLAogICAgICAgICAgICAgICAgInNhbHQiOiBzZWxmLnNhbHQsCiAgICAgICAgICAgICAgICAiZ2VuZXJhdGlvbiI6IHNlbGYuZ2VuZXJhdGlvbiwKICAgICAgICAgICAgICAgICJzbG90cyI6IHsKICAgICAgICAgICAgICAgICAgICAiZGF0YSI6IHsibm9uY2UiOiBzZWxmLmRhdGFfbm9uY2UsICJjdCI6IHNlbGYuZGF0YV9jdH0sCiAgICAgICAgICAgICAgICAgICAgImNoZWNrIjogeyJub25jZSI6IHNlbGYuY2hlY2tfbm9uY2UsICJjdCI6IHNlbGYuY2hlY2tfY3R9LAogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgfSwKICAgICAgICAgICAgaW5kZW50PTIsCiAgICAgICAgICAgIHNvcnRfa2V5cz1UcnVlLAogICAgICAgICkKCiAgICBAY2xhc3NtZXRob2QKICAgIGRlZiBmcm9tX2pzb24oY2xzLCB0ZXh0OiBzdHIpIC0+ICJWYXVsdEZpbGUiOgogICAgICAgIGltcG9ydCBqc29uCgogICAgICAgIHRyeToKICAgICAgICAgICAgZCA9IGpzb24ubG9hZHModGV4dCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICAgICAgcmFpc2UgVmF1bHRDb3JydXB0KCJ2YXVsdCBmaWxlIGlzIG5vdCB2YWxpZCBKU09OIikgZnJvbSBleGMKICAgICAgICBpZiBkLmdldCgiZm9ybWF0IikgaW4gKCJoaWdobGluZS12YXVsdCIsICJobHYtdmF1bHQiKToKICAgICAgICAgICAgcmFpc2UgVW5zdXBwb3J0ZWRWYXVsdCgKICAgICAgICAgICAgICAgICJ0aGlzIHZhdWx0IHdhcyB3cml0dGVuIGJ5IEhpZ2hsaW5lIFZhdWx0IDEueC4gRGlnaXRhbCBLZXlzIDIuMCBjaGFuZ2VkICIKICAgICAgICAgICAgICAgICJ0aGUga2V5LWRlcml2YXRpb24gbGFiZWxzLCBzbyB0aGUgb2xkIGZpbGUgY2Fubm90IGJlIG9wZW5lZC4gQ3JlYXRlIGEgIgogICAgICAgICAgICAgICAgIm5ldyB2YXVsdCBhbmQgcmUtYWRkIHlvdXIgY3JlZGVudGlhbHMuIgogICAgICAgICAgICApCiAgICAgICAgaWYgZC5nZXQoImZvcm1hdCIpICE9ICJkaWdpdGFsLWtleXMiOgogICAgICAgICAgICByYWlzZSBWYXVsdENvcnJ1cHQoIm5vdCBhIGRpZ2l0YWwta2V5cyB2YXVsdCBmaWxlIikKICAgICAgICB2ZXJzaW9uID0gZC5nZXQoInZlcnNpb24iKQogICAgICAgIGlmIG5vdCBpc2luc3RhbmNlKHZlcnNpb24sIGludCk6CiAgICAgICAgICAgIHJhaXNlIFZhdWx0Q29ycnVwdCgibWlzc2luZyBvciBpbnZhbGlkIHZlcnNpb24iKQogICAgICAgIGlmIHZlcnNpb24gPiBGT1JNQVRfVkVSU0lPTjoKICAgICAgICAgICAgcmFpc2UgVW5zdXBwb3J0ZWRWYXVsdCgKICAgICAgICAgICAgICAgIGYidmF1bHQgaXMgdmVyc2lvbiB7dmVyc2lvbn0sIHRoaXMgYnVpbGQgdW5kZXJzdGFuZHMge0ZPUk1BVF9WRVJTSU9OfSIKICAgICAgICAgICAgKQogICAgICAgIHRyeToKICAgICAgICAgICAgc2xvdHMgPSBkWyJzbG90cyJdCiAgICAgICAgICAgIHJldHVybiBjbHMoCiAgICAgICAgICAgICAgICB2ZXJzaW9uPXZlcnNpb24sCiAgICAgICAgICAgICAgICBrZGY9ZFsia2RmIl0sCiAgICAgICAgICAgICAgICBzYWx0PWRbInNhbHQiXSwKICAgICAgICAgICAgICAgIGdlbmVyYXRpb249aW50KGQuZ2V0KCJnZW5lcmF0aW9uIiwgMCkpLAogICAgICAgICAgICAgICAgZGF0YV9ub25jZT1zbG90c1siZGF0YSJdWyJub25jZSJdLAogICAgICAgICAgICAgICAgZGF0YV9jdD1zbG90c1siZGF0YSJdWyJjdCJdLAogICAgICAgICAgICAgICAgY2hlY2tfbm9uY2U9c2xvdHNbImNoZWNrIl1bIm5vbmNlIl0sCiAgICAgICAgICAgICAgICBjaGVja19jdD1zbG90c1siY2hlY2siXVsiY3QiXSwKICAgICAgICAgICAgKQogICAgICAgIGV4Y2VwdCBLZXlFcnJvciBhcyBleGM6CiAgICAgICAgICAgIHJhaXNlIFZhdWx0Q29ycnVwdChmInZhdWx0IGlzIG1pc3Npbmcgc2xvdCB7ZXhjfSIpIGZyb20gZXhjCgoKZGVmIF9hdG9taWNfd3JpdGUocGF0aDogc3RyLCB0ZXh0OiBzdHIpIC0+IE5vbmU6CiAgICAiIiIKICAgIFdyaXRlIHZpYSB0ZW1wIGZpbGUgKyBmc3luYyArIHJlbmFtZSBzbyBhIGNyYXNoIGNhbiBuZXZlciBsZWF2ZSBhCiAgICBoYWxmLXdyaXR0ZW4gdmF1bHQgYmVoaW5kLiBUaGUgb2xkIGZpbGUgaXMgc3RpbGwgaW50YWN0IHVudGlsIHRoZSByZW5hbWUKICAgIGxhbmRzLgogICAgIiIiCiAgICBkaXJlY3RvcnkgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKHBhdGgpKSBvciAiLiIKICAgIG9zLm1ha2VkaXJzKGRpcmVjdG9yeSwgZXhpc3Rfb2s9VHJ1ZSkKICAgIGZkLCB0bXAgPSB0ZW1wZmlsZS5ta3N0ZW1wKGRpcj1kaXJlY3RvcnksIHByZWZpeD0iLmRpZ2l0YWwta2V5cy0iLCBzdWZmaXg9Ii50bXAiKQogICAgdHJ5OgogICAgICAgICMgb3MuZmNobW9kIGRvZXMgbm90IGV4aXN0IG9uIFdpbmRvd3M7IHJlc3RyaWN0IGFmdGVyIGNsb3NlIHRoZXJlIGluc3RlYWQuCiAgICAgICAgaWYgaGFzYXR0cihvcywgImZjaG1vZCIpOgogICAgICAgICAgICBvcy5mY2htb2QoZmQsIEZJTEVfTU9ERSkKICAgICAgICB3aXRoIG9zLmZkb3BlbihmZCwgInciLCBlbmNvZGluZz0idXRmLTgiKSBhcyBmaDoKICAgICAgICAgICAgZmgud3JpdGUodGV4dCkKICAgICAgICAgICAgZmguZmx1c2goKQogICAgICAgICAgICBvcy5mc3luYyhmaC5maWxlbm8oKSkKICAgICAgICBpZiBub3QgaGFzYXR0cihvcywgImZjaG1vZCIpOgogICAgICAgICAgICBvcy5jaG1vZCh0bXAsIEZJTEVfTU9ERSkgICMgV2luZG93czogYmVzdCBlZmZvcnQsIG9ubHkgY2xlYXJzIHJlYWQtb25seQogICAgICAgIG9zLnJlcGxhY2UodG1wLCBwYXRoKQogICAgICAgICMgZnN5bmMgdGhlIGRpcmVjdG9yeSB0b28sIHNvIHRoZSByZW5hbWUgaXRzZWxmIGlzIGR1cmFibGUuCiAgICAgICAgZGlyX2ZkID0gb3Mub3BlbihkaXJlY3RvcnksIG9zLk9fUkRPTkxZKQogICAgICAgIHRyeToKICAgICAgICAgICAgb3MuZnN5bmMoZGlyX2ZkKQogICAgICAgIGZpbmFsbHk6CiAgICAgICAgICAgIG9zLmNsb3NlKGRpcl9mZCkKICAgIGV4Y2VwdCBCYXNlRXhjZXB0aW9uOgogICAgICAgIHdpdGggY29udGV4dGxpYi5zdXBwcmVzcyhPU0Vycm9yKToKICAgICAgICAgICAgb3MudW5saW5rKHRtcCkKICAgICAgICByYWlzZQoKCmNsYXNzIF9PcGVuVmF1bHQ6CiAgICAiIiIKICAgIEEgZGVjcnlwdGVkIHZhdWx0IHRoYXQgZXhpc3RzIG9ubHkgaW5zaWRlIGEgYHdpdGhgIGJsb2NrLgoKICAgIEhvbGRzIHRoZSBkYXRhIHN1YmtleSwgbm90IHRoZSBwYXNzcGhyYXNlLiBXaGVuIHRoZSBibG9jayBleGl0cywgdGhlCiAgICBhdHRyaWJ1dGUgaXMgb3ZlcndyaXR0ZW4gd2l0aCBOb25lIHNvIGEgbGF0ZXIgYXR0cmlidXRlIGFjY2VzcyByYWlzZXMKICAgIGluc3RlYWQgb2Ygc2lsZW50bHkgcmV0dXJuaW5nIHBsYWludGV4dC4KICAgICIiIgoKICAgIF9fc2xvdHNfXyA9ICgiX3BhcmVudCIsICJfZGF0YV9rZXkiLCAiX2RvY3MiLCAiX3Byb3ZpZGVycyIsICJfZ2VuZXJhdGlvbiIpCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIHBhcmVudDogIlZhdWx0IiwgZGF0YV9rZXk6IGJ5dGVzLCBkb2NzOiBkaWN0LCBwcm92aWRlcnM6IGxpc3QsIGdlbmVyYXRpb246IGludCk6CiAgICAgICAgc2VsZi5fcGFyZW50ID0gcGFyZW50CiAgICAgICAgc2VsZi5fZGF0YV9rZXkgPSBkYXRhX2tleQogICAgICAgIHNlbGYuX2RvY3MgPSBkb2NzCiAgICAgICAgc2VsZi5fcHJvdmlkZXJzID0gcHJvdmlkZXJzCiAgICAgICAgc2VsZi5fZ2VuZXJhdGlvbiA9IGdlbmVyYXRpb24KCiAgICAjIC0tIGxpZmVjeWNsZSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIGRlZiBzZWFsKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgc2VsZi5fZGF0YV9rZXkgPSBOb25lICAjIHR5cGU6IGlnbm9yZVthc3NpZ25tZW50XQogICAgICAgIHNlbGYuX2RvY3MgPSBOb25lICAjIHR5cGU6IGlnbm9yZVthc3NpZ25tZW50XQogICAgICAgIHNlbGYuX3Byb3ZpZGVycyA9IE5vbmUgICMgdHlwZTogaWdub3JlW2Fzc2lnbm1lbnRdCgogICAgZGVmIF9rZXkoc2VsZikgLT4gYnl0ZXM6CiAgICAgICAgaWYgc2VsZi5fZGF0YV9rZXkgaXMgTm9uZToKICAgICAgICAgICAgcmFpc2UgVmF1bHRMb2NrZWQoInRoaXMgdmF1bHQgaGFuZGxlIGhhcyBiZWVuIHNlYWxlZCIpCiAgICAgICAgcmV0dXJuIHNlbGYuX2RhdGFfa2V5CgogICAgIyAtLSByZWFkaW5nIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCiAgICBkZWYgcmVjb3JkcyhzZWxmKSAtPiBsaXN0W1JlY29yZF06CiAgICAgICAga2V5ID0gc2VsZi5fa2V5KCkKICAgICAgICBvdXQ6IGxpc3RbUmVjb3JkXSA9IFtdCiAgICAgICAgZm9yIHJpZCwgZW50cnkgaW4gc2VsZi5fZG9jcy5nZXQoInJlY29yZHMiLCB7fSkuaXRlbXMoKToKICAgICAgICAgICAgcGxhaW4gPSBkZWNyeXB0KGtleSwgYjY0ZChlbnRyeVsiY3QiXSksIGI2NGQoZW50cnlbIm5vbmNlIl0pLCBfcmVjb3JkX2FhZChyaWQpKQogICAgICAgICAgICBpbXBvcnQganNvbgoKICAgICAgICAgICAgcmF3ID0ganNvbi5sb2FkcyhwbGFpbi5kZWNvZGUoInV0Zi04IikpCiAgICAgICAgICAgIG91dC5hcHBlbmQoCiAgICAgICAgICAgICAgICBSZWNvcmQoCiAgICAgICAgICAgICAgICAgICAgaWQ9cmlkLAogICAgICAgICAgICAgICAgICAgIGNhdGVnb3J5PUNhdGVnb3J5KHJhd1siY2F0ZWdvcnkiXSksCiAgICAgICAgICAgICAgICAgICAga2luZD1TZWNyZXRLaW5kKHJhd1sia2luZCJdKSwKICAgICAgICAgICAgICAgICAgICBsYWJlbD1yYXcuZ2V0KCJsYWJlbCIsICIiKSwKICAgICAgICAgICAgICAgICAgICBzZWNyZXQ9cmF3LmdldCgic2VjcmV0IiwgIiIpLAogICAgICAgICAgICAgICAgICAgIHVzZXJuYW1lPXJhdy5nZXQoInVzZXJuYW1lIiwgIiIpLAogICAgICAgICAgICAgICAgICAgIHByb3ZpZGVyX2lkPXJhdy5nZXQoInByb3ZpZGVyX2lkIiksCiAgICAgICAgICAgICAgICAgICAgbm90ZXM9cmF3LmdldCgibm90ZXMiLCAiIiksCiAgICAgICAgICAgICAgICAgICAgdXJsPXJhdy5nZXQoInVybCIsICIiKSwKICAgICAgICAgICAgICAgICAgICBjcmVhdGVkX2F0PXJhdy5nZXQoImNyZWF0ZWRfYXQiLCAiIiksCiAgICAgICAgICAgICAgICAgICAgdXBkYXRlZF9hdD1yYXcuZ2V0KCJ1cGRhdGVkX2F0IiwgIiIpLAogICAgICAgICAgICAgICAgICAgIGFnZW50X2NhcGFibGU9Ym9vbChyYXcuZ2V0KCJhZ2VudF9jYXBhYmxlIiwgVHJ1ZSkpLAogICAgICAgICAgICAgICAgICAgIGZhdm91cml0ZT1ib29sKHJhdy5nZXQoImZhdm91cml0ZSIsIEZhbHNlKSksCiAgICAgICAgICAgICAgICAgICAgIyBBYnNlbnQgaW4gZXZlcnkgcmVjb3JkIHdyaXR0ZW4gYmVmb3JlIHRoaXMgZmllbGQgZXhpc3RlZC4KICAgICAgICAgICAgICAgICAgICAjIERlZmF1bHQgaXMgYW4gZW1wdHkgbGlzdCA9IG5vdGhpbmcgcHJlLWFwcHJvdmVkLCB3aGljaCBpcwogICAgICAgICAgICAgICAgICAgICMgdGhlIHNhZmUgYmVoYXZpb3VyOiB0aGUgZmlyc3QgZmlsbCBmb3IgZWFjaCByZWNvcmQgYXNrcy4KICAgICAgICAgICAgICAgICAgICBhbGxvd2VkX29yaWdpbnM9bGlzdChyYXcuZ2V0KCJhbGxvd2VkX29yaWdpbnMiKSBvciBbXSksCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICBvdXQuc29ydChrZXk9bGFtYmRhIHI6IChub3Qgci5mYXZvdXJpdGUsIHIubGFiZWwubG93ZXIoKSkpCiAgICAgICAgcmV0dXJuIG91dAoKICAgIGRlZiBnZXQoc2VsZiwgcmVjb3JkX2lkOiBzdHIpIC0+IFJlY29yZDoKICAgICAgICBmb3IgciBpbiBzZWxmLnJlY29yZHMoKToKICAgICAgICAgICAgaWYgci5pZCA9PSByZWNvcmRfaWQ6CiAgICAgICAgICAgICAgICByZXR1cm4gcgogICAgICAgIHJhaXNlIEtleUVycm9yKGYibm8gcmVjb3JkIHdpdGggaWQge3JlY29yZF9pZCFyfSIpCgogICAgZGVmIHByb3ZpZGVycyhzZWxmKSAtPiBsaXN0W1Byb3ZpZGVyXToKICAgICAgICBzZWxmLl9rZXkoKQogICAgICAgIHJldHVybiBsaXN0KHNlbGYuX3Byb3ZpZGVycykKCiAgICBkZWYgcHJvdmlkZXIoc2VsZiwgcHJvdmlkZXJfaWQ6IHN0cikgLT4gUHJvdmlkZXI6CiAgICAgICAgZm9yIHAgaW4gc2VsZi5fcHJvdmlkZXJzOgogICAgICAgICAgICBpZiBwLmlkID09IHByb3ZpZGVyX2lkOgogICAgICAgICAgICAgICAgcmV0dXJuIHAKICAgICAgICByYWlzZSBLZXlFcnJvcihmIm5vIHByb3ZpZGVyIHdpdGggaWQge3Byb3ZpZGVyX2lkIXJ9IikKCiAgICAjIC0tIHdyaXRpbmcgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIGRlZiBwdXQoc2VsZiwgcmVjb3JkOiBSZWNvcmQpIC0+IFJlY29yZDoKICAgICAgICBrZXkgPSBzZWxmLl9rZXkoKQogICAgICAgIGlmIG5vdCByZWNvcmQuaWQ6CiAgICAgICAgICAgIHJlY29yZC5pZCA9IHV1aWQudXVpZDQoKS5oZXgKICAgICAgICBpZiBub3QgcmVjb3JkLmNyZWF0ZWRfYXQ6CiAgICAgICAgICAgIHJlY29yZC5jcmVhdGVkX2F0ID0gX3V0Y25vdygpCiAgICAgICAgcmVjb3JkLnVwZGF0ZWRfYXQgPSBfdXRjbm93KCkKICAgICAgICBpbXBvcnQganNvbgoKICAgICAgICBwYXlsb2FkID0ganNvbi5kdW1wcygKICAgICAgICAgICAgewogICAgICAgICAgICAgICAgImxhYmVsIjogcmVjb3JkLmxhYmVsLAogICAgICAgICAgICAgICAgInNlY3JldCI6IHJlY29yZC5zZWNyZXQsCiAgICAgICAgICAgICAgICAidXNlcm5hbWUiOiByZWNvcmQudXNlcm5hbWUsCiAgICAgICAgICAgICAgICAicHJvdmlkZXJfaWQiOiByZWNvcmQucHJvdmlkZXJfaWQsCiAgICAgICAgICAgICAgICAibm90ZXMiOiByZWNvcmQubm90ZXMsCiAgICAgICAgICAgICAgICAidXJsIjogcmVjb3JkLnVybCwKICAgICAgICAgICAgICAgICJjcmVhdGVkX2F0IjogcmVjb3JkLmNyZWF0ZWRfYXQsCiAgICAgICAgICAgICAgICAidXBkYXRlZF9hdCI6IHJlY29yZC51cGRhdGVkX2F0LAogICAgICAgICAgICAgICAgImFnZW50X2NhcGFibGUiOiByZWNvcmQuYWdlbnRfY2FwYWJsZSwKICAgICAgICAgICAgICAgICJmYXZvdXJpdGUiOiByZWNvcmQuZmF2b3VyaXRlLAogICAgICAgICAgICAgICAgImFsbG93ZWRfb3JpZ2lucyI6IGxpc3QocmVjb3JkLmFsbG93ZWRfb3JpZ2lucyBvciBbXSksCiAgICAgICAgICAgICAgICAiY2F0ZWdvcnkiOiByZWNvcmQuY2F0ZWdvcnkudmFsdWUsCiAgICAgICAgICAgICAgICAia2luZCI6IHJlY29yZC5raW5kLnZhbHVlLAogICAgICAgICAgICB9LAogICAgICAgICAgICBzb3J0X2tleXM9VHJ1ZSwKICAgICAgICApLmVuY29kZSgidXRmLTgiKQogICAgICAgIGN0LCBub25jZSA9IGVuY3J5cHQoa2V5LCBwYXlsb2FkLCBfcmVjb3JkX2FhZChyZWNvcmQuaWQpKQogICAgICAgIHNlbGYuX2RvY3Muc2V0ZGVmYXVsdCgicmVjb3JkcyIsIHt9KVtyZWNvcmQuaWRdID0gewogICAgICAgICAgICAiY3QiOiBiNjRlKGN0KSwKICAgICAgICAgICAgIm5vbmNlIjogYjY0ZShub25jZSksCiAgICAgICAgfQogICAgICAgIHNlbGYuX2ZsdXNoKCkKICAgICAgICByZXR1cm4gcmVjb3JkCgogICAgZGVmIGRlbGV0ZShzZWxmLCByZWNvcmRfaWQ6IHN0cikgLT4gTm9uZToKICAgICAgICBrZXkgPSBzZWxmLl9rZXkoKQogICAgICAgIGlmIHJlY29yZF9pZCBpbiBzZWxmLl9kb2NzLmdldCgicmVjb3JkcyIsIHt9KToKICAgICAgICAgICAgZGVsIHNlbGYuX2RvY3NbInJlY29yZHMiXVtyZWNvcmRfaWRdCiAgICAgICAgICAgIHNlbGYuX2ZsdXNoKCkKCiAgICBkZWYgYWRkX3Byb3ZpZGVyKHNlbGYsIHByb3ZpZGVyOiBQcm92aWRlcikgLT4gTm9uZToKICAgICAgICBzZWxmLl9rZXkoKQogICAgICAgIHNlbGYuX3Byb3ZpZGVycyA9IFtwIGZvciBwIGluIHNlbGYuX3Byb3ZpZGVycyBpZiBwLmlkICE9IHByb3ZpZGVyLmlkXSArIFtwcm92aWRlcl0KICAgICAgICBzZWxmLl9mbHVzaCgpCgogICAgZGVmIHNldF9yZWNvcmRfc2VjcmV0KHNlbGYsIHJlY29yZF9pZDogc3RyLCBzZWNyZXQ6IHN0cikgLT4gTm9uZToKICAgICAgICByZWMgPSBzZWxmLmdldChyZWNvcmRfaWQpCiAgICAgICAgcmVjLnNlY3JldCA9IHNlY3JldAogICAgICAgIHNlbGYucHV0KHJlYykKCiAgICAjIC0tIHBlcnNpc3RlbmNlIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIGRlZiBfZmx1c2goc2VsZikgLT4gTm9uZToKICAgICAgICBrZXkgPSBzZWxmLl9rZXkoKQogICAgICAgIGltcG9ydCBqc29uCgogICAgICAgIGRvY3MgPSBkaWN0KHNlbGYuX2RvY3MpCiAgICAgICAgZG9jc1sicHJvdmlkZXJzIl0gPSBbX3Byb3ZpZGVyX3RvX2RpY3QocCkgZm9yIHAgaW4gKHNlbGYuX3Byb3ZpZGVycyBvciBbXSldCiAgICAgICAgYmxvYiA9IGpzb24uZHVtcHMoZG9jcywgc29ydF9rZXlzPVRydWUpLmVuY29kZSgidXRmLTgiKQogICAgICAgIGN0LCBub25jZSA9IGVuY3J5cHQoa2V5LCBibG9iLCBWQVVMVF9BQURfUFJFRklYICsgYiJ8ZGF0YXwiICsgc3RyKHNlbGYuX2dlbmVyYXRpb24pLmVuY29kZSgpKQogICAgICAgIHNlbGYuX3BhcmVudC5fd3JpdGVfc2xvdHMoZGF0YV9jdD1jdCwgZGF0YV9ub25jZT1ub25jZSwgZ2VuZXJhdGlvbj1zZWxmLl9nZW5lcmF0aW9uKQoKCmRlZiBfcmVjb3JkX2FhZChyZWNvcmRfaWQ6IHN0cikgLT4gYnl0ZXM6CiAgICAjIEJpbmRpbmcgdGhlIHJlY29yZCBpZCBtZWFucyBhIGNpcGhlcnRleHQgbGlmdGVkIGZyb20gcmVjb3JkIEEgY2Fubm90IGJlCiAgICAjIHBhc3RlZCBpbnRvIHJlY29yZCBCIGFuZCBzdGlsbCBhdXRoZW50aWNhdGUuCiAgICByZXR1cm4gVkFVTFRfQUFEX1BSRUZJWCArIGIifHJlY29yZHwiICsgcmVjb3JkX2lkLmVuY29kZSgidXRmLTgiKQoKCmNsYXNzIFZhdWx0OgogICAgIiIiCiAgICBUaGUgb24tZGlzayB2YXVsdC4gVGhyZWFkLXNhZmU7IGhvbGRzIGEgbG9jayBhcm91bmQgcmVhZC1tb2RpZnktd3JpdGUuCiAgICAiIiIKCiAgICBkZWYgX19pbml0X18oc2VsZiwgcGF0aDogc3RyKToKICAgICAgICBzZWxmLnBhdGggPSBwYXRoCiAgICAgICAgc2VsZi5fbG9jayA9IHRocmVhZGluZy5STG9jaygpCiAgICAgICAgc2VsZi5fZmlsZTogVmF1bHRGaWxlIHwgTm9uZSA9IE5vbmUKCiAgICAjIC0tIGNyZWF0aW9uIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIEBjbGFzc21ldGhvZAogICAgZGVmIGNyZWF0ZShjbHMsIHBhdGg6IHN0ciwgcGFzc3BocmFzZTogc3RyLCBrZGY6IEtkZlBhcmFtcyB8IE5vbmUgPSBOb25lKSAtPiAiVmF1bHQiOgogICAgICAgIGlmIG9zLnBhdGguZXhpc3RzKHBhdGgpOgogICAgICAgICAgICByYWlzZSBGaWxlRXhpc3RzRXJyb3IoZiJ7cGF0aH0gYWxyZWFkeSBleGlzdHM7IHJlZnVzaW5nIHRvIG92ZXJ3cml0ZSIpCiAgICAgICAga2RmID0ga2RmIG9yIEtkZlBhcmFtcy5kZWZhdWx0KCkKICAgICAgICB2YXVsdCA9IGNscyhwYXRoKQogICAgICAgIHNhbHQgPSByYW5kb21fYnl0ZXMoU0FMVF9MRU4pCiAgICAgICAgbWFzdGVyID0gc3RyZXRjaChwYXNzcGhyYXNlLCBzYWx0LCBrZGYpCiAgICAgICAgZGF0YV9rZXkgPSBkZXJpdmVfc3Via2V5KG1hc3RlciwgSU5GT19WQVVMVF9EQVRBKQogICAgICAgIGNoZWNrX3BsYWluID0gYiJkaWdpdGFsLWtleXMtb2t8IiArIHNoYV9saWtlKG1hc3RlcikKICAgICAgICBjaGVja19jdCwgY2hlY2tfbm9uY2UgPSBlbmNyeXB0KGRhdGFfa2V5LCBjaGVja19wbGFpbiwgVkFVTFRfQUFEX1BSRUZJWCArIGIifGNoZWNrIikKICAgICAgICBkb2NzID0geyJyZWNvcmRzIjoge319CiAgICAgICAgaW1wb3J0IGpzb24KCiAgICAgICAgZG9jc19ieXRlcyA9IGpzb24uZHVtcHMoZG9jcywgc29ydF9rZXlzPVRydWUpLmVuY29kZSgidXRmLTgiKQogICAgICAgIGRhdGFfY3QsIGRhdGFfbm9uY2UgPSBlbmNyeXB0KGRhdGFfa2V5LCBkb2NzX2J5dGVzLCBWQVVMVF9BQURfUFJFRklYICsgYiJ8ZGF0YXwwIikKICAgICAgICB2YXVsdC5fZmlsZSA9IFZhdWx0RmlsZSgKICAgICAgICAgICAgdmVyc2lvbj1GT1JNQVRfVkVSU0lPTiwKICAgICAgICAgICAga2RmPWtkZi50b19kaWN0KCksCiAgICAgICAgICAgIHNhbHQ9YjY0ZShzYWx0KSwKICAgICAgICAgICAgZ2VuZXJhdGlvbj0wLAogICAgICAgICAgICBkYXRhX25vbmNlPWI2NGUoZGF0YV9ub25jZSksCiAgICAgICAgICAgIGRhdGFfY3Q9YjY0ZShkYXRhX2N0KSwKICAgICAgICAgICAgY2hlY2tfbm9uY2U9YjY0ZShjaGVja19ub25jZSksCiAgICAgICAgICAgIGNoZWNrX2N0PWI2NGUoY2hlY2tfY3QpLAogICAgICAgICkKICAgICAgICB2YXVsdC5zYXZlKCkKICAgICAgICByZXR1cm4gdmF1bHQKCiAgICAjIC0tIHBlcnNpc3RlbmNlIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIGRlZiBzYXZlKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBpZiBzZWxmLl9maWxlIGlzIE5vbmU6CiAgICAgICAgICAgICAgICByYWlzZSBWYXVsdFNlYWxlZCgidmF1bHQgbm90IGluaXRpYWxpc2VkIikKICAgICAgICAgICAgX2F0b21pY193cml0ZShzZWxmLnBhdGgsIHNlbGYuX2ZpbGUudG9fanNvbigpKQogICAgICAgICAgICB3aXRoIGNvbnRleHRsaWIuc3VwcHJlc3MoT1NFcnJvcik6CiAgICAgICAgICAgICAgICBvcy5jaG1vZChzZWxmLnBhdGgsIEZJTEVfTU9ERSkKCiAgICBkZWYgX3dyaXRlX3Nsb3RzKHNlbGYsIGRhdGFfY3Q6IGJ5dGVzLCBkYXRhX25vbmNlOiBieXRlcywgZ2VuZXJhdGlvbjogaW50KSAtPiBOb25lOgogICAgICAgIHdpdGggc2VsZi5fbG9jazoKICAgICAgICAgICAgaWYgc2VsZi5fZmlsZSBpcyBOb25lOgogICAgICAgICAgICAgICAgcmFpc2UgVmF1bHRTZWFsZWQoInZhdWx0IG5vdCBpbml0aWFsaXNlZCIpCiAgICAgICAgICAgIHNlbGYuX2ZpbGUuZGF0YV9jdCA9IGI2NGUoZGF0YV9jdCkKICAgICAgICAgICAgc2VsZi5fZmlsZS5kYXRhX25vbmNlID0gYjY0ZShkYXRhX25vbmNlKQogICAgICAgICAgICBzZWxmLl9maWxlLmdlbmVyYXRpb24gPSBnZW5lcmF0aW9uCiAgICAgICAgICAgIHNlbGYuc2F2ZSgpCgogICAgZGVmIF9sb2FkKHNlbGYpIC0+IE5vbmU6CiAgICAgICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKHNlbGYucGF0aCk6CiAgICAgICAgICAgIHJhaXNlIFZhdWx0Q29ycnVwdChmIm5vIHZhdWx0IGZpbGUgYXQge3NlbGYucGF0aH0iKQogICAgICAgIHdpdGggb3BlbihzZWxmLnBhdGgsICJyIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAgICAgIHRleHQgPSBmaC5yZWFkKCkKICAgICAgICBzZWxmLl9maWxlID0gVmF1bHRGaWxlLmZyb21fanNvbih0ZXh0KQoKICAgIGRlZiBleGlzdHMoc2VsZikgLT4gYm9vbDoKICAgICAgICByZXR1cm4gb3MucGF0aC5leGlzdHMoc2VsZi5wYXRoKQoKICAgIGRlZiBpc19vcGVuKHNlbGYpIC0+IGJvb2w6CiAgICAgICAgcmV0dXJuIHNlbGYuX2ZpbGUgaXMgbm90IE5vbmUKCiAgICAjIC0tIHVubG9ja2luZyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIEBjb250ZXh0bGliLmNvbnRleHRtYW5hZ2VyCiAgICBkZWYgdW5sb2NrKHNlbGYsIHBhc3NwaHJhc2U6IHN0cikgLT4gSXRlcmF0b3JbX09wZW5WYXVsdF06CiAgICAgICAgIiIiCiAgICAgICAgQXV0aGVudGljYXRlIGFuZCB5aWVsZCBhbiBvcGVuIGhhbmRsZS4gU2VhbHMgb24gZXhpdCwgYWx3YXlzLgoKICAgICAgICBUaGlzIGlzIHRoZSBPTkxZIHdheSB0byBnZXQgcGxhaW50ZXh0IG91dCBvZiB0aGUgdmF1bHQsIGFuZCB0aGUKICAgICAgICBwbGFpbnRleHQgY2Fubm90IG91dGxpdmUgdGhlIHdpdGgtYmxvY2suCiAgICAgICAgIiIiCiAgICAgICAgd2l0aCBzZWxmLl9sb2NrOgogICAgICAgICAgICBpZiBzZWxmLl9maWxlIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBzZWxmLl9sb2FkKCkKICAgICAgICAgICAgYXNzZXJ0IHNlbGYuX2ZpbGUgaXMgbm90IE5vbmUKICAgICAgICAgICAgcGFyYW1zID0gS2RmUGFyYW1zLmZyb21fZGljdChzZWxmLl9maWxlLmtkZikKICAgICAgICAgICAgc2FsdCA9IGI2NGQoc2VsZi5fZmlsZS5zYWx0KQogICAgICAgICAgICBtYXN0ZXIgPSBzdHJldGNoKHBhc3NwaHJhc2UsIHNhbHQsIHBhcmFtcykKICAgICAgICAgICAgZGF0YV9rZXkgPSBkZXJpdmVfc3Via2V5KG1hc3RlciwgSU5GT19WQVVMVF9EQVRBKQogICAgICAgICAgICAjIFZlcmlmeSBiZWZvcmUgdG91Y2hpbmcgYW55IHJlY29yZC4KICAgICAgICAgICAgdHJ5OgogICAgICAgICAgICAgICAgZ290ID0gZGVjcnlwdCgKICAgICAgICAgICAgICAgICAgICBkYXRhX2tleSwKICAgICAgICAgICAgICAgICAgICBiNjRkKHNlbGYuX2ZpbGUuY2hlY2tfY3QpLAogICAgICAgICAgICAgICAgICAgIGI2NGQoc2VsZi5fZmlsZS5jaGVja19ub25jZSksCiAgICAgICAgICAgICAgICAgICAgVkFVTFRfQUFEX1BSRUZJWCArIGIifGNoZWNrIiwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBleGM6CiAgICAgICAgICAgICAgICByYWlzZSBJbnZhbGlkUGFzc3BocmFzZSgid3JvbmcgcGFzc3BocmFzZSIpIGZyb20gZXhjCiAgICAgICAgICAgIGlmIG5vdCBnb3Quc3RhcnRzd2l0aChiImRpZ2l0YWwta2V5cy1va3wiKToKICAgICAgICAgICAgICAgIHJhaXNlIEludmFsaWRQYXNzcGhyYXNlKCJ3cm9uZyBwYXNzcGhyYXNlIikKCiAgICAgICAgICAgIGltcG9ydCBqc29uCgogICAgICAgICAgICB0cnk6CiAgICAgICAgICAgICAgICBkb2NzID0ganNvbi5sb2FkcygKICAgICAgICAgICAgICAgICAgICBkZWNyeXB0KAogICAgICAgICAgICAgICAgICAgICAgICBkYXRhX2tleSwKICAgICAgICAgICAgICAgICAgICAgICAgYjY0ZChzZWxmLl9maWxlLmRhdGFfY3QpLAogICAgICAgICAgICAgICAgICAgICAgICBiNjRkKHNlbGYuX2ZpbGUuZGF0YV9ub25jZSksCiAgICAgICAgICAgICAgICAgICAgICAgIFZBVUxUX0FBRF9QUkVGSVggKyBiInxkYXRhfCIgKyBzdHIoc2VsZi5fZmlsZS5nZW5lcmF0aW9uKS5lbmNvZGUoKSwKICAgICAgICAgICAgICAgICAgICApLmRlY29kZSgidXRmLTgiKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzoKICAgICAgICAgICAgICAgIHJhaXNlIFZhdWx0Q29ycnVwdCgidmF1bHQgZGF0YSBmYWlsZWQgYXV0aGVudGljYXRpb24iKSBmcm9tIGV4YwoKICAgICAgICAgICAgcHJvdmlkZXJzID0gW19wcm92aWRlcl9mcm9tX2RpY3QoZCkgZm9yIGQgaW4gZG9jcy5nZXQoInByb3ZpZGVycyIsIFtdKV0KICAgICAgICAgICAgaGFuZGxlID0gX09wZW5WYXVsdChzZWxmLCBkYXRhX2tleSwgZG9jcywgcHJvdmlkZXJzLCBzZWxmLl9maWxlLmdlbmVyYXRpb24pCiAgICAgICAgdHJ5OgogICAgICAgICAgICB5aWVsZCBoYW5kbGUKICAgICAgICBmaW5hbGx5OgogICAgICAgICAgICAjIFJlc2VhbCBubyBtYXR0ZXIgd2hhdDogbm9ybWFsIGV4aXQsIGV4Y2VwdGlvbiwgS2V5Ym9hcmRJbnRlcnJ1cHQuCiAgICAgICAgICAgIGhhbmRsZS5zZWFsKCkKCgpjbGFzcyBJbnZhbGlkUGFzc3BocmFzZShFeGNlcHRpb24pOgogICAgIiIiQXV0aGVudGljYXRpb24gZmFpbGVkLiBEZWxpYmVyYXRlbHkgdmFndWUgLSBubyBoaW50IGFib3V0IGxlbmd0aC9mb3JtYXQuIiIiCgoKZGVmIHNoYV9saWtlKG1hc3RlcjogYnl0ZXMpIC0+IGJ5dGVzOgogICAgZnJvbSBoYXNobGliIGltcG9ydCBzaGEyNTYKCiAgICByZXR1cm4gc2hhMjU2KG1hc3RlcikuZGlnZXN0KCkKCgpkZWYgX3Byb3ZpZGVyX2Zyb21fZGljdChkOiBkaWN0KSAtPiBQcm92aWRlcjoKICAgIHJldHVybiBQcm92aWRlcigKICAgICAgICBpZD1kWyJpZCJdLAogICAgICAgIGxhYmVsPWQuZ2V0KCJsYWJlbCIsIGRbImlkIl0pLAogICAgICAgIGNhdGVnb3J5PUNhdGVnb3J5KGQuZ2V0KCJjYXRlZ29yeSIsIENhdGVnb3J5LkNVU1RPTSkpLAogICAgICAgIGJhc2VfdXJsPWRbImJhc2VfdXJsIl0sCiAgICAgICAgYXV0aF9zdHlsZT1kLmdldCgiYXV0aF9zdHlsZSIsICJiZWFyZXIiKSwKICAgICAgICBhdXRoX2hlYWRlcj1kLmdldCgiYXV0aF9oZWFkZXIiLCAiQXV0aG9yaXphdGlvbiIpLAogICAgICAgIGF1dGhfcHJlZml4PWQuZ2V0KCJhdXRoX3ByZWZpeCIsICJCZWFyZXIgIiksCiAgICAgICAgYXV0aF9xdWVyeV9wYXJhbT1kLmdldCgiYXV0aF9xdWVyeV9wYXJhbSIpLAogICAgICAgIGV4dHJhX2hlYWRlcnM9ZC5nZXQoImV4dHJhX2hlYWRlcnMiLCB7fSksCiAgICAgICAgYWxsb3dlZF9wYXRoX3ByZWZpeGVzPWQuZ2V0KCJhbGxvd2VkX3BhdGhfcHJlZml4ZXMiLCBbXSksCiAgICAgICAgYWxsb3dlZF9tZXRob2RzPWQuZ2V0KCJhbGxvd2VkX21ldGhvZHMiLCBbIkdFVCIsICJQT1NUIl0pLAogICAgICAgIGlzX2N1c3RvbT1kLmdldCgiaXNfY3VzdG9tIiwgRmFsc2UpLAogICAgICAgIG5vdGVzPWQuZ2V0KCJub3RlcyIsICIiKSwKICAgICkKCgpkZWYgX3Byb3ZpZGVyX3RvX2RpY3QocDogUHJvdmlkZXIpIC0+IGRpY3Q6CiAgICByZXR1cm4gewogICAgICAgICJpZCI6IHAuaWQsCiAgICAgICAgImxhYmVsIjogcC5sYWJlbCwKICAgICAgICAiY2F0ZWdvcnkiOiBwLmNhdGVnb3J5LnZhbHVlLAogICAgICAgICJiYXNlX3VybCI6IHAuYmFzZV91cmwsCiAgICAgICAgImF1dGhfc3R5bGUiOiBwLmF1dGhfc3R5bGUsCiAgICAgICAgImF1dGhfaGVhZGVyIjogcC5hdXRoX2hlYWRlciwKICAgICAgICAiYXV0aF9wcmVmaXgiOiBwLmF1dGhfcHJlZml4LAogICAgICAgICJhdXRoX3F1ZXJ5X3BhcmFtIjogcC5hdXRoX3F1ZXJ5X3BhcmFtLAogICAgICAgICJleHRyYV9oZWFkZXJzIjogZGljdChwLmV4dHJhX2hlYWRlcnMpLAogICAgICAgICJhbGxvd2VkX3BhdGhfcHJlZml4ZXMiOiBsaXN0KHAuYWxsb3dlZF9wYXRoX3ByZWZpeGVzKSwKICAgICAgICAiYWxsb3dlZF9tZXRob2RzIjogbGlzdChwLmFsbG93ZWRfbWV0aG9kcyksCiAgICAgICAgImlzX2N1c3RvbSI6IHAuaXNfY3VzdG9tLAogICAgICAgICJub3RlcyI6IHAubm90ZXMsCiAgICB9Cg==
+"""
+digital_keys.vault - the encrypted store.
+
+Two ideas drive this file.
+
+1. The vault is SEALED by default. Creating an object does not decrypt
+   anything. You must call `unlock(passphrase)` and it hands back an *open*
+   handle; that handle is a context manager and it seals itself on exit, no
+   matter how you leave. There is no "unlocked vault" variable that outlives a
+   function call by accident, and no `session_timeout` knob. That was an
+   explicit product decision: one authentication, one credential, sealed again.
+
+2. A failed unlock tells you nothing. The only thing an attacker learns from a
+   wrong passphrase is that a guess was wrong, same as a correct one would have
+   been. Unlock cost is real Argon2id work either way, and the verification tag
+   is checked before any record is touched.
+"""
+
+from __future__ import annotations
+
+import contextlib
+import os
+import tempfile
+import threading
+import uuid
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from typing import Iterator
+
+from .crypto import (
+    INFO_VAULT_DATA,
+    KdfParams,
+    UnsupportedVault,
+    VaultCorrupt,
+    b64d,
+    b64e,
+    decrypt,
+    derive_subkey,
+    encrypt,
+    random_bytes,
+    SALT_LEN,
+    stretch,
+)
+from .records import Category, Provider, Record, SecretKind
+
+FORMAT_VERSION = 1
+FILE_MODE = 0o600
+DIR_MODE = 0o700
+
+VAULT_AAD_PREFIX = b"digital-keys/v1/vault"
+
+
+def _utcnow() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+class VaultSealed(Exception):
+    """Raised when something tries to read a record while sealed."""
+
+
+class VaultLocked(Exception):
+    """Raised when a caller uses a handle after its context manager exited."""
+
+
+@dataclass
+class VaultFile:
+    """The on-disk document. Everything here is safe to look at."""
+
+    version: int
+    kdf: dict
+    salt: str
+    # Each slot is encrypted under a distinct nonce. Both hold AES-GCM output.
+    data_nonce: str
+    data_ct: str
+    check_nonce: str
+    check_ct: str
+    generation: int
+
+    def to_json(self) -> str:
+        import json
+
+        return json.dumps(
+            {
+                "format": "digital-keys",
+                "version": self.version,
+                "kdf": self.kdf,
+                "salt": self.salt,
+                "generation": self.generation,
+                "slots": {
+                    "data": {"nonce": self.data_nonce, "ct": self.data_ct},
+                    "check": {"nonce": self.check_nonce, "ct": self.check_ct},
+                },
+            },
+            indent=2,
+            sort_keys=True,
+        )
+
+    @classmethod
+    def from_json(cls, text: str) -> "VaultFile":
+        import json
+
+        try:
+            d = json.loads(text)
+        except Exception as exc:
+            raise VaultCorrupt("vault file is not valid JSON") from exc
+        if d.get("format") in ("highline-vault", "hlv-vault"):
+            raise UnsupportedVault(
+                "this vault was written by Highline Vault 1.x. Digital Keys 2.0 changed "
+                "the key-derivation labels, so the old file cannot be opened. Create a "
+                "new vault and re-add your credentials."
+            )
+        if d.get("format") != "digital-keys":
+            raise VaultCorrupt("not a digital-keys vault file")
+        version = d.get("version")
+        if not isinstance(version, int):
+            raise VaultCorrupt("missing or invalid version")
+        if version > FORMAT_VERSION:
+            raise UnsupportedVault(
+                f"vault is version {version}, this build understands {FORMAT_VERSION}"
+            )
+        try:
+            slots = d["slots"]
+            return cls(
+                version=version,
+                kdf=d["kdf"],
+                salt=d["salt"],
+                generation=int(d.get("generation", 0)),
+                data_nonce=slots["data"]["nonce"],
+                data_ct=slots["data"]["ct"],
+                check_nonce=slots["check"]["nonce"],
+                check_ct=slots["check"]["ct"],
+            )
+        except KeyError as exc:
+            raise VaultCorrupt(f"vault is missing slot {exc}") from exc
+
+
+def _atomic_write(path: str, text: str) -> None:
+    """
+    Write via temp file + fsync + rename so a crash can never leave a
+    half-written vault behind. The old file is still intact until the rename
+    lands.
+    """
+    directory = os.path.dirname(os.path.abspath(path)) or "."
+    os.makedirs(directory, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=directory, prefix=".digital-keys-", suffix=".tmp")
+    try:
+        # os.fchmod does not exist on Windows; restrict after close there instead.
+        if hasattr(os, "fchmod"):
+            os.fchmod(fd, FILE_MODE)
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            fh.write(text)
+            fh.flush()
+            os.fsync(fh.fileno())
+        if not hasattr(os, "fchmod"):
+            os.chmod(tmp, FILE_MODE)  # Windows: best effort, only clears read-only
+        os.replace(tmp, path)
+        # fsync the directory too, so the rename itself is durable.
+        dir_fd = os.open(directory, os.O_RDONLY)
+        try:
+            os.fsync(dir_fd)
+        finally:
+            os.close(dir_fd)
+    except BaseException:
+        with contextlib.suppress(OSError):
+            os.unlink(tmp)
+        raise
+
+
+class _OpenVault:
+    """
+    A decrypted vault that exists only inside a `with` block.
+
+    Holds the data subkey, not the passphrase. When the block exits, the
+    attribute is overwritten with None so a later attribute access raises
+    instead of silently returning plaintext.
+    """
+
+    __slots__ = ("_parent", "_data_key", "_docs", "_providers", "_generation")
+
+    def __init__(self, parent: "Vault", data_key: bytes, docs: dict, providers: list, generation: int):
+        self._parent = parent
+        self._data_key = data_key
+        self._docs = docs
+        self._providers = providers
+        self._generation = generation
+
+    # -- lifecycle --------------------------------------------------------
+
+    def seal(self) -> None:
+        self._data_key = None  # type: ignore[assignment]
+        self._docs = None  # type: ignore[assignment]
+        self._providers = None  # type: ignore[assignment]
+
+    def _key(self) -> bytes:
+        if self._data_key is None:
+            raise VaultLocked("this vault handle has been sealed")
+        return self._data_key
+
+    # -- reading ----------------------------------------------------------
+
+    def records(self) -> list[Record]:
+        key = self._key()
+        out: list[Record] = []
+        for rid, entry in self._docs.get("records", {}).items():
+            plain = decrypt(key, b64d(entry["ct"]), b64d(entry["nonce"]), _record_aad(rid))
+            import json
+
+            raw = json.loads(plain.decode("utf-8"))
+            out.append(
+                Record(
+                    id=rid,
+                    category=Category(raw["category"]),
+                    kind=SecretKind(raw["kind"]),
+                    label=raw.get("label", ""),
+                    secret=raw.get("secret", ""),
+                    username=raw.get("username", ""),
+                    provider_id=raw.get("provider_id"),
+                    notes=raw.get("notes", ""),
+                    url=raw.get("url", ""),
+                    created_at=raw.get("created_at", ""),
+                    updated_at=raw.get("updated_at", ""),
+                    agent_capable=bool(raw.get("agent_capable", True)),
+                    favourite=bool(raw.get("favourite", False)),
+                    # Absent in every record written before this field existed.
+                    # Default is an empty list = nothing pre-approved, which is
+                    # the safe behaviour: the first fill for each record asks.
+                    allowed_origins=list(raw.get("allowed_origins") or []),
+                )
+            )
+        out.sort(key=lambda r: (not r.favourite, r.label.lower()))
+        return out
+
+    def get(self, record_id: str) -> Record:
+        for r in self.records():
+            if r.id == record_id:
+                return r
+        raise KeyError(f"no record with id {record_id!r}")
+
+    def providers(self) -> list[Provider]:
+        self._key()
+        return list(self._providers)
+
+    def provider(self, provider_id: str) -> Provider:
+        for p in self._providers:
+            if p.id == provider_id:
+                return p
+        raise KeyError(f"no provider with id {provider_id!r}")
+
+    # -- writing ----------------------------------------------------------
+
+    def put(self, record: Record) -> Record:
+        key = self._key()
+        if not record.id:
+            record.id = uuid.uuid4().hex
+        if not record.created_at:
+            record.created_at = _utcnow()
+        record.updated_at = _utcnow()
+        import json
+
+        payload = json.dumps(
+            {
+                "label": record.label,
+                "secret": record.secret,
+                "username": record.username,
+                "provider_id": record.provider_id,
+                "notes": record.notes,
+                "url": record.url,
+                "created_at": record.created_at,
+                "updated_at": record.updated_at,
+                "agent_capable": record.agent_capable,
+                "favourite": record.favourite,
+                "allowed_origins": list(record.allowed_origins or []),
+                "category": record.category.value,
+                "kind": record.kind.value,
+            },
+            sort_keys=True,
+        ).encode("utf-8")
+        ct, nonce = encrypt(key, payload, _record_aad(record.id))
+        self._docs.setdefault("records", {})[record.id] = {
+            "ct": b64e(ct),
+            "nonce": b64e(nonce),
+        }
+        self._flush()
+        return record
+
+    def delete(self, record_id: str) -> None:
+        key = self._key()
+        if record_id in self._docs.get("records", {}):
+            del self._docs["records"][record_id]
+            self._flush()
+
+    def add_provider(self, provider: Provider) -> None:
+        self._key()
+        self._providers = [p for p in self._providers if p.id != provider.id] + [provider]
+        self._flush()
+
+    def set_record_secret(self, record_id: str, secret: str) -> None:
+        rec = self.get(record_id)
+        rec.secret = secret
+        self.put(rec)
+
+    # -- persistence ------------------------------------------------------
+
+    def _flush(self) -> None:
+        key = self._key()
+        import json
+
+        docs = dict(self._docs)
+        docs["providers"] = [_provider_to_dict(p) for p in (self._providers or [])]
+        blob = json.dumps(docs, sort_keys=True).encode("utf-8")
+        ct, nonce = encrypt(key, blob, VAULT_AAD_PREFIX + b"|data|" + str(self._generation).encode())
+        self._parent._write_slots(data_ct=ct, data_nonce=nonce, generation=self._generation)
+
+
+def _record_aad(record_id: str) -> bytes:
+    # Binding the record id means a ciphertext lifted from record A cannot be
+    # pasted into record B and still authenticate.
+    return VAULT_AAD_PREFIX + b"|record|" + record_id.encode("utf-8")
+
+
+class Vault:
+    """
+    The on-disk vault. Thread-safe; holds a lock around read-modify-write.
+    """
+
+    def __init__(self, path: str):
+        self.path = path
+        self._lock = threading.RLock()
+        self._file: VaultFile | None = None
+
+    # -- creation ---------------------------------------------------------
+
+    @classmethod
+    def create(cls, path: str, passphrase: str, kdf: KdfParams | None = None) -> "Vault":
+        if os.path.exists(path):
+            raise FileExistsError(f"{path} already exists; refusing to overwrite")
+        kdf = kdf or KdfParams.default()
+        vault = cls(path)
+        salt = random_bytes(SALT_LEN)
+        master = stretch(passphrase, salt, kdf)
+        data_key = derive_subkey(master, INFO_VAULT_DATA)
+        check_plain = b"digital-keys-ok|" + sha_like(master)
+        check_ct, check_nonce = encrypt(data_key, check_plain, VAULT_AAD_PREFIX + b"|check")
+        docs = {"records": {}}
+        import json
+
+        docs_bytes = json.dumps(docs, sort_keys=True).encode("utf-8")
+        data_ct, data_nonce = encrypt(data_key, docs_bytes, VAULT_AAD_PREFIX + b"|data|0")
+        vault._file = VaultFile(
+            version=FORMAT_VERSION,
+            kdf=kdf.to_dict(),
+            salt=b64e(salt),
+            generation=0,
+            data_nonce=b64e(data_nonce),
+            data_ct=b64e(data_ct),
+            check_nonce=b64e(check_nonce),
+            check_ct=b64e(check_ct),
+        )
+        vault.save()
+        return vault
+
+    # -- persistence ------------------------------------------------------
+
+    def save(self) -> None:
+        with self._lock:
+            if self._file is None:
+                raise VaultSealed("vault not initialised")
+            _atomic_write(self.path, self._file.to_json())
+            with contextlib.suppress(OSError):
+                os.chmod(self.path, FILE_MODE)
+
+    def _write_slots(self, data_ct: bytes, data_nonce: bytes, generation: int) -> None:
+        with self._lock:
+            if self._file is None:
+                raise VaultSealed("vault not initialised")
+            self._file.data_ct = b64e(data_ct)
+            self._file.data_nonce = b64e(data_nonce)
+            self._file.generation = generation
+            self.save()
+
+    def _load(self) -> None:
+        if not os.path.exists(self.path):
+            raise VaultCorrupt(f"no vault file at {self.path}")
+        with open(self.path, "r", encoding="utf-8") as fh:
+            text = fh.read()
+        self._file = VaultFile.from_json(text)
+
+    def exists(self) -> bool:
+        return os.path.exists(self.path)
+
+    def is_open(self) -> bool:
+        return self._file is not None
+
+    # -- unlocking --------------------------------------------------------
+
+    @contextlib.contextmanager
+    def unlock(self, passphrase: str) -> Iterator[_OpenVault]:
+        """
+        Authenticate and yield an open handle. Seals on exit, always.
+
+        This is the ONLY way to get plaintext out of the vault, and the
+        plaintext cannot outlive the with-block.
+        """
+        with self._lock:
+            if self._file is None:
+                self._load()
+            assert self._file is not None
+            params = KdfParams.from_dict(self._file.kdf)
+            salt = b64d(self._file.salt)
+            master = stretch(passphrase, salt, params)
+            data_key = derive_subkey(master, INFO_VAULT_DATA)
+            # Verify before touching any record.
+            try:
+                got = decrypt(
+                    data_key,
+                    b64d(self._file.check_ct),
+                    b64d(self._file.check_nonce),
+                    VAULT_AAD_PREFIX + b"|check",
+                )
+            except Exception as exc:
+                raise InvalidPassphrase("wrong passphrase") from exc
+            if not got.startswith(b"digital-keys-ok|"):
+                raise InvalidPassphrase("wrong passphrase")
+
+            import json
+
+            try:
+                docs = json.loads(
+                    decrypt(
+                        data_key,
+                        b64d(self._file.data_ct),
+                        b64d(self._file.data_nonce),
+                        VAULT_AAD_PREFIX + b"|data|" + str(self._file.generation).encode(),
+                    ).decode("utf-8")
+                )
+            except Exception as exc:
+                raise VaultCorrupt("vault data failed authentication") from exc
+
+            providers = [_provider_from_dict(d) for d in docs.get("providers", [])]
+            handle = _OpenVault(self, data_key, docs, providers, self._file.generation)
+        try:
+            yield handle
+        finally:
+            # Reseal no matter what: normal exit, exception, KeyboardInterrupt.
+            handle.seal()
+
+
+class InvalidPassphrase(Exception):
+    """Authentication failed. Deliberately vague - no hint about length/format."""
+
+
+def sha_like(master: bytes) -> bytes:
+    from hashlib import sha256
+
+    return sha256(master).digest()
+
+
+def _provider_from_dict(d: dict) -> Provider:
+    return Provider(
+        id=d["id"],
+        label=d.get("label", d["id"]),
+        category=Category(d.get("category", Category.CUSTOM)),
+        base_url=d["base_url"],
+        auth_style=d.get("auth_style", "bearer"),
+        auth_header=d.get("auth_header", "Authorization"),
+        auth_prefix=d.get("auth_prefix", "Bearer "),
+        auth_query_param=d.get("auth_query_param"),
+        extra_headers=d.get("extra_headers", {}),
+        allowed_path_prefixes=d.get("allowed_path_prefixes", []),
+        allowed_methods=d.get("allowed_methods", ["GET", "POST"]),
+        is_custom=d.get("is_custom", False),
+        notes=d.get("notes", ""),
+    )
+
+
+def _provider_to_dict(p: Provider) -> dict:
+    return {
+        "id": p.id,
+        "label": p.label,
+        "category": p.category.value,
+        "base_url": p.base_url,
+        "auth_style": p.auth_style,
+        "auth_header": p.auth_header,
+        "auth_prefix": p.auth_prefix,
+        "auth_query_param": p.auth_query_param,
+        "extra_headers": dict(p.extra_headers),
+        "allowed_path_prefixes": list(p.allowed_path_prefixes),
+        "allowed_methods": list(p.allowed_methods),
+        "is_custom": p.is_custom,
+        "notes": p.notes,
+    }

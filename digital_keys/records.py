@@ -1,1 +1,183 @@
-IiIiCmRpZ2l0YWxfa2V5cy5yZWNvcmRzIC0gdGhlIGluLW1lbW9yeSBkYXRhIG1vZGVsLgoKVGhlc2UgYXJlIHBsYWluIGRhdGFjbGFzc2VzLiBTZXJpYWxpc2F0aW9uIHRvIGRpc2sgaXMgaGFuZGxlZCBieSB2YXVsdC5weSBhbmQKZ29lcyB0aHJvdWdoIHRoZSBBRUFEIGxheWVyLCBzbyBub3RoaW5nIGhlcmUgbmVlZHMgdG8gd29ycnkgYWJvdXQgZW5jcnlwdGlvbi4KCkEgbm90ZSBvbiB3aGF0IGlzIGFuZCBpc24ndCBzZW5zaXRpdmU6CiAgLSBgc2VjcmV0YCBpcyBhbHdheXMgc2Vuc2l0aXZlLgogIC0gYHVzZXJuYW1lYCBhbmQgYGxhYmVsYCBhcmUgKm1ldGFkYXRhKiBidXQgdGhleSBhcmUgc3RpbGwgZW5jcnlwdGVkIGF0IHJlc3QKICAgICh3ZSBlbmNyeXB0IHRoZSB3aG9sZSByZWNvcmQgYmxvYiwgbm90IGZpZWxkLWJ5LWZpZWxkKSwgYmVjYXVzZSAid2hpY2gKICAgIGJhbmsgYW0gSSBhIGN1c3RvbWVyIG9mIiBpcyBub3Qgc29tZXRoaW5nIGFuIGF0dGFja2VyIHdpdGggYSBzdG9sZW4gbGFwdG9wCiAgICBzaG91bGQgbGVhcm4gZnJvbSBhIGhleCBkdW1wLgogIC0gT25seSBgaWRgIGFuZCBgY2F0ZWdvcnlgIHNvcnQgb2YgbmVlZCB0byBiZSByZWFkYWJsZSBmb3IgdGhlIFVJIHRvIGdyb3VwCiAgICB0aGluZ3MsIGFuZCB3ZSBrZWVwIHRob3NlIG91dCBvZiB0aGUgcmVjb3JkIGJsb2IgZW50aXJlbHkuCiIiIgoKZnJvbSBfX2Z1dHVyZV9fIGltcG9ydCBhbm5vdGF0aW9ucwoKaW1wb3J0IHJlCmltcG9ydCB1bmljb2RlZGF0YQpmcm9tIGRhdGFjbGFzc2VzIGltcG9ydCBkYXRhY2xhc3MsIGZpZWxkCmZyb20gZW51bSBpbXBvcnQgRW51bQoKCmNsYXNzIENhdGVnb3J5KHN0ciwgRW51bSk6CiAgICBMTE0gPSAibGxtIgogICAgQUlfVE9PTCA9ICJhaV90b29sIgogICAgU0VBUkNIID0gInNlYXJjaCIKICAgIERFViA9ICJkZXYiCiAgICBCUk9XU0VSID0gImJyb3dzZXIiCiAgICBDTE9VRCA9ICJjbG91ZCIKICAgIExPR0lOID0gImxvZ2luIgogICAgRklOQU5DRSA9ICJmaW5hbmNlIgogICAgU0VFRCA9ICJzZWVkIgogICAgTk9URSA9ICJub3RlIgogICAgQ1VTVE9NID0gImN1c3RvbSIKCgpjbGFzcyBTZWNyZXRLaW5kKHN0ciwgRW51bSk6CiAgICAiIiJIb3cgdGhlIHNlY3JldCBzaG91bGQgYmUgcHJlc2VudGVkIC8gaW5qZWN0ZWQuIiIiCgogICAgQVBJX0tFWSA9ICJhcGlfa2V5IgogICAgUEFTU1dPUkQgPSAicGFzc3dvcmQiCiAgICBTRUVEX1BIUkFTRSA9ICJzZWVkX3BocmFzZSIKICAgIE9BVVRIX1JFRlJFU0ggPSAib2F1dGhfcmVmcmVzaCIKICAgIFRPS0VOID0gInRva2VuIgogICAgUEFTU1BIUkFTRSA9ICJwYXNzcGhyYXNlIgogICAgTk9URSA9ICJub3RlIgoKCiMgQ2hhcmFjdGVycyB0aGF0IGJyZWFrIHRlcm1pbmFsIGRpc3BsYXksIGxvZyBmaWxlcyBhbmQgaGVhZGVyIGluamVjdGlvbi4KX0NPTlRST0xfUkUgPSByZS5jb21waWxlKHIiW1x4MDAtXHgwOFx4MGJceDBjXHgwZS1ceDFmXHg3Zl0iKQoKCmRlZiBzYW5pdGlzZV9mb3JfaGVhZGVyKHZhbHVlOiBzdHIpIC0+IHN0cjoKICAgICIiIgogICAgTWFrZSBhIHN0cmluZyBzYWZlIHRvIHBsYWNlIGluIGFuIEhUVFAgaGVhZGVyIHZhbHVlLgoKICAgIFN0cmlwcyBjb250cm9sIGNoYXJhY3RlcnMgKGluY2x1ZGluZyBDUi9MRiwgd2hpY2ggaXMgaGVhZGVyIGluamVjdGlvbikgYW5kCiAgICBub3JtYWxpc2VzIHVuaWNvZGUgc28gdGhhdCBhIGhvbW9nbHlwaCBvciB6ZXJvLXdpZHRoIGNoYXIgY2Fubm90IHNtdWdnbGUgYQogICAgbG9va2FsaWtlIGNyZWRlbnRpYWwgcGFzdCBhIGh1bWFuIGRvaW5nIGEgdmlzdWFsIGNvbXBhcmlzb24uCiAgICAiIiIKICAgIGlmIG5vdCBpc2luc3RhbmNlKHZhbHVlLCBzdHIpOgogICAgICAgIHJhaXNlIFR5cGVFcnJvcigiZXhwZWN0ZWQgc3RyIikKICAgIGNsZWFuZWQgPSBfQ09OVFJPTF9SRS5zdWIoIiIsIHZhbHVlKQogICAgIyBDb2xsYXBzZSB6ZXJvLXdpZHRoIGFuZCBiaWRpLW92ZXJyaWRlIGNoYXJhY3RlcnMuCiAgICBjbGVhbmVkID0gIiIuam9pbigKICAgICAgICBjaAogICAgICAgIGZvciBjaCBpbiBjbGVhbmVkCiAgICAgICAgaWYgdW5pY29kZWRhdGEuY2F0ZWdvcnkoY2gpIG5vdCBpbiAoIkNmIiwgIkNjIiwgIlpsIiwgIlpwIikgb3IgY2ggPT0gIiAiCiAgICApCiAgICByZXR1cm4gY2xlYW5lZC5zdHJpcCgpCgoKQGRhdGFjbGFzcwpjbGFzcyBSZWNvcmQ6CiAgICAiIiIKICAgIE9uZSB2YXVsdCBlbnRyeS4KCiAgICBgcHJvdmlkZXJfaWRgIGlzIG9wdGlvbmFsOiBhIHJlY29yZCB3aXRoIG5vIHByb3ZpZGVyIGlzIGEgcGxhaW4gbG9naW4sIG5vdGUKICAgIG9yIHNlZWQgcGhyYXNlIHRoYXQgaGFzIG5vIG1hY2hpbmUtdG8tbWFjaGluZSB1c2UgYXQgYWxsLgogICAgIiIiCgogICAgaWQ6IHN0cgogICAgY2F0ZWdvcnk6IENhdGVnb3J5CiAgICBraW5kOiBTZWNyZXRLaW5kCiAgICBsYWJlbDogc3RyCiAgICBzZWNyZXQ6IHN0ciA9ICIiCiAgICB1c2VybmFtZTogc3RyID0gIiIKICAgIHByb3ZpZGVyX2lkOiBzdHIgfCBOb25lID0gTm9uZQogICAgbm90ZXM6IHN0ciA9ICIiCiAgICB1cmw6IHN0ciA9ICIiCiAgICAjIElTTy04NjAxIFVUQywgc2V0IGJ5IHRoZSB2YXVsdCBsYXllci4KICAgIGNyZWF0ZWRfYXQ6IHN0ciA9ICIiCiAgICB1cGRhdGVkX2F0OiBzdHIgPSAiIgogICAgIyBQZXItcmVjb3JkIGZsYWdzIHRoZSB1c2VyIGNvbnRyb2xzLgogICAgYWdlbnRfY2FwYWJsZTogYm9vbCA9IFRydWUKICAgIGZhdm91cml0ZTogYm9vbCA9IEZhbHNlCiAgICAjIFBlci1yZWNvcmQgb3JpZ2luIGFsbG93bGlzdCBmb3IgQVVUT0ZJTEwgKEFuZHJvaWQpIGFuZCwgaW4gZnV0dXJlLCB0aGUKICAgICMgYnJva2VyLiBFYWNoIGVudHJ5IGlzIGVpdGhlciBhbiBBbmRyb2lkIHBhY2thZ2UgbmFtZSAoImNvbS5leGFtcGxlLmFwcCIpCiAgICAjIG9yIGEgd2ViIG9yaWdpbiAoImh0dHBzOi8vZXhhbXBsZS5jb20iKS4gQW4gZW1wdHkgbGlzdCBtZWFucyAibm90aGluZyBpcwogICAgIyBwcmUtYXBwcm92ZWQiOiBldmVyeSBmaWxsIGZvciB0aGlzIHJlY29yZCByZXF1aXJlcyBhIGZyZXNoIGh1bWFuCiAgICAjIGFwcHJvdmFsLCBhbmQgdGhlIHVzZXIgY2FuIHRoZW4gYWRkIHRoZSBvcmlnaW4uIEFwcHJvdmluZyAiR2l0SHViIiBvbmNlCiAgICAjIG11c3QgbmV2ZXIgbWVhbiBhIHBoaXNoaW5nIGNsb25lIG9mIEdpdEh1YiBnZXRzIGl0IG5leHQgdGltZS4KICAgICMKICAgICMgVGhpcyBmaWVsZCBpcyBhZGRpdGl2ZSBhbmQgYmFja3dhcmQgY29tcGF0aWJsZTogcmVjb3JkcyB3cml0dGVuIGJlZm9yZQogICAgIyBpdCBleGlzdGVkIGRlc2VyaWFsaXplIHdpdGggYW4gZW1wdHkgbGlzdC4gU2VlIGRvY3MvQU5EUk9JRF9QTEFOLm1kLAogICAgIyAiUGVyLWNyZWRlbnRpYWwgYXBwIGFsbG93bGlzdCAoYSByZWFsIHJlcXVpcmVtZW50LCBub3Qgb3B0aW9uYWwpIi4KICAgIGFsbG93ZWRfb3JpZ2luczogbGlzdFtzdHJdIHwgTm9uZSA9IE5vbmUKCiAgICBkZWYgX19wb3N0X2luaXRfXyhzZWxmKSAtPiBOb25lOgogICAgICAgICMgTm9ybWFsaXNlIG9uY2Ugc28gZXZlcnkgY29uc3VtZXIgY2FuIGFzc3VtZSBhIHJlYWwgbGlzdC4KICAgICAgICBpZiBzZWxmLmFsbG93ZWRfb3JpZ2lucyBpcyBOb25lOgogICAgICAgICAgICBzZWxmLmFsbG93ZWRfb3JpZ2lucyA9IFtdCiAgICAgICAgZWxpZiBpc2luc3RhbmNlKHNlbGYuYWxsb3dlZF9vcmlnaW5zLCBzdHIpOgogICAgICAgICAgICAjIFRvbGVyYXRlIGEgc2luZ2xlIG9yaWdpbiBzdG9yZWQgYmFyZSAoZGVmZW5zaXZlOyBwdXQoKSB3cml0ZXMgYSBsaXN0KS4KICAgICAgICAgICAgc2VsZi5hbGxvd2VkX29yaWdpbnMgPSBbc2VsZi5hbGxvd2VkX29yaWdpbnNdCgogICAgZGVmIGlzX29yaWdpbl9hbGxvd2VkKHNlbGYsIG9yaWdpbjogc3RyKSAtPiBib29sOgogICAgICAgICIiIlRydWUgb25seSBpZiBgb3JpZ2luYCBpcyBvbiB0aGlzIHJlY29yZCdzIGFsbG93bGlzdC4gRXhhY3QgbWF0Y2guCgogICAgICAgIE5vIHdpbGRjYXJkcywgbm8gc3VmZml4IG1hdGNoaW5nOiBhIHN1ZmZpeCBtYXRjaCBpcyBob3cgYSBwaGlzaGluZwogICAgICAgIGNsb25lIChgZXZpbC1naXRodWIuY29tYCkgaW5oZXJpdHMgdHJ1c3QuIEFwcHJvdmFsIGlzIHBlci1vcmlnaW4sCiAgICAgICAgc3RvcmVkIGV4cGxpY2l0bHksIGFuZCByZW1vdmFibGUgYnkgZWRpdGluZyB0aGUgcmVjb3JkLgogICAgICAgICIiIgogICAgICAgIGlmIG5vdCBvcmlnaW46CiAgICAgICAgICAgIHJldHVybiBGYWxzZQogICAgICAgIHJldHVybiBvcmlnaW4gaW4gKHNlbGYuYWxsb3dlZF9vcmlnaW5zIG9yIFtdKQoKICAgIGRlZiBwdWJsaWNfdmlldyhzZWxmKSAtPiBkaWN0OgogICAgICAgICIiIgogICAgICAgIFdoYXQgYW4gYWdlbnQgaXMgYWxsb3dlZCB0byBzZWUuIE5vdGUgdGhlIHRvdGFsIGFic2VuY2Ugb2YgYHNlY3JldGAuCiAgICAgICAgVGhpcyBkaWN0IGlzIHRoZSBvbmx5IHNoYXBlIHRoYXQgY3Jvc3NlcyB0aGUgYnJva2VyIGJvdW5kYXJ5LgogICAgICAgICIiIgogICAgICAgIHJldHVybiB7CiAgICAgICAgICAgICJpZCI6IHNlbGYuaWQsCiAgICAgICAgICAgICJsYWJlbCI6IHNlbGYubGFiZWwsCiAgICAgICAgICAgICJjYXRlZ29yeSI6IHNlbGYuY2F0ZWdvcnkudmFsdWUsCiAgICAgICAgICAgICJraW5kIjogc2VsZi5raW5kLnZhbHVlLAogICAgICAgICAgICAidXNlcm5hbWUiOiBzZWxmLnVzZXJuYW1lLAogICAgICAgICAgICAicHJvdmlkZXJfaWQiOiBzZWxmLnByb3ZpZGVyX2lkLAogICAgICAgICAgICAidXJsIjogc2VsZi51cmwsCiAgICAgICAgICAgICJmYXZvdXJpdGUiOiBzZWxmLmZhdm91cml0ZSwKICAgICAgICB9CgogICAgZGVmIGRpc3BsYXlfd2l0aF9zZWNyZXQoc2VsZikgLT4gc3RyOgogICAgICAgICIiIkZvciB0aGUgaHVtYW4gVUksIGFuZCBvbmx5IGFmdGVyIHRoZSB1c2VyIGhhcyBhdXRoZW50aWNhdGVkLiIiIgogICAgICAgIGJpdHMgPSBbc2VsZi5sYWJlbF0KICAgICAgICBpZiBzZWxmLnVzZXJuYW1lOgogICAgICAgICAgICBiaXRzLmFwcGVuZChzZWxmLnVzZXJuYW1lKQogICAgICAgIGlmIHNlbGYucHJvdmlkZXJfaWQ6CiAgICAgICAgICAgIGJpdHMuYXBwZW5kKGYicHJvdmlkZXI9e3NlbGYucHJvdmlkZXJfaWR9IikKICAgICAgICByZXR1cm4gIiAgIi5qb2luKGJpdHMpCgoKQGRhdGFjbGFzcwpjbGFzcyBQcm92aWRlcjoKICAgICIiIgogICAgQSBkZXN0aW5hdGlvbiB3ZSBhcmUgd2lsbGluZyB0byBzZW5kIGEgY3JlZGVudGlhbCB0by4KCiAgICBUaGUgc2VjdXJpdHkgb2YgdGhlIHdob2xlIGJyb2tlciByZXN0cyBvbiB0aGlzOiBgYmFzZV91cmxgIGFuZCBgYXV0aF9zdHlsZWAKICAgIGNvbWUgZnJvbSB0aGUgdmF1bHQgKHVzZXItY29udHJvbGxlZCwgc2hvd24gaW4gdGhlIFVJKSBhbmQgYXJlIE5FVkVSIHRha2VuCiAgICBmcm9tIGFuIGFnZW50IHJlcXVlc3QuIEFuIGFnZW50IG1heSBjaG9vc2UgKndoaWNoKiBwcm92aWRlciB0byB1c2UsIGJ1dCB0aGUKICAgIGFnZW50IGhhcyBubyBzYXkgaW4gd2hlcmUgdGhlIGJ5dGVzIGdvLgogICAgIiIiCgogICAgaWQ6IHN0cgogICAgbGFiZWw6IHN0cgogICAgY2F0ZWdvcnk6IENhdGVnb3J5CiAgICBiYXNlX3VybDogc3RyCiAgICBhdXRoX3N0eWxlOiBzdHIgPSAiYmVhcmVyIiAgIyBiZWFyZXIgfCBoZWFkZXIgfCBxdWVyeSB8IG5vbmUKICAgIGF1dGhfaGVhZGVyOiBzdHIgPSAiQXV0aG9yaXphdGlvbiIKICAgIGF1dGhfcHJlZml4OiBzdHIgPSAiQmVhcmVyICIKICAgICMgV2hlcmUgaW4gdGhlIHJlcXVlc3QgdGhlIGtleSBnb2VzLCBlLmcuICJhcGlfa2V5IiBmb3IgP2FwaV9rZXk9CiAgICBhdXRoX3F1ZXJ5X3BhcmFtOiBzdHIgfCBOb25lID0gTm9uZQogICAgIyBFeHRyYSBoZWFkZXJzIGV2ZXJ5IHJlcXVlc3QgdG8gdGhpcyBwcm92aWRlciBtdXN0IGNhcnJ5LgogICAgZXh0cmFfaGVhZGVyczogZGljdFtzdHIsIHN0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9ZGljdCkKICAgICMgUGF0aCBwcmVmaXhlcyBhbiBhZ2VudCBtYXkgcmVhY2guIEVtcHR5IG1lYW5zICJvbmx5IHRoZSBiYXNlIHBhdGgiLgogICAgYWxsb3dlZF9wYXRoX3ByZWZpeGVzOiBsaXN0W3N0cl0gPSBmaWVsZChkZWZhdWx0X2ZhY3Rvcnk9bGlzdCkKICAgIGFsbG93ZWRfbWV0aG9kczogbGlzdFtzdHJdID0gZmllbGQoZGVmYXVsdF9mYWN0b3J5PWxhbWJkYTogWyJHRVQiLCAiUE9TVCJdKQogICAgIyBDdXN0b20gcHJvdmlkZXJzIGFyZSB1c2VyLWFkZGVkLCBzbyB0aGV5IGdldCBleHRyYSBzY3J1dGlueS4KICAgIGlzX2N1c3RvbTogYm9vbCA9IEZhbHNlCiAgICBub3Rlczogc3RyID0gIiIK
+"""
+digital_keys.records - the in-memory data model.
+
+These are plain dataclasses. Serialisation to disk is handled by vault.py and
+goes through the AEAD layer, so nothing here needs to worry about encryption.
+
+A note on what is and isn't sensitive:
+  - `secret` is always sensitive.
+  - `username` and `label` are *metadata* but they are still encrypted at rest
+    (we encrypt the whole record blob, not field-by-field), because "which
+    bank am I a customer of" is not something an attacker with a stolen laptop
+    should learn from a hex dump.
+  - Only `id` and `category` sort of need to be readable for the UI to group
+    things, and we keep those out of the record blob entirely.
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from dataclasses import dataclass, field
+from enum import Enum
+
+
+class Category(str, Enum):
+    LLM = "llm"
+    AI_TOOL = "ai_tool"
+    SEARCH = "search"
+    DEV = "dev"
+    BROWSER = "browser"
+    CLOUD = "cloud"
+    LOGIN = "login"
+    FINANCE = "finance"
+    SEED = "seed"
+    NOTE = "note"
+    CUSTOM = "custom"
+
+
+class SecretKind(str, Enum):
+    """How the secret should be presented / injected."""
+
+    API_KEY = "api_key"
+    PASSWORD = "password"
+    SEED_PHRASE = "seed_phrase"
+    OAUTH_REFRESH = "oauth_refresh"
+    TOKEN = "token"
+    PASSPHRASE = "passphrase"
+    NOTE = "note"
+
+
+# Characters that break terminal display, log files and header injection.
+_CONTROL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+
+
+def sanitise_for_header(value: str) -> str:
+    """
+    Make a string safe to place in an HTTP header value.
+
+    Strips control characters (including CR/LF, which is header injection) and
+    normalises unicode so that a homoglyph or zero-width char cannot smuggle a
+    lookalike credential past a human doing a visual comparison.
+    """
+    if not isinstance(value, str):
+        raise TypeError("expected str")
+    cleaned = _CONTROL_RE.sub("", value)
+    # Collapse zero-width and bidi-override characters.
+    cleaned = "".join(
+        ch
+        for ch in cleaned
+        if unicodedata.category(ch) not in ("Cf", "Cc", "Zl", "Zp") or ch == " "
+    )
+    return cleaned.strip()
+
+
+@dataclass
+class Record:
+    """
+    One vault entry.
+
+    `provider_id` is optional: a record with no provider is a plain login, note
+    or seed phrase that has no machine-to-machine use at all.
+    """
+
+    id: str
+    category: Category
+    kind: SecretKind
+    label: str
+    secret: str = ""
+    username: str = ""
+    provider_id: str | None = None
+    notes: str = ""
+    url: str = ""
+    # ISO-8601 UTC, set by the vault layer.
+    created_at: str = ""
+    updated_at: str = ""
+    # Per-record flags the user controls.
+    agent_capable: bool = True
+    favourite: bool = False
+    # Per-record origin allowlist for AUTOFILL (Android) and, in future, the
+    # broker. Each entry is either an Android package name ("com.example.app")
+    # or a web origin ("https://example.com"). An empty list means "nothing is
+    # pre-approved": every fill for this record requires a fresh human
+    # approval, and the user can then add the origin. Approving "GitHub" once
+    # must never mean a phishing clone of GitHub gets it next time.
+    #
+    # This field is additive and backward compatible: records written before
+    # it existed deserialize with an empty list. See docs/ANDROID_PLAN.md,
+    # "Per-credential app allowlist (a real requirement, not optional)".
+    allowed_origins: list[str] | None = None
+
+    def __post_init__(self) -> None:
+        # Normalise once so every consumer can assume a real list.
+        if self.allowed_origins is None:
+            self.allowed_origins = []
+        elif isinstance(self.allowed_origins, str):
+            # Tolerate a single origin stored bare (defensive; put() writes a list).
+            self.allowed_origins = [self.allowed_origins]
+
+    def is_origin_allowed(self, origin: str) -> bool:
+        """True only if `origin` is on this record's allowlist. Exact match.
+
+        No wildcards, no suffix matching: a suffix match is how a phishing
+        clone (`evil-github.com`) inherits trust. Approval is per-origin,
+        stored explicitly, and removable by editing the record.
+        """
+        if not origin:
+            return False
+        return origin in (self.allowed_origins or [])
+
+    def public_view(self) -> dict:
+        """
+        What an agent is allowed to see. Note the total absence of `secret`.
+        This dict is the only shape that crosses the broker boundary.
+        """
+        return {
+            "id": self.id,
+            "label": self.label,
+            "category": self.category.value,
+            "kind": self.kind.value,
+            "username": self.username,
+            "provider_id": self.provider_id,
+            "url": self.url,
+            "favourite": self.favourite,
+        }
+
+    def display_with_secret(self) -> str:
+        """For the human UI, and only after the user has authenticated."""
+        bits = [self.label]
+        if self.username:
+            bits.append(self.username)
+        if self.provider_id:
+            bits.append(f"provider={self.provider_id}")
+        return "  ".join(bits)
+
+
+@dataclass
+class Provider:
+    """
+    A destination we are willing to send a credential to.
+
+    The security of the whole broker rests on this: `base_url` and `auth_style`
+    come from the vault (user-controlled, shown in the UI) and are NEVER taken
+    from an agent request. An agent may choose *which* provider to use, but the
+    agent has no say in where the bytes go.
+    """
+
+    id: str
+    label: str
+    category: Category
+    base_url: str
+    auth_style: str = "bearer"  # bearer | header | query | none
+    auth_header: str = "Authorization"
+    auth_prefix: str = "Bearer "
+    # Where in the request the key goes, e.g. "api_key" for ?api_key=
+    auth_query_param: str | None = None
+    # Extra headers every request to this provider must carry.
+    extra_headers: dict[str, str] = field(default_factory=dict)
+    # Path prefixes an agent may reach. Empty means "only the base path".
+    allowed_path_prefixes: list[str] = field(default_factory=list)
+    allowed_methods: list[str] = field(default_factory=lambda: ["GET", "POST"])
+    # Custom providers are user-added, so they get extra scrutiny.
+    is_custom: bool = False
+    notes: str = ""

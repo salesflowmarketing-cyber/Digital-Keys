@@ -40,3 +40,12 @@ Thumbs.db
 .vscode/
 .idea/
 *.iml
+# Android / Gradle
+android/local.properties
+android/.gradle/
+android/.idea/
+android/captures/
+*.apk
+*.aab
+*.keystore
+*.jks
