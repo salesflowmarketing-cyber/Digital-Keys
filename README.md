@@ -9,7 +9,7 @@ hop, scrubs it from the response, and revokes the token.
 
 No cloud. No account. No telemetry. One program.
 
-**153 passing checks** · **14 built-in providers** · **MIT licensed** · **native desktop GUI**
+**161 passing checks** · **14 built-in providers** · **MIT licensed** · **native desktop GUI**
 
 ---
 
@@ -145,7 +145,7 @@ talking to the same Python broker over loopback. See
 bash install-termux.sh
 dk init
 dk add --label "GitHub" --provider github --kind api_key --category dev --secret "ghp_..."
-dk serve --control-transport tcp        # prints the control port on startup
+dk serve --control-transport tcp --control-port 8788   # pinned: the app's URL survives restarts
 
 # in another Termux session — what the app needs
 dk connect                              # broker URL + control token
@@ -253,13 +253,13 @@ source digital-keys-venv/bin/activate
 dk selftest
 
 # Or individually:
-python -m unittest tests.test_crypto        # 23 crypto / vault tests
+python -m pytest tests/ -q                  # 32 (23 crypto + 8 reveal + 1 agent-flow shim)
 python tests/redteam.py                     # 84 adversarial checks
 python tests/e2e_live.py                    # 29 real-HTTP checks
 python tests/test_agent_flow.py             # 17 agent-flow checks
 ```
 
-153 checks total. The red-team suite covers SSRF, DNS rebinding, path traversal,
+161 checks total. The red-team suite covers SSRF, DNS rebinding, path traversal,
 header injection, token replay, AAD swapping, and vault tampering.
 
 ## 📁 Project structure
@@ -280,7 +280,7 @@ Digital-Keys/
 │   ├── ratelimit.py          # lockout and throttling
 │   └── static/               # app icons
 ├── desktop/agent.py          # agent-side client
-├── tests/                    # 153 checks
+├── tests/                    # 161 checks
 ├── docs/                     # threat model, agent skill, Android plan
 ├── digital-keys.sh           # bootstrap script
 ├── launch.sh                 # desktop launcher

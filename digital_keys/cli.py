@@ -328,6 +328,7 @@ def cmd_serve(args) -> int:
             port=args.port,
             control_transport=args.control_transport,
             lockdown=args.lockdown,
+            control_port=getattr(args, "control_port", 0) or 0,
         )
     except Denied as exc:
         print(f"Cannot start broker: {exc}", file=sys.stderr)
@@ -343,7 +344,7 @@ def cmd_serve(args) -> int:
     runtime.start()
     print(f"dk broker listening on {runtime.agent_url}")
     print("Agent routes : /v1/health /v1/providers /v1/request")
-    print("Control      : /v1/grant /v1/emergency-stop /v1/pending /v1/audit")
+    print("Control      : /v1/grant /v1/emergency-stop /v1/pending /v1/audit /v1/reveal")
     print(f"  {control.describe(runtime.control_mode)}")
     if args.lockdown:
         print(
@@ -352,6 +353,7 @@ def cmd_serve(args) -> int:
             file=sys.stderr,
         )
     print("This service is local-only. Press Ctrl-C to stop.")
+    print("Android app  : run `dk connect` for the control URL + token.")
 
     # Close the listeners on SIGTERM as well as Ctrl-C, so the control socket
     # does not survive as a stale file when the process is killed politely.
@@ -580,6 +582,13 @@ def build_parser() -> argparse.ArgumentParser:
         choices=("auto", "unix", "tcp"),
         default="auto",
         help="how the human control channel is reached (default: unix on POSIX, tcp elsewhere)",
+    )
+    sv.add_argument(
+        "--control-port",
+        type=int,
+        default=0,
+        help="fixed port for the TCP control listener (default: an ephemeral port, "
+        "which changes on every restart — pin it so the Android app's URL survives)",
     )
     sv.add_argument(
         "--lockdown",
