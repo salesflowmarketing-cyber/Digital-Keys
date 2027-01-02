@@ -27,6 +27,9 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   trusted every site in Chrome once Chrome was approved.
 - The approval screen is told whether an origin is already allowlisted instead of warning
   on every fill.
+- Origin strings are now `app:<package>` for apps and `web:<domain>` for browser fields
+  (they used to be the bare package name). Existing allowlist entries in the old form no
+  longer match and will be re-approved once.
 - Android: `INTERNET` permission declared (Android requires it even for loopback sockets)
   and cleartext HTTP allowed for the local broker.
 - Android: passphrase wrap goes through `BiometricPrompt` — an auth-per-use Keystore key
