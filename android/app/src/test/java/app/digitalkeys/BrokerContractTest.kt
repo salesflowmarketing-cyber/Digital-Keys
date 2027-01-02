@@ -1,1 +1,94 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMKCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKLyoqCiAqIENST1NTLUxBTkdVQUdFIENPTlRSQUNUIFRFU1RTIChzdGVwIDEgb2YgZG9jcy9BTkRST0lEX1BMQU4ubWQgYnVpbGQgb3JkZXIpLgogKgogKiBUaGUgdmF1bHQgZm9ybWF0IGFuZCBicm9rZXIgcHJvdG9jb2wgYXJlIHNoYXJlZCBiZXR3ZWVuIHRoZSBQeXRob24gYnJva2VyCiAqIGFuZCB0aGlzIEtvdGxpbiBjbGllbnQuIFRoZXNlIHRlc3RzIHBpbiB0aGUgSlNPTiBzaGFwZXMgYm90aCBzaWRlcyBkZXBlbmQKICogb24sIHNvIGEgY2hhbmdlIG9uIG9uZSBzaWRlIGJyZWFrcyBsb3VkbHkgaGVyZSBpbnN0ZWFkIG9mIHNpbGVudGx5IGluCiAqIHByb2R1Y3Rpb24uCiAqCiAqIE5PVEU6IHRoZXNlIGFyZSBob3N0LXNpZGUgdW5pdCB0ZXN0cyBmb3IgdGhlICp3aXJlIHNoYXBlcyouIFRoZSBLZXlzdG9yZSAvCiAqIFN0cm9uZ0JveCBwYXRoIG5lZWRzIGFuIGluc3RydW1lbnRlZCBkZXZpY2UgdGVzdCAoYXBwL3NyYy9hbmRyb2lkVGVzdCkKICogYW5kIGNhbm5vdCBiZSBjb3ZlcmVkIGhlcmUuCiAqLwpjbGFzcyBCcm9rZXJDb250cmFjdFRlc3QgewoKICAgIC8vIC0tLS0gL3YxL3Byb3ZpZGVycyBzaGFwZSAobWV0YWRhdGEgb25seSwgbm8gc2VjcmV0cykgLS0tLS0tLS0tLS0tLS0tLQoKICAgIEBUZXN0IGZ1biBwcm92aWRlcnNQYXlsb2FkX2hhc05vU2VjcmV0RmllbGRzKCkgewogICAgICAgIHZhbCBwYXlsb2FkID0gIiIiCiAgICAgICAgeyJwcm92aWRlcnMiOlsKICAgICAgICAgIHsiaWQiOiJvcGVuYWkiLCJsYWJlbCI6Ik9wZW5BSSIsImNhdGVnb3J5IjoibGxtIiwKICAgICAgICAgICAiYmFzZV91cmwiOiJodHRwczovL2FwaS5vcGVuYWkuY29tIiwiYXV0aF9zdHlsZSI6ImJlYXJlciIsCiAgICAgICAgICAgImFsbG93ZWRfbWV0aG9kcyI6WyJHRVQiLCJQT1NUIl0sImFsbG93ZWRfcGF0aF9wcmVmaXhlcyI6W10sCiAgICAgICAgICAgInJlY29yZHMiOlsKICAgICAgICAgICAgIHsiaWQiOiJhYmMxMjNkZWY0NTZhYmMxMjNkZWY0NTZhYmMxMjNkZSIsImxhYmVsIjoiT3BlbkFJIiwKICAgICAgICAgICAgICAiY2F0ZWdvcnkiOiJsbG0iLCJraW5kIjoiYXBpX2tleSIsInVzZXJuYW1lIjoiIiwicHJvdmlkZXJfaWQiOiJvcGVuYWkiLAogICAgICAgICAgICAgICJmYXZvdXJpdGUiOmZhbHNlfQogICAgICAgICAgIF19CiAgICAgICAgXX0KICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgdmFsIHJvb3QgPSBKU09OT2JqZWN0KHBheWxvYWQpCiAgICAgICAgdmFsIHByb3ZpZGVycyA9IHJvb3QuZ2V0SlNPTkFycmF5KCJwcm92aWRlcnMiKQogICAgICAgIGFzc2VydEVxdWFscygxLCBwcm92aWRlcnMubGVuZ3RoKCkpCiAgICAgICAgdmFsIHJlYyA9IHByb3ZpZGVycy5nZXRKU09OT2JqZWN0KDApLmdldEpTT05BcnJheSgicmVjb3JkcyIpLmdldEpTT05PYmplY3QoMCkKICAgICAgICBsaXN0T2YoInNlY3JldCIsICJwYXNzcGhyYXNlIiwgInRva2VuIiwgInBhc3N3b3JkIikuZm9yRWFjaCB7IGZvcmJpZGRlbiAtPgogICAgICAgICAgICBhc3NlcnRUcnVlKCJwYXlsb2FkIG11c3QgbmV2ZXIgY2FycnkgJyRmb3JiaWRkZW4nIiwgIXJlYy5oYXMoZm9yYmlkZGVuKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhYmMxMjNkZWY0NTZhYmMxMjNkZWY0NTZhYmMxMjNkZSIsIHJlYy5nZXRTdHJpbmcoImlkIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvcGVuYWkiLCByZWMuZ2V0U3RyaW5nKCJwcm92aWRlcl9pZCIpKQogICAgfQoKICAgIC8vIC0tLS0gL3YxL3JldmVhbCByZXF1ZXN0IHNoYXBlIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIEBUZXN0IGZ1biByZXZlYWxSZXF1ZXN0X3NoYXBlKCkgewogICAgICAgIHZhbCBib2R5ID0gSlNPTk9iamVjdCgpCiAgICAgICAgICAgIC5wdXQoInJlY29yZF9pZCIsICJlNWEwZjgwMzVkYTc0MjU0YWRjNTk5ZTEyN2JlNzk2OSIpCiAgICAgICAgICAgIC5wdXQoInBhc3NwaHJhc2UiLCAieCIpCiAgICAgICAgICAgIC5wdXQoIm9yaWdpbiIsICJjb20uZXhhbXBsZS5hcHAiKQogICAgICAgICAgICAucHV0KCJhcHByb3ZlX25ld19vcmlnaW4iLCBmYWxzZSkKICAgICAgICBhc3NlcnRFcXVhbHMoImU1YTBmODAzNWRhNzQyNTRhZGM1OTllMTI3YmU3OTY5IiwgYm9keS5nZXRTdHJpbmcoInJlY29yZF9pZCIpKQogICAgICAgIGFzc2VydEVxdWFscygiY29tLmV4YW1wbGUuYXBwIiwgYm9keS5nZXRTdHJpbmcoIm9yaWdpbiIpKQogICAgICAgIGFzc2VydEVxdWFscyhmYWxzZSwgYm9keS5nZXRCb29sZWFuKCJhcHByb3ZlX25ld19vcmlnaW4iKSkKICAgIH0KCiAgICAvLyAtLS0tIC92MS9yZXZlYWwgc3VjY2VzcyBzaGFwZSAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgogICAgQFRlc3QgZnVuIHJldmVhbFJlc3BvbnNlX3NoYXBlKCkgewogICAgICAgIHZhbCBvayA9IEpTT05PYmplY3QoCiAgICAgICAgICAgICIiInsicmVjb3JkX2lkIjoieCIsImxhYmVsIjoiR2l0SHViIiwidXNlcm5hbWUiOiJiZW5haWFoIiwic2VjcmV0IjoiczNjcmV0Iiwib3JpZ2luX2FsbG93ZWQiOnRydWV9IiIiCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygiczNjcmV0Iiwgb2suZ2V0U3RyaW5nKCJzZWNyZXQiKSkKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgb2suZ2V0Qm9vbGVhbigib3JpZ2luX2FsbG93ZWQiKSkKCiAgICAgICAgdmFsIGRlbmllZCA9IEpTT05PYmplY3QoCiAgICAgICAgICAgICIiInsiZXJyb3IiOiJvcmlnaW4gbm90IG9uIGFsbG93bGlzdCBmb3IgdGhpcyByZWNvcmQiLCJvcmlnaW4iOiJjb20uZXZpbC5jbG9uZSIsImxhYmVsIjoiR2l0SHViIn0iIiIKICAgICAgICApCiAgICAgICAgYXNzZXJ0VHJ1ZShkZW5pZWQuaGFzKCJlcnJvciIpKQogICAgICAgIGFzc2VydFRydWUoImEgZGVuaWFsIG11c3QgbmV2ZXIgY2FycnkgYSBzZWNyZXQiLCAhZGVuaWVkLmhhcygic2VjcmV0IikpCiAgICB9CgogICAgLy8gLS0tLSAvdjEvcmVxdWVzdCAoY2FwYWJpbGl0eSkgc2hhcGUgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIEBUZXN0IGZ1biBjYXBhYmlsaXR5UmVxdWVzdF9zaGFwZSgpIHsKICAgICAgICB2YWwgYm9keSA9IEpTT05PYmplY3QoKQogICAgICAgICAgICAucHV0KCJ0b2tlbiIsICJjYXBfeHh4IikKICAgICAgICAgICAgLnB1dCgicHJvdmlkZXJfaWQiLCAib3BlbmFpIikKICAgICAgICAgICAgLnB1dCgibWV0aG9kIiwgIlBPU1QiKQogICAgICAgICAgICAucHV0KCJwYXRoIiwgIi92MS9jaGF0L2NvbXBsZXRpb25zIikKICAgICAgICAgICAgLnB1dCgicXVlcnkiLCAiIikKICAgICAgICAgICAgLnB1dCgiaGVhZGVycyIsIEpTT05PYmplY3QoKSkKICAgICAgICAgICAgLnB1dCgiYm9keSIsIEpTT05PYmplY3QoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIi92MS9jaGF0L2NvbXBsZXRpb25zIiwgYm9keS5nZXRTdHJpbmcoInBhdGgiKSkKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICAicGF0aCBtdXN0IHN0YXkgcmVsYXRpdmU7IGFic29sdXRlIFVSTHMgYXJlIHJlZnVzZWQgYnkgZGVzaWduIiwKICAgICAgICAgICAgIWJvZHkuZ2V0U3RyaW5nKCJwYXRoIikuc3RhcnRzV2l0aCgiaHR0cCIpCiAgICAgICAgKQogICAgfQp9Cg==
+package app.digitalkeys
+
+import org.json.JSONObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/**
+ * CROSS-LANGUAGE CONTRACT TESTS (step 1 of docs/ANDROID_PLAN.md build order).
+ *
+ * The vault format and broker protocol are shared between the Python broker
+ * and this Kotlin client. These tests pin the JSON shapes both sides depend
+ * on, so a change on one side breaks loudly here instead of silently in
+ * production.
+ *
+ * NOTE: these are host-side unit tests for the *wire shapes*. The Keystore /
+ * StrongBox path needs an instrumented device test (app/src/androidTest)
+ * and cannot be covered here.
+ */
+class BrokerContractTest {
+
+    // ---- /v1/providers shape (metadata only, no secrets) ----------------
+
+    @Test fun providersPayload_hasNoSecretFields() {
+        val payload = """
+        {"providers":[
+          {"id":"openai","label":"OpenAI","category":"llm",
+           "base_url":"https://api.openai.com","auth_style":"bearer",
+           "allowed_methods":["GET","POST"],"allowed_path_prefixes":[],
+           "records":[
+             {"id":"abc123def456abc123def456abc123de","label":"OpenAI",
+              "category":"llm","kind":"api_key","username":"","provider_id":"openai",
+              "favourite":false}
+           ]}
+        ]}
+        """.trimIndent()
+        val root = JSONObject(payload)
+        val providers = root.getJSONArray("providers")
+        assertEquals(1, providers.length())
+        val rec = providers.getJSONObject(0).getJSONArray("records").getJSONObject(0)
+        listOf("secret", "passphrase", "token", "password").forEach { forbidden ->
+            assertTrue("payload must never carry '$forbidden'", !rec.has(forbidden))
+        }
+        assertEquals("abc123def456abc123def456abc123de", rec.getString("id"))
+        assertEquals("openai", rec.getString("provider_id"))
+    }
+
+    // ---- /v1/reveal request shape ---------------------------------------
+
+    @Test fun revealRequest_shape() {
+        val body = JSONObject()
+            .put("record_id", "e5a0f8035da74254adc599e127be7969")
+            .put("passphrase", "x")
+            .put("origin", "com.example.app")
+            .put("approve_new_origin", false)
+        assertEquals("e5a0f8035da74254adc599e127be7969", body.getString("record_id"))
+        assertEquals("com.example.app", body.getString("origin"))
+        assertEquals(false, body.getBoolean("approve_new_origin"))
+    }
+
+    // ---- /v1/reveal success shape ----------------------------------------
+
+    @Test fun revealResponse_shape() {
+        val ok = JSONObject(
+            """{"record_id":"x","label":"GitHub","username":"benaiah","secret":"s3cret","origin_allowed":true}"""
+        )
+        assertEquals("s3cret", ok.getString("secret"))
+        assertEquals(true, ok.getBoolean("origin_allowed"))
+
+        val denied = JSONObject(
+            """{"error":"origin not on allowlist for this record","origin":"com.evil.clone","label":"GitHub"}"""
+        )
+        assertTrue(denied.has("error"))
+        assertTrue("a denial must never carry a secret", !denied.has("secret"))
+    }
+
+    // ---- /v1/request (capability) shape ----------------------------------
+
+    @Test fun capabilityRequest_shape() {
+        val body = JSONObject()
+            .put("token", "cap_xxx")
+            .put("provider_id", "openai")
+            .put("method", "POST")
+            .put("path", "/v1/chat/completions")
+            .put("query", "")
+            .put("headers", JSONObject())
+            .put("body", JSONObject())
+        assertEquals("/v1/chat/completions", body.getString("path"))
+        assertTrue(
+            "path must stay relative; absolute URLs are refused by design",
+            !body.getString("path").startsWith("http")
+        )
+    }
+}

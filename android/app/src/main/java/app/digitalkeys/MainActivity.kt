@@ -1,1 +1,184 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMKCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkJ1dHRvbgppbXBvcnQgYW5kcm9pZC53aWRnZXQuRWRpdFRleHQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkxpbmVhckxheW91dAppbXBvcnQgYW5kcm9pZC53aWRnZXQuU2Nyb2xsVmlldwppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXcKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0CmltcG9ydCBhcHAuZGlnaXRhbGtleXMuYmlvbWV0cmljLktleXN0b3JlVmF1bHRLZXkKaW1wb3J0IGFwcC5kaWdpdGFsa2V5cy5icm9rZXIuQnJva2VyQnJpZGdlCmltcG9ydCBhcHAuZGlnaXRhbGtleXMuYnJva2VyLkJyb2tlckNvbmZpZ1N0b3JlCgovKioKICogU2V0dXAgKyBzdGF0dXMgc2NyZWVuLgogKgogKiBSZXNwb25zaWJpbGl0aWVzIChvbmx5IHRoZXNlIOKAlCB0aGUgdmF1bHQgaXRzZWxmIGlzIG93bmVkIGJ5IHRoZSBQeXRob24KICogYnJva2VyKToKICogICAxLiBQb2ludCBhdCB0aGUgYnJva2VyIChkZWZhdWx0IGh0dHA6Ly8xMjcuMC4wLjE6ODc4NykuCiAqICAgMi4gU3RvcmUgdGhlIGNvbnRyb2wgdG9rZW4gdGhlIG9wZXJhdG9yIG1pbnRlZCB3aXRoIGBkayB0b2tlbiBzaG93YC4KICogICAzLiBXcmFwIHRoZSB2YXVsdCBwYXNzcGhyYXNlIHVuZGVyIHRoZSBLZXlzdG9yZSBrZXkgKG9uZS10aW1lIHNldHVwLAogKiAgICAgIHJlcXVpcmVzIGEgYmlvbWV0cmljIHNvIHRoZSB3cmFwIGlzIGJvdW5kIHRvIGEgcmVhbCBmaW5nZXIpLgogKiAgIDQuIEVtZXJnZW5jeSBzdG9wLgogKiAgIDUuIEp1bXAgdG8gdGhlIHN5c3RlbSBhdXRvZmlsbCBwaWNrZXIgc28gdGhlIHVzZXIgY2FuIHNlbGVjdCB0aGlzIGFwcC4KICoKICogVGhlIHBhc3NwaHJhc2UgaXMgbmV2ZXIgc3RvcmVkIGluIHBsYWludGV4dCBhbnl3aGVyZS4gU2V0dXAgd3JhcHMgaXQ7CiAqIHJldmVhbHMgdW53cmFwIGl0IGluc2lkZSBhIGJpb21ldHJpYyBjYWxsYmFjayBhbmQgZHJvcCBpdC4KICovCmNsYXNzIE1haW5BY3Rpdml0eSA6IEFjdGl2aXR5KCkgewoKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHN0b3JlOiBCcm9rZXJDb25maWdTdG9yZQogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgc3RhdHVzOiBUZXh0VmlldwogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgdXJsRmllbGQ6IEVkaXRUZXh0CiAgICBwcml2YXRlIGxhdGVpbml0IHZhciB0b2tlbkZpZWxkOiBFZGl0VGV4dAogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgcGFzc3BocmFzZUZpZWxkOiBFZGl0VGV4dAoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgc3RvcmUgPSBCcm9rZXJDb25maWdTdG9yZSh0aGlzKQoKICAgICAgICB2YWwgcm9vdCA9IExpbmVhckxheW91dCh0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIG9yaWVudGF0aW9uID0gTGluZWFyTGF5b3V0LlZFUlRJQ0FMCiAgICAgICAgICAgIHNldFBhZGRpbmcoNDgsIDQ4LCA0OCwgNDgpCiAgICAgICAgfQogICAgICAgIHJvb3QuYWRkVmlldyhUZXh0Vmlldyh0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIHRleHQgPSAiRGlnaXRhbCBLZXlzIgogICAgICAgICAgICB0ZXh0U2l6ZSA9IDI0ZgogICAgICAgIH0pCiAgICAgICAgc3RhdHVzID0gVGV4dFZpZXcodGhpcykuYXBwbHkgeyB0ZXh0U2l6ZSA9IDE0ZiB9CiAgICAgICAgcm9vdC5hZGRWaWV3KHN0YXR1cykKCiAgICAgICAgcm9vdC5hZGRWaWV3KFRleHRWaWV3KHRoaXMpLmFwcGx5IHsgdGV4dCA9ICJcbkJyb2tlciBVUkwgKGxvb3BiYWNrIGRlZmF1bHQpIiB9KQogICAgICAgIHVybEZpZWxkID0gRWRpdFRleHQodGhpcykuYXBwbHkgeyBzZXRUZXh0KHN0b3JlLmJyb2tlclVybCk7IGhpbnQgPSAiaHR0cDovLzEyNy4wLjAuMTo4Nzg3IiB9CiAgICAgICAgcm9vdC5hZGRWaWV3KHVybEZpZWxkKQoKICAgICAgICByb290LmFkZFZpZXcoVGV4dFZpZXcodGhpcykuYXBwbHkgeyB0ZXh0ID0gIlxuQ29udHJvbCB0b2tlbiAoZnJvbSBgZGsgdG9rZW4gc2hvd2ApIiB9KQogICAgICAgIHRva2VuRmllbGQgPSBFZGl0VGV4dCh0aGlzKS5hcHBseSB7IGhpbnQgPSAicGFzdGUgY29udHJvbCB0b2tlbiIgfQogICAgICAgIHJvb3QuYWRkVmlldyh0b2tlbkZpZWxkKQoKICAgICAgICByb290LmFkZFZpZXcoVGV4dFZpZXcodGhpcykuYXBwbHkgeyB0ZXh0ID0gIlxuVmF1bHQgcGFzc3BocmFzZSAoc2V0dXAgb25seSDigJQgd3JhcHBlZCwgbmV2ZXIgc3RvcmVkIHBsYWluKSIgfSkKICAgICAgICBwYXNzcGhyYXNlRmllbGQgPSBFZGl0VGV4dCh0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIGhpbnQgPSAidHlwZSBwYXNzcGhyYXNlIG9uY2UgdG8gd3JhcCBpdCIKICAgICAgICAgICAgaW5wdXRUeXBlID0gYW5kcm9pZC50ZXh0LklucHV0VHlwZS5UWVBFX0NMQVNTX1RFWFQgb3IgYW5kcm9pZC50ZXh0LklucHV0VHlwZS5UWVBFX1RFWFRfVkFSSUFUSU9OX1BBU1NXT1JECiAgICAgICAgfQogICAgICAgIHJvb3QuYWRkVmlldyhwYXNzcGhyYXNlRmllbGQpCgogICAgICAgIHJvb3QuYWRkVmlldyhCdXR0b24odGhpcykuYXBwbHkgewogICAgICAgICAgICB0ZXh0ID0gIlNhdmUgc2V0dGluZ3MiCiAgICAgICAgICAgIHNldE9uQ2xpY2tMaXN0ZW5lciB7IHNhdmVTZXR0aW5ncygpIH0KICAgICAgICB9KQogICAgICAgIHJvb3QuYWRkVmlldyhCdXR0b24odGhpcykuYXBwbHkgewogICAgICAgICAgICB0ZXh0ID0gIldyYXAgcGFzc3BocmFzZSB3aXRoIGZpbmdlcnByaW50IgogICAgICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgeyB3cmFwUGFzc3BocmFzZSgpIH0KICAgICAgICB9KQogICAgICAgIHJvb3QuYWRkVmlldyhCdXR0b24odGhpcykuYXBwbHkgewogICAgICAgICAgICB0ZXh0ID0gIkNoZWNrIGJyb2tlciIKICAgICAgICAgICAgc2V0T25DbGlja0xpc3RlbmVyIHsgY2hlY2tCcm9rZXIoKSB9CiAgICAgICAgfSkKICAgICAgICByb290LmFkZFZpZXcoQnV0dG9uKHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgdGV4dCA9ICJDaG9vc2UgYXMgYXV0b2ZpbGwgc2VydmljZSIKICAgICAgICAgICAgc2V0T25DbGlja0xpc3RlbmVyIHsgb3BlbkF1dG9maWxsUGlja2VyKCkgfQogICAgICAgIH0pCiAgICAgICAgcm9vdC5hZGRWaWV3KEJ1dHRvbih0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIHRleHQgPSAiRU1FUkdFTkNZIFNUT1Ag4oCUIHJldm9rZSBhbGwgZ3JhbnRzIgogICAgICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgeyBlbWVyZ2VuY3lTdG9wKCkgfQogICAgICAgIH0pCgogICAgICAgIHNldENvbnRlbnRWaWV3KFNjcm9sbFZpZXcodGhpcykuYXBwbHkgeyBhZGRWaWV3KHJvb3QpIH0pCiAgICAgICAgcmVmcmVzaFN0YXR1cygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVmcmVzaFN0YXR1cygpIHsKICAgICAgICB2YWwgaGFzV3JhcCA9IHN0b3JlLmhhc1dyYXBwZWRQYXNzcGhyYXNlKCkKICAgICAgICB2YWwgc3Ryb25nQm94ID0gS2V5c3RvcmVWYXVsdEtleS5oYXNTdHJvbmdCb3godGhpcykKICAgICAgICB2YWwgYmlvID0gS2V5c3RvcmVWYXVsdEtleS5oYXNVc2FibGVCaW9tZXRyaWModGhpcykKICAgICAgICBzdGF0dXMudGV4dCA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kTGluZSgiU3Ryb25nQm94IHNlY3VyZSBlbGVtZW50OiAke2lmIChzdHJvbmdCb3gpICJ5ZXMiIGVsc2UgIm5vIChURUUgZmFsbGJhY2spIn0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJGaW5nZXJwcmludCBlbnJvbGxlZDogJHtpZiAoYmlvKSAieWVzIiBlbHNlICJOTyJ9IikKICAgICAgICAgICAgYXBwZW5kTGluZSgiUGFzc3BocmFzZSB3cmFwcGVkOiAke2lmIChoYXNXcmFwKSAieWVzIiBlbHNlICJubyDigJQgcnVuIHNldHVwIn0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJDb250cm9sIHRva2VuOiAke2lmIChzdG9yZS5jb250cm9sVG9rZW4uaXNOdWxsT3JFbXB0eSgpKSAibm90IHNldCIgZWxzZSAic2V0In0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCkKICAgICAgICAgICAgYXBwZW5kKCJCcm9rZXIgbXVzdCBydW4gT1VUU0lERSB0aGUgYWdlbnQgc2FuZGJveCAoVGVybXV4IG9yIGxhcHRvcCkuIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZVNldHRpbmdzKCkgewogICAgICAgIHN0b3JlLmJyb2tlclVybCA9IHVybEZpZWxkLnRleHQudG9TdHJpbmcoKS50cmltKCkuaWZFbXB0eSB7IEJyb2tlckNvbmZpZ1N0b3JlLkRFRkFVTFRfQlJPS0VSX1VSTCB9CiAgICAgICAgc3RvcmUuY29udHJvbFRva2VuID0gdG9rZW5GaWVsZC50ZXh0LnRvU3RyaW5nKCkudHJpbSgpLmlmRW1wdHkgeyBudWxsIH0KICAgICAgICBUb2FzdC5tYWtlVGV4dCh0aGlzLCAiU2F2ZWQiLCBUb2FzdC5MRU5HVEhfU0hPUlQpLnNob3coKQogICAgICAgIHJlZnJlc2hTdGF0dXMoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHdyYXBQYXNzcGhyYXNlKCkgewogICAgICAgIHZhbCBwYXNzID0gcGFzc3BocmFzZUZpZWxkLnRleHQudG9TdHJpbmcoKQogICAgICAgIGlmIChwYXNzLmlzRW1wdHkoKSkgewogICAgICAgICAgICBUb2FzdC5tYWtlVGV4dCh0aGlzLCAiVHlwZSB0aGUgcGFzc3BocmFzZSBmaXJzdCIsIFRvYXN0LkxFTkdUSF9MT05HKS5zaG93KCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmICghS2V5c3RvcmVWYXVsdEtleS5oYXNVc2FibGVCaW9tZXRyaWModGhpcykpIHsKICAgICAgICAgICAgVG9hc3QubWFrZVRleHQodGhpcywgIk5vIGZpbmdlcnByaW50IGVucm9sbGVkIOKAlCBhZGQgb25lIGluIFNldHRpbmdzIGZpcnN0IiwgVG9hc3QuTEVOR1RIX0xPTkcpLnNob3coKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGtleSA9IEtleXN0b3JlVmF1bHRLZXkuZ2V0T3JDcmVhdGVLZXkodGhpcywgS2V5c3RvcmVWYXVsdEtleS5BdXRoTW9kZS5CSU9NRVRSSUNfU1RST05HX09OTFkpCiAgICAgICAgICAgIHZhbCB3cmFwcGVkID0gS2V5c3RvcmVWYXVsdEtleS53cmFwKGtleSwgcGFzcy50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkpCiAgICAgICAgICAgIHN0b3JlLndyYXBwZWRQYXNzcGhyYXNlID0gS2V5c3RvcmVWYXVsdEtleS5lbmNvZGUod3JhcHBlZCkKICAgICAgICAgICAgcGFzc3BocmFzZUZpZWxkLnNldFRleHQoIiIpCiAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICJQYXNzcGhyYXNlIHdyYXBwZWQuIEl0IGlzIG5vdyBmaW5nZXJwcmludC1nYXRlZC4iLCBUb2FzdC5MRU5HVEhfTE9ORykuc2hvdygpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KHRoaXMsICJXcmFwIGZhaWxlZDogJHtlLm1lc3NhZ2V9IiwgVG9hc3QuTEVOR1RIX0xPTkcpLnNob3coKQogICAgICAgIH0KICAgICAgICByZWZyZXNoU3RhdHVzKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGVja0Jyb2tlcigpIHsKICAgICAgICBUaHJlYWQgewogICAgICAgICAgICB2YWwgYnJpZGdlID0gQnJva2VyQnJpZGdlKHN0b3JlLmJyb2tlclVybCwgc3RvcmUuY29udHJvbFRva2VuKQogICAgICAgICAgICB2YWwgcmVzID0gYnJpZGdlLmhlYWx0aCgpCiAgICAgICAgICAgIHJ1bk9uVWlUaHJlYWQgewogICAgICAgICAgICAgICAgdmFsIG1zZyA9IHdoZW4gKHJlcykgewogICAgICAgICAgICAgICAgICAgIGlzIEJyb2tlckJyaWRnZS5SZXN1bHQuT2sgLT4gIkJyb2tlciBPSzogJHtyZXMuanNvbn0iCiAgICAgICAgICAgICAgICAgICAgaXMgQnJva2VyQnJpZGdlLlJlc3VsdC5FcnIgLT4gIkJyb2tlciBlcnJvciAke3Jlcy5zdGF0dXN9OiAke3Jlcy5tZXNzYWdlfSIKICAgICAgICAgICAgICAgICAgICBpcyBCcm9rZXJCcmlkZ2UuUmVzdWx0LlVucmVhY2hhYmxlIC0+ICJCcm9rZXIgdW5yZWFjaGFibGU6ICR7cmVzLndoeX0iCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBUb2FzdC5tYWtlVGV4dCh0aGlzLCBtc2csIFRvYXN0LkxFTkdUSF9MT05HKS5zaG93KCkKICAgICAgICAgICAgfQogICAgICAgIH0uc3RhcnQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVtZXJnZW5jeVN0b3AoKSB7CiAgICAgICAgVGhyZWFkIHsKICAgICAgICAgICAgdmFsIGJyaWRnZSA9IEJyb2tlckJyaWRnZShzdG9yZS5icm9rZXJVcmwsIHN0b3JlLmNvbnRyb2xUb2tlbikKICAgICAgICAgICAgdmFsIHJlcyA9IGJyaWRnZS5lbWVyZ2VuY3lTdG9wKCkKICAgICAgICAgICAgcnVuT25VaVRocmVhZCB7CiAgICAgICAgICAgICAgICB2YWwgbXNnID0gd2hlbiAocmVzKSB7CiAgICAgICAgICAgICAgICAgICAgaXMgQnJva2VyQnJpZGdlLlJlc3VsdC5PayAtPiAiQWxsIGdyYW50cyByZXZva2VkOiAke3Jlcy5qc29uPy5vcHRJbnQoInJldm9rZWQiKX0iCiAgICAgICAgICAgICAgICAgICAgaXMgQnJva2VyQnJpZGdlLlJlc3VsdC5FcnIgLT4gIlN0b3AgZmFpbGVkICgke3Jlcy5zdGF0dXN9KTogJHtyZXMubWVzc2FnZX0iCiAgICAgICAgICAgICAgICAgICAgaXMgQnJva2VyQnJpZGdlLlJlc3VsdC5VbnJlYWNoYWJsZSAtPiAiQnJva2VyIHVucmVhY2hhYmxlOiAke3Jlcy53aHl9IgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVG9hc3QubWFrZVRleHQodGhpcywgbXNnLCBUb2FzdC5MRU5HVEhfTE9ORykuc2hvdygpCiAgICAgICAgICAgIH0KICAgICAgICB9LnN0YXJ0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvcGVuQXV0b2ZpbGxQaWNrZXIoKSB7CiAgICAgICAgLy8gQW5kcm9pZCA4LjArIGF1dG9maWxsIHBpY2tlci4gV3JhcHBlZCBkZWZlbnNpdmVseTogb24gc29tZSBPRU0KICAgICAgICAvLyBidWlsZHMgdGhlIGludGVudCBtYXkgbm90IHJlc29sdmUuCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgc3RhcnRBY3Rpdml0eSgKICAgICAgICAgICAgICAgIEludGVudChTZXR0aW5ncy5BQ1RJT05fUkVRVUVTVF9TRVRfQVVUT0ZJTExfU0VSVklDRSkKICAgICAgICAgICAgICAgICAgICAuc2V0RGF0YShhbmRyb2lkLm5ldC5VcmkucGFyc2UoInBhY2thZ2U6JHBhY2thZ2VOYW1lIikpCiAgICAgICAgICAgICkKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgVG9hc3QubWFrZVRleHQoCiAgICAgICAgICAgICAgICB0aGlzLAogICAgICAgICAgICAgICAgIk9wZW4gU2V0dGluZ3Mg4oaSIFBhc3N3b3JkcyAmIGF1dG9maWxsIGFuZCBwaWNrIERpZ2l0YWwgS2V5cyIsCiAgICAgICAgICAgICAgICBUb2FzdC5MRU5HVEhfTE9ORwogICAgICAgICAgICApLnNob3coKQogICAgICAgIH0KICAgIH0KfQo=
+package app.digitalkeys
+
+import android.app.Activity
+import android.content.Intent
+import android.os.Bundle
+import android.provider.Settings
+import android.widget.Button
+import android.widget.EditText
+import android.widget.LinearLayout
+import android.widget.ScrollView
+import android.widget.TextView
+import android.widget.Toast
+import app.digitalkeys.biometric.KeystoreVaultKey
+import app.digitalkeys.broker.BrokerBridge
+import app.digitalkeys.broker.BrokerConfigStore
+
+/**
+ * Setup + status screen.
+ *
+ * Responsibilities (only these — the vault itself is owned by the Python
+ * broker):
+ *   1. Point at the broker (default http://127.0.0.1:8787).
+ *   2. Store the control token the operator minted with `dk token show`.
+ *   3. Wrap the vault passphrase under the Keystore key (one-time setup,
+ *      requires a biometric so the wrap is bound to a real finger).
+ *   4. Emergency stop.
+ *   5. Jump to the system autofill picker so the user can select this app.
+ *
+ * The passphrase is never stored in plaintext anywhere. Setup wraps it;
+ * reveals unwrap it inside a biometric callback and drop it.
+ */
+class MainActivity : Activity() {
+
+    private lateinit var store: BrokerConfigStore
+    private lateinit var status: TextView
+    private lateinit var urlField: EditText
+    private lateinit var tokenField: EditText
+    private lateinit var passphraseField: EditText
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        store = BrokerConfigStore(this)
+
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(48, 48, 48, 48)
+        }
+        root.addView(TextView(this).apply {
+            text = "Digital Keys"
+            textSize = 24f
+        })
+        status = TextView(this).apply { textSize = 14f }
+        root.addView(status)
+
+        root.addView(TextView(this).apply { text = "\nBroker URL (loopback default)" })
+        urlField = EditText(this).apply { setText(store.brokerUrl); hint = "http://127.0.0.1:8787" }
+        root.addView(urlField)
+
+        root.addView(TextView(this).apply { text = "\nControl token (from `dk token show`)" })
+        tokenField = EditText(this).apply { hint = "paste control token" }
+        root.addView(tokenField)
+
+        root.addView(TextView(this).apply { text = "\nVault passphrase (setup only — wrapped, never stored plain)" })
+        passphraseField = EditText(this).apply {
+            hint = "type passphrase once to wrap it"
+            inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
+        }
+        root.addView(passphraseField)
+
+        root.addView(Button(this).apply {
+            text = "Save settings"
+            setOnClickListener { saveSettings() }
+        })
+        root.addView(Button(this).apply {
+            text = "Wrap passphrase with fingerprint"
+            setOnClickListener { wrapPassphrase() }
+        })
+        root.addView(Button(this).apply {
+            text = "Check broker"
+            setOnClickListener { checkBroker() }
+        })
+        root.addView(Button(this).apply {
+            text = "Choose as autofill service"
+            setOnClickListener { openAutofillPicker() }
+        })
+        root.addView(Button(this).apply {
+            text = "EMERGENCY STOP — revoke all grants"
+            setOnClickListener { emergencyStop() }
+        })
+
+        setContentView(ScrollView(this).apply { addView(root) })
+        refreshStatus()
+    }
+
+    private fun refreshStatus() {
+        val hasWrap = store.hasWrappedPassphrase()
+        val strongBox = KeystoreVaultKey.hasStrongBox(this)
+        val bio = KeystoreVaultKey.hasUsableBiometric(this)
+        status.text = buildString {
+            appendLine("StrongBox secure element: ${if (strongBox) "yes" else "no (TEE fallback)"}")
+            appendLine("Fingerprint enrolled: ${if (bio) "yes" else "NO"}")
+            appendLine("Passphrase wrapped: ${if (hasWrap) "yes" else "no — run setup"}")
+            appendLine("Control token: ${if (store.controlToken.isNullOrEmpty()) "not set" else "set"}")
+            appendLine()
+            append("Broker must run OUTSIDE the agent sandbox (Termux or laptop).")
+        }
+    }
+
+    private fun saveSettings() {
+        store.brokerUrl = urlField.text.toString().trim().ifEmpty { BrokerConfigStore.DEFAULT_BROKER_URL }
+        store.controlToken = tokenField.text.toString().trim().ifEmpty { null }
+        Toast.makeText(this, "Saved", Toast.LENGTH_SHORT).show()
+        refreshStatus()
+    }
+
+    private fun wrapPassphrase() {
+        val pass = passphraseField.text.toString()
+        if (pass.isEmpty()) {
+            Toast.makeText(this, "Type the passphrase first", Toast.LENGTH_LONG).show()
+            return
+        }
+        if (!KeystoreVaultKey.hasUsableBiometric(this)) {
+            Toast.makeText(this, "No fingerprint enrolled — add one in Settings first", Toast.LENGTH_LONG).show()
+            return
+        }
+        try {
+            val key = KeystoreVaultKey.getOrCreateKey(this, KeystoreVaultKey.AuthMode.BIOMETRIC_STRONG_ONLY)
+            val wrapped = KeystoreVaultKey.wrap(key, pass.toByteArray(Charsets.UTF_8))
+            store.wrappedPassphrase = KeystoreVaultKey.encode(wrapped)
+            passphraseField.setText("")
+            Toast.makeText(this, "Passphrase wrapped. It is now fingerprint-gated.", Toast.LENGTH_LONG).show()
+        } catch (e: Exception) {
+            Toast.makeText(this, "Wrap failed: ${e.message}", Toast.LENGTH_LONG).show()
+        }
+        refreshStatus()
+    }
+
+    private fun checkBroker() {
+        Thread {
+            val bridge = BrokerBridge(store.brokerUrl, store.controlToken)
+            val res = bridge.health()
+            runOnUiThread {
+                val msg = when (res) {
+                    is BrokerBridge.Result.Ok -> "Broker OK: ${res.json}"
+                    is BrokerBridge.Result.Err -> "Broker error ${res.status}: ${res.message}"
+                    is BrokerBridge.Result.Unreachable -> "Broker unreachable: ${res.why}"
+                }
+                Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
+            }
+        }.start()
+    }
+
+    private fun emergencyStop() {
+        Thread {
+            val bridge = BrokerBridge(store.brokerUrl, store.controlToken)
+            val res = bridge.emergencyStop()
+            runOnUiThread {
+                val msg = when (res) {
+                    is BrokerBridge.Result.Ok -> "All grants revoked: ${res.json?.optInt("revoked")}"
+                    is BrokerBridge.Result.Err -> "Stop failed (${res.status}): ${res.message}"
+                    is BrokerBridge.Result.Unreachable -> "Broker unreachable: ${res.why}"
+                }
+                Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
+            }
+        }.start()
+    }
+
+    private fun openAutofillPicker() {
+        // Android 8.0+ autofill picker. Wrapped defensively: on some OEM
+        // builds the intent may not resolve.
+        try {
+            startActivity(
+                Intent(Settings.ACTION_REQUEST_SET_AUTOFILL_SERVICE)
+                    .setData(android.net.Uri.parse("package:$packageName"))
+            )
+        } catch (e: Exception) {
+            Toast.makeText(
+                this,
+                "Open Settings → Passwords & autofill and pick Digital Keys",
+                Toast.LENGTH_LONG
+            ).show()
+        }
+    }
+}

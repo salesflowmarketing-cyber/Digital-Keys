@@ -1,1 +1,59 @@
-cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKQogICAgaWQoIm9yZy5qZXRicmFpbnMua290bGluLmFuZHJvaWQiKQp9CgphbmRyb2lkIHsKICAgIG5hbWVzcGFjZSA9ICJhcHAuZGlnaXRhbGtleXMiCiAgICBjb21waWxlU2RrID0gMzUKCiAgICBkZWZhdWx0Q29uZmlnIHsKICAgICAgICBhcHBsaWNhdGlvbklkID0gImFwcC5kaWdpdGFsa2V5cyIKICAgICAgICBtaW5TZGsgPSAzMAogICAgICAgIHRhcmdldFNkayA9IDM1CiAgICAgICAgdmVyc2lvbkNvZGUgPSAxCiAgICAgICAgdmVyc2lvbk5hbWUgPSAiMC4xLjAiCiAgICAgICAgLy8gMzAgPSBzZXRVc2VyQXV0aGVudGljYXRpb25QYXJhbWV0ZXJzKCkgKHBlci11c2UgdGltZW91dCArIGF1dGhlbnRpY2F0b3IKICAgICAgICAvLyB0eXBlcykgd2hpY2ggaXMgdGhlIGNvcmUgb2YgdGhlIGJpb21ldHJpYyBiaW5kaW5nLiBBbmRyb2lkIDExLgogICAgICAgIC8vIFlvdXIgR2FsYXh5IFMyNSBzaGlwcyBBbmRyb2lkIDE3LCBzbyB0aGlzIGlzIG5vdCBhIGxpbWl0YXRpb24gaW4KICAgICAgICAvLyBwcmFjdGljZTsgaXQganVzdCBtZWFucyB0aGUgYXBwIHdvbid0IHByZXRlbmQgdG8gc3VwcG9ydCAyOC8yOQogICAgICAgIC8vIHdoaWxlIGNhbGxpbmcgYW4gQVBJIHRoYXQgaXNuJ3QgdGhlcmUuCiAgICAgICAgbWluU2RrID0gMzAKICAgIH0KCiAgICBidWlsZFR5cGVzIHsKICAgICAgICByZWxlYXNlIHsKICAgICAgICAgICAgaXNNaW5pZnlFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBwcm9ndWFyZEZpbGVzKAogICAgICAgICAgICAgICAgZ2V0RGVmYXVsdFByb2d1YXJkRmlsZSgicHJvZ3VhcmQtYW5kcm9pZC1vcHRpbWl6ZS50eHQiKSwKICAgICAgICAgICAgICAgICJwcm9ndWFyZC1ydWxlcy5wcm8iCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgZGVidWcgewogICAgICAgICAgICBpc01pbmlmeUVuYWJsZWQgPSBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSA9IEphdmFWZXJzaW9uLlZFUlNJT05fMTcKICAgICAgICB0YXJnZXRDb21wYXRpYmlsaXR5ID0gSmF2YVZlcnNpb24uVkVSU0lPTl8xNwogICAgfQogICAga290bGluT3B0aW9ucyB7CiAgICAgICAganZtVGFyZ2V0ID0gIjE3IgogICAgfQoKICAgIHBhY2thZ2luZyB7CiAgICAgICAgcmVzb3VyY2VzIHsKICAgICAgICAgICAgZXhjbHVkZXMgKz0gIi9NRVRBLUlORi97QUwyLjAsTEdQTDIuMX0iCiAgICAgICAgfQogICAgfQp9CgpkZXBlbmRlbmNpZXMgewogICAgLy8gQmlvbWV0cmljUHJvbXB0IChhbmRyb2lkeCkg4oCUIHRoZSBvbmx5IGZyYW1ld29yayBVSSB3ZSBuZWVkLgogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LmJpb21ldHJpYzpiaW9tZXRyaWM6MS4yLjAtYWxwaGEwNSIpCiAgICAvLyBFbmNyeXB0ZWRTaGFyZWRQcmVmZXJlbmNlcyBmb3IgbG9jYWwgY29uZmlnIChjb250cm9sIHRva2VuLCBVUkwpLgogICAgaW1wbGVtZW50YXRpb24oImFuZHJvaWR4LnNlY3VyaXR5OnNlY3VyaXR5LWNyeXB0bzoxLjEuMC1hbHBoYTA2IikKICAgIGltcGxlbWVudGF0aW9uKCJhbmRyb2lkeC5jb3JlOmNvcmUta3R4OjEuMTMuMSIpCgogICAgdGVzdEltcGxlbWVudGF0aW9uKCJvcmcuanNvbjpqc29uOjIwMjQwMzAzIikKICAgIHRlc3RJbXBsZW1lbnRhdGlvbigianVuaXQ6anVuaXQ6NC4xMy4yIikKfQo=
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
+android {
+    namespace = "app.digitalkeys"
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = "app.digitalkeys"
+        // 30 = setUserAuthenticationParameters() (per-use timeout + authenticator
+        // types), the core of the biometric binding. Android 11.
+        minSdk = 30
+        targetSdk = 35
+        versionCode = 1
+        versionName = "0.1.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+        debug {
+            isMinifyEnabled = false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    // BiometricPrompt (androidx) — the only framework UI we need.
+    implementation("androidx.biometric:biometric:1.2.0-alpha05")
+    // EncryptedSharedPreferences for local config (control token, URL).
+    implementation("androidx.security:security-crypto:1.1.0-alpha06")
+    implementation("androidx.core:core-ktx:1.13.1")
+    // FragmentActivity — androidx.biometric's prompt is hosted by one.
+    implementation("androidx.fragment:fragment-ktx:1.8.3")
+
+    testImplementation("org.json:json:20240303")
+    testImplementation("junit:junit:4.13.2")
+}

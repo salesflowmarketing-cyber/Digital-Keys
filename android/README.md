@@ -1,1 +1,109 @@
-IyBEaWdpdGFsIEtleXMg4oCUIEFuZHJvaWQKClRoZSBBbmRyb2lkIGNsaWVudCBmb3IgRGlnaXRhbCBLZXlzOiBhIGNyZWRlbnRpYWwgdmF1bHQgdGhhdCBhZ2VudHMgY2FuICoqdXNlIHdpdGhvdXQgZXZlciBzZWVpbmcqKi4KClN0YXR1czogKipzb3VyY2UgY29tcGxldGUsIG5vdCB5ZXQgYnVpbHQqKi4gV3JpdHRlbiBhZ2FpbnN0IGBkb2NzL0FORFJPSURfUExBTi5tZGAuIE5vIEFQSyBoYXMgYmVlbgpwcm9kdWNlZCB5ZXQg4oCUIHNlZSAiQnVpbGRpbmciIGJlbG93LgoKIyMgV2hhdCB0aGlzIGlzCgpBIHRoaW4gQW5kcm9pZCBmcm9udC1lbmQgb3ZlciB0aGUgZXhpc3RpbmcgUHl0aG9uIGJyb2tlci4gSXQgZG9lcyAqKm5vdCoqIHJlaW1wbGVtZW50IHRoZSBjcnlwdG86CgotICoqYHZhdWx0Lmpzb25gIGZvcm1hdCBhbmQgdGhlIGJyb2tlciBhcmUgdW5jaGFuZ2VkKiog4oCUIHRoZSBzYW1lIFB5dGhvbiBjb2RlIHRoYXQgcnVucyBvbiBGZWRvcmEuCi0gVGhpcyBhcHAgYWRkcyB0aGUgdHdvIHRoaW5ncyBBbmRyb2lkIHVuaXF1ZWx5IHJlcXVpcmVzOiBhICoqYmlvbWV0cmljIGdhdGUqKiAodGhlIHZhdWx0IGtleSBpcyB3cmFwcGVkCiAgYnkgYSBrZXkgbGl2aW5nIGluIHRoZSBBbmRyb2lkIEtleXN0b3JlIC8gU3Ryb25nQm94KSBhbmQgYW4gKipBdXRvZmlsbCBzZXJ2aWNlKiogKHN5c3RlbS13aWRlIGZpbGwpLgotIEFuIEFJIGFnZW50IHN0aWxsIG5ldmVyIHNlZXMgYSBzZWNyZXQuIEl0IGFza3M7IHRoZSBodW1hbiBhcHByb3ZlcyB3aXRoIGEgZmluZ2VycHJpbnQ7IHRoZSBicm9rZXIKICBpbmplY3RzIGF0IHRoZSBsYXN0IGhvcDsgdGhlIHRva2VuIGRpZXMgYWZ0ZXIgb25lIHVzZS4KCiMjIFNlY3VyaXR5IHBvc3R1cmUKCnwgQ29udHJvbCB8IE1lY2hhbmlzbSB8CnwtLS18LS0tfAp8IFZhdWx0IGtleSB3cmFwcGluZyB8IEFFUy0yNTYga2V5IGdlbmVyYXRlZCAqKmluc2lkZSB0aGUgQW5kcm9pZCBLZXlzdG9yZSoqIChTdHJvbmdCb3ggd2hlcmUgYXZhaWxhYmxlKSwgYEJJT01FVFJJQ19TVFJPTkdgLCBhdXRoIG9uIGV2ZXJ5IHVzZSB8CnwgS2V5IGludmFsaWRhdGlvbiB8IEVucm9sbGluZyBhIG5ldyBiaW9tZXRyaWMgZGVzdHJveXMgdGhlIHdyYXBwaW5nIGtleSB8CnwgQ2xvdWQgYmFja3VwIHwgYGFuZHJvaWQ6YWxsb3dCYWNrdXA9ImZhbHNlImAgKipwbHVzKiogYGRhdGFfZXh0cmFjdGlvbl9ydWxlcy54bWxgIChjbG91ZCArIGRldmljZSB0cmFuc2ZlciBib3RoIGV4Y2x1ZGVkKSB8CnwgTmV0d29yayB8ICoqTm8gSU5URVJORVQgcGVybWlzc2lvbiBkZWNsYXJlZC4qKiBUaGUgYnJva2VyIGlzIGxvb3BiYWNrLW9ubHkgKDEyNy4wLjAuMSksIHdoaWNoIEFuZHJvaWQgZG9lcyBub3QgZ2F0ZSBiZWhpbmQgSU5URVJORVQgfAp8IFBlcm1pc3Npb25zIGhlbGQgfCAqKk5vbmUuKiogTm8gc3RvcmFnZSwgbm8gb3ZlcmxheSwgbm8gbm90aWZpY2F0aW9ucyB8CnwgQXV0b2ZpbGwgfCBMYWJlbHMgb25seSBpbiBgRmlsbFJlc3BvbnNlYDsgcGxhaW50ZXh0IGV4aXN0cyBvbmx5IGFmdGVyIHBlci11c2UgYmlvbWV0cmljIGFwcHJvdmFsLCBmb3IgdGhlIGFwcHJvdmVkIGZpZWxkcywgb25jZSB8CnwgT3JpZ2luIGFsbG93bGlzdCB8IFBlci1yZWNvcmQgYGFsbG93ZWRfb3JpZ2luc2AgZW5mb3JjZWQgc2VydmVyLXNpZGUgYnkgYC92MS9yZXZlYWxgIHwKCiMjIEJyb2tlciBwbGFjZW1lbnQg4oCUIHJlYWQgdGhpcyBiZWZvcmUgYnVpbGRpbmcKClRoZSBicm9rZXIgKiptdXN0IG5vdCBydW4gaW4gdGhlIGFnZW50J3Mgc2FuZGJveCoqLiBJZiB0aGUgdmF1bHQgbGl2ZXMgc29tZXdoZXJlIHRoZSBhZ2VudCBjYW4gcmVhZCwKdGhlIGd1YXJhbnRlZSBpcyB2b2lkLgoKUnVubmFibGUgcGxhY2VtZW50cywgaW4gb3JkZXIgb2YgcHJlZmVyZW5jZToKCjEuICoqQnVuZGxlZCB3aXRoIHRoaXMgYXBwKiogKHBsYW5uZWQpIOKAlCB0aGUgYnJva2VyIHByb2Nlc3MgcnVucyB1bmRlciB0aGUgYXBwJ3Mgb3duIHByaXZhdGUgc3RvcmFnZS4KICAgVGhlIGFnZW50IHNhbmRib3ggY2Fubm90IHJlYWQgaXQgKHZlcmlmaWVkOiB0aGUgc2FuZGJveCBjYW5ub3Qgc2VlIGAvZGF0YS9kYXRhYCBhdCBhbGwpLgoyLiAqKlRlcm11eCoqIG9uIHRoZSBzYW1lIGRldmljZSDigJQgc2VwYXJhdGUgYXBwLCBzZXBhcmF0ZSBVSUQuIFJlYWNoYWJsZSBvdmVyIGxvb3BiYWNrLgozLiAqKkxhcHRvcCBvbiB0aGUgTEFOL1RhaWxzY2FsZSoqIOKAlCB1c2UgYC0tYWxsb3ctcHJpdmF0ZWA7IHN0aWxsIHRoZSBzYW1lIFB5dGhvbiBicm9rZXIuCgpBbGwgdGhyZWUgc3BlYWsgdGhlIHNhbWUgcHJvdG9jb2wuIFRoaXMgYXBwIGFsd2F5cyB0YWxrcyBIVFRQIHRvIGBCcm9rZXJCcmlkZ2VgJ3MgYmFzZSBVUkwgcmVnYXJkbGVzcy4KCiMjIyBDcmVkZW50aWFsIGNoYW5uZWxzIChkbyBub3QgY29uZmxhdGUpCgp8IENoYW5uZWwgfCBQcm92ZXMgfCBVc2VkIGJ5IHwKfC0tLXwtLS18LS0tfAp8IENhcGFiaWxpdHkgdG9rZW4gfCAiaHVtYW4gYXBwcm92ZWQgKnRoaXMgb25lIGNhbGwqIiB8IEFnZW50IOKGkiBicm9rZXIgKGAvdjEvcmVxdWVzdGApIHwKfCBDb250cm9sIHRva2VuIChiZWFyZXIpIHwgInRoaXMgaXMgdGhlIG9wZXJhdG9yJ3MgcHJvY2VzcyIgfCBUaGlzIGFwcCDihpIgY29udHJvbCByb3V0ZXMgfAp8IFZhdWx0IHBhc3NwaHJhc2UgfCAidGhlIHZhdWx0IHNob3VsZCBvcGVuIG5vdyIgfCBTZWNvbmQgZmFjdG9yIG9uIGdyYW50L3JldmVhbCB8CgpUaGUgcGFzc3BocmFzZSBpcyAqKm5ldmVyIHN0b3JlZCBpbiBwbGFpbnRleHQqKiBhbmQgbmV2ZXIgcmVhZCBmcm9tIHRoZSBlbnZpcm9ubWVudCBieSB0aGlzIGFwcC4KQXQgc2V0dXAgaXQgaXMgd3JhcHBlZCBieSB0aGUgS2V5c3RvcmUga2V5OyBhdCByZXZlYWwgdGltZSBpdCBpcyB1bndyYXBwZWQgKm9ubHkqIGluc2lkZSBhCmJpb21ldHJpYy1hdXRoZW50aWNhdGVkIGNhbGxiYWNrIGFuZCBkcm9wcGVkIGltbWVkaWF0ZWx5LgoKIyMgTGF5b3V0CgpgYGAKYXBwL3NyYy9tYWluL2phdmEvYXBwL2RpZ2l0YWxrZXlzLwogIERpZ2l0YWxLZXlzQXBwLmt0ICAgICAgICAgICAgYXBwbGljYXRpb24gc2hlbGwgKG5vIHVubG9ja2VkIHN0YXRlLCBldmVyKQogIE1haW5BY3Rpdml0eS5rdCAgICAgICAgICAgICAgc2V0dXA6IGJyb2tlciBVUkwsIGNvbnRyb2wgdG9rZW4sIHBhc3NwaHJhc2Ugd3JhcCwgZW1lcmdlbmN5IHN0b3AKICBiaW9tZXRyaWMvCiAgICBLZXlzdG9yZVZhdWx0S2V5Lmt0ICAgICAgICBTdHJvbmdCb3gvVEVFIGtleSwgd3JhcC91bndyYXAsIENyeXB0b09iamVjdCBiaW5kaW5nCiAgYnJva2VyLwogICAgQnJva2VyQnJpZGdlLmt0ICAgICAgICAgICAgSFRUUCBjbGllbnQgZm9yIHRoZSBQeXRob24gYnJva2VyIChhZ2VudCArIGNvbnRyb2wgcm91dGVzKQogICAgQnJva2VyQ29uZmlnU3RvcmUua3QgICAgICAgRW5jcnlwdGVkU2hhcmVkUHJlZmVyZW5jZXM6IFVSTCwgY29udHJvbCB0b2tlbiwgd3JhcHBlZCBwYXNzcGhyYXNlCiAgYXV0b2ZpbGwvCiAgICBWYXVsdEF1dG9maWxsU2VydmljZS5rdCAgICBvbkZpbGxSZXF1ZXN0IChsYWJlbHMgb25seSkgLyBvblNhdmVSZXF1ZXN0IChyZWZ1c2VkKQogICAgQXBwcm92ZUFjdGl2aXR5Lmt0ICAgICAgICAgcGVyLXVzZSBiaW9tZXRyaWMgZ2F0ZSAtPiBhdXRoZW50aWNhdGVkIERhdGFzZXQKYXBwL3NyYy9tYWluL3Jlcy94bWwvCiAgYXV0b2ZpbGxfc2VydmljZS54bWwgICAgICAgICBwcm92aWRlciBkZXNjcmlwdG9yCiAgZGF0YV9leHRyYWN0aW9uX3J1bGVzLnhtbCAgICBiYWNrdXAgZXhjbHVzaW9ucwphcHAvc3JjL21haW4vQW5kcm9pZE1hbmlmZXN0LnhtbApgYGAKCiMjIEJ1aWxkaW5nCgpSZXF1aXJlcyBKREsgMTcrIGFuZCB0aGUgQW5kcm9pZCBTREsgKEFQSSAzNSkuIE9uIGEgRmVkb3JhIGhvc3Q6CgpgYGBiYXNoCnN1ZG8gZG5mIGluc3RhbGwgamF2YS0yMS1vcGVuamRrIEBkZXZlbG9wbWVudC10b29scyAgICMgb3IgeW91ciBwcmVmZXJyZWQgSkRLCiMgQW5kcm9pZCBTREs6IGh0dHBzOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL3N0dWRpbyNjb21tYW5kLWxpbmUtdG9vbHMtb25seQpleHBvcnQgQU5EUk9JRF9IT01FPSRIT01FL0FuZHJvaWQvU2RrCmNwIGxvY2FsLnByb3BlcnRpZXMuZXhhbXBsZSBsb2NhbC5wcm9wZXJ0aWVzICAgIyBzZXQgc2RrLmRpcj0vcGF0aC90by9zZGsKLi9ncmFkbGV3IDphcHA6YXNzZW1ibGVEZWJ1ZwpgYGAKCmBsb2NhbC5wcm9wZXJ0aWVzYCBpcyBnaXQtaWdub3JlZCBhbmQgbXVzdCBuZXZlciBiZSBjb21taXR0ZWQgKGl0IGNvbnRhaW5zIGFuIGFic29sdXRlIHBhdGggb25seSwKYnV0IHRoZXJlIGlzIG5vIHJlYXNvbiB0byBzaGFyZSBpdCkuCgoqKk5vdCB5ZXQgZG9uZToqKiBgYXNzZW1ibGVEZWJ1Z2AgaGFzIG5vdCBiZWVuIHJ1biBhZ2FpbnN0IGEgcmVhbCBTREsgaW4gdGhpcyBlbnZpcm9ubWVudC4KVHJlYXQgdGhlIGZpcnN0IGJ1aWxkIGFzIHRoZSB2ZXJpZmljYXRpb24gc3RlcCwgbm90IGEgZm9ybWFsaXR5LgoKIyMgUmVsYXRpb25zaGlwIHRvIHRoZSBQeXRob24gaW1wbGVtZW50YXRpb24KCi0gVmF1bHQgZm9ybWF0OiAqKmlkZW50aWNhbCoqLiBBIHZhdWx0IHdyaXR0ZW4gYnkgRmVkb3JhIGBka2AgbXVzdCBiZSByZWFkYWJsZSBoZXJlIGFuZCB2aWNlIHZlcnNhLgogIENyb3NzLWxhbmd1YWdlIHZlY3RvcnMgYXJlIHRoZSBmaXJzdCB0ZXN0IHRvIHdyaXRlIChzZWUgYGFwcC9zcmMvdGVzdC9gKS4KLSBCcm9rZXIgcHJvdG9jb2w6ICoqaWRlbnRpY2FsKiouIFRoaXMgYXBwIGlzIGEgY2xpZW50LCBpbmNsdWRpbmcgZm9yIHRoZSBuZXcgYC92MS9yZXZlYWxgIHJvdXRlLgotIENyeXB0bzogKipub3QgcmVpbXBsZW1lbnRlZCoqLiBBcmdvbjJpZCArIEFFUy0yNTYtR0NNIHN0YXkgaW4gUHl0aG9uOyB0aGUgS2V5c3RvcmUga2V5IG9ubHkgKndyYXBzKgogIHRoZSBkZXJpdmVkIG1hc3RlciBrZXkuCgojIyBFeHBsaWNpdGx5IG5vdCBkb2luZwoKLSBObyBjbG91ZCBzeW5jIG9mIGEgZGVjcnlwdGVkIHZhdWx0LiBFdmVyLgotIE5vIGxvbmctbGl2ZWQgdW5sb2NrIHNlc3Npb24uIEV2ZXJ5IGZpbGwgcmUtYXV0aGVudGljYXRlcy4KLSBObyBiYWNrZ3JvdW5kIHNlcnZpY2UgaG9sZGluZyBhbiB1bmxvY2tlZCB2YXVsdCBiZXR3ZWVuIGZpbGxzLgotIE5vIElOVEVSTkVUIHBlcm1pc3Npb24gKHNlZSBhYm92ZSkuCi0gTm8gc2F2aW5nIGNyZWRlbnRpYWxzIGZyb20gYXV0b2ZpbGwgcHJvbXB0cyAoYG9uU2F2ZVJlcXVlc3RgIHJlZnVzZXMpLgotIE5vIGJ1bGsgZXhwb3J0IHJvdXRlIGluIHRoZSBicm9rZXIuIGAvdjEvcmV2ZWFsYCByZXR1cm5zIGV4YWN0bHkgb25lIHNlY3JldCwgZm9yIG9uZSBhcHByb3ZlZCBvcmlnaW4uCg==
+# Digital Keys — Android
+
+The Android client for Digital Keys: a credential vault that agents can **use without ever seeing**.
+
+Status: **source complete, not yet built**. Written against `docs/ANDROID_PLAN.md`. No APK has been
+produced yet — see "Building" below.
+
+## What this is
+
+A thin Android front-end over the existing Python broker. It does **not** reimplement the crypto:
+
+- **`vault.json` format and the broker are unchanged** — the same Python code that runs on Fedora.
+- This app adds the two things Android uniquely requires: a **biometric gate** (the vault key is wrapped
+  by a key living in the Android Keystore / StrongBox) and an **Autofill service** (system-wide fill).
+- An AI agent still never sees a secret. It asks; the human approves with a fingerprint; the broker
+  injects at the last hop; the token dies after one use.
+
+## Security posture
+
+| Control | Mechanism |
+|---|---|
+| Vault key wrapping | AES-256 key generated **inside the Android Keystore** (StrongBox where available), `BIOMETRIC_STRONG`, auth on every use |
+| Key invalidation | Enrolling a new biometric destroys the wrapping key |
+| Cloud backup | `android:allowBackup="false"` **plus** `data_extraction_rules.xml` (cloud + device transfer both excluded) |
+| Network | **No INTERNET permission declared.** The broker is loopback-only (127.0.0.1), which Android does not gate behind INTERNET |
+| Permissions held | **None.** No storage, no overlay, no notifications |
+| Autofill | Labels only in `FillResponse`; plaintext exists only after per-use biometric approval, for the approved fields, once |
+| Origin allowlist | Per-record `allowed_origins` enforced server-side by `/v1/reveal` |
+
+## Broker placement — read this before building
+
+The broker **must not run in the agent's sandbox**. If the vault lives somewhere the agent can read,
+the guarantee is void.
+
+Runnable placements, in order of preference:
+
+1. **Bundled with this app** (planned) — the broker process runs under the app's own private storage.
+   The agent sandbox cannot read it (verified: the sandbox cannot see `/data/data` at all).
+2. **Termux** on the same device — separate app, separate UID. Reachable over loopback.
+3. **Laptop on the LAN/Tailscale** — use `--allow-private`; still the same Python broker.
+
+All three speak the same protocol. This app always talks HTTP to `BrokerBridge`'s base URL regardless.
+
+### Credential channels (do not conflate)
+
+| Channel | Proves | Used by |
+|---|---|---|
+| Capability token | "human approved *this one call*" | Agent → broker (`/v1/request`) |
+| Control token (bearer) | "this is the operator's process" | This app → control routes |
+| Vault passphrase | "the vault should open now" | Second factor on grant/reveal |
+
+The passphrase is **never stored in plaintext** and never read from the environment by this app.
+At setup it is wrapped by the Keystore key; at reveal time it is unwrapped *only* inside a
+biometric-authenticated callback and dropped immediately.
+
+## Layout
+
+```
+app/src/main/java/app/digitalkeys/
+  DigitalKeysApp.kt            application shell (no unlocked state, ever)
+  MainActivity.kt              setup: broker URL, control token, passphrase wrap, emergency stop
+  biometric/
+    KeystoreVaultKey.kt        StrongBox/TEE key, wrap/unwrap, CryptoObject binding
+  broker/
+    BrokerBridge.kt            HTTP client for the Python broker (agent + control routes)
+    BrokerConfigStore.kt       EncryptedSharedPreferences: URL, control token, wrapped passphrase
+  autofill/
+    VaultAutofillService.kt    onFillRequest (labels only) / onSaveRequest (refused)
+    ApproveActivity.kt         per-use biometric gate -> authenticated Dataset
+app/src/main/res/xml/
+  autofill_service.xml         provider descriptor
+  data_extraction_rules.xml    backup exclusions
+app/src/main/AndroidManifest.xml
+```
+
+## Building
+
+Requires JDK 17+ and the Android SDK (API 35). On a Fedora host:
+
+```bash
+sudo dnf install java-21-openjdk @development-tools   # or your preferred JDK
+# Android SDK: https://developer.android.com/studio#command-line-tools-only
+export ANDROID_HOME=$HOME/Android/Sdk
+cp local.properties.example local.properties   # set sdk.dir=/path/to/sdk
+./gradlew :app:assembleDebug
+```
+
+`local.properties` is git-ignored and must never be committed (it contains an absolute path only,
+but there is no reason to share it).
+
+**Not yet done:** `assembleDebug` has not been run against a real SDK in this environment.
+Treat the first build as the verification step, not a formality.
+
+## Relationship to the Python implementation
+
+- Vault format: **identical**. A vault written by Fedora `dk` must be readable here and vice versa.
+  Cross-language vectors are the first test to write (see `app/src/test/`).
+- Broker protocol: **identical**. This app is a client, including for the new `/v1/reveal` route.
+- Crypto: **not reimplemented**. Argon2id + AES-256-GCM stay in Python; the Keystore key only *wraps*
+  the derived master key.
+
+## Explicitly not doing
+
+- No cloud sync of a decrypted vault. Ever.
+- No long-lived unlock session. Every fill re-authenticates.
+- No background service holding an unlocked vault between fills.
+- No INTERNET permission (see above).
+- No saving credentials from autofill prompts (`onSaveRequest` refuses).
+- No bulk export route in the broker. `/v1/reveal` returns exactly one secret, for one approved origin.

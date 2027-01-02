@@ -1,1 +1,227 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMuYXV0b2ZpbGwKCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLkNhbmNlbGxhdGlvblNpZ25hbAppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLmF1dG9maWxsLkF1dG9maWxsU2VydmljZQppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLmF1dG9maWxsLkRhdGFzZXQKaW1wb3J0IGFuZHJvaWQuc2VydmljZS5hdXRvZmlsbC5GaWxsUmVxdWVzdAppbXBvcnQgYW5kcm9pZC5zZXJ2aWNlLmF1dG9maWxsLkZpbGxSZXNwb25zZQppbXBvcnQgYW5kcm9pZC52aWV3LmFzc2lzdC5Bc3Npc3RTdHJ1Y3R1cmUKaW1wb3J0IGFuZHJvaWQudmlldy5hdXRvZmlsbC5BdXRvZmlsbElkCmltcG9ydCBhbmRyb2lkLndpZGdldC5SZW1vdGVWaWV3cwppbXBvcnQgYXBwLmRpZ2l0YWxrZXlzLmJyb2tlci5Ccm9rZXJCcmlkZ2UKaW1wb3J0IGFwcC5kaWdpdGFsa2V5cy5icm9rZXIuQnJva2VyQ29uZmlnU3RvcmUKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKCi8qKgogKiBTeXN0ZW0td2lkZSBhdXRvZmlsbCBlbnRyeSBwb2ludC4KICoKICogVGhpcyBpcyBob3cgRGlnaXRhbCBLZXlzIGJlaGF2ZXMgbGlrZSBHb29nbGUgUGFzc3dvcmQgTWFuYWdlciAvIFNhbXN1bmcKICogUGFzczogaXQgZG9lcyBOT1Qgd3JpdGUgaW50byB0aGUgc3lzdGVtLCBhbmQgdGhlIHN5c3RlbSBkb2VzIG5vdCBob2xkIGl0cwogKiBzZWNyZXRzLiBJdCByZWdpc3RlcnMgYXMgdGhlIHVzZXIncyBjaG9zZW4gYXV0b2ZpbGwgcHJvdmlkZXIsIGFuZCBBbmRyb2lkCiAqIGFza3MgaXQgd2hlbmV2ZXIgYSBjcmVkZW50aWFsIGZpZWxkIGFwcGVhcnMuCiAqCiAqIFNUUklDVCBSVUxFIChkb2NzL0FORFJPSURfUExBTi5tZCBzdGVwIDMpOiBvbkZpbGxSZXF1ZXN0IHJldHVybnMgTEFCRUxTCiAqIE9OTFkuIE5vIHNlY3JldCBpcyBldmVyIHBsYWNlZCBpbiBhIEZpbGxSZXNwb25zZS4gVGhlIHBsYWludGV4dCBleGlzdHMKICogb25seSBhZnRlciBBcHByb3ZlQWN0aXZpdHkncyBiaW9tZXRyaWMgcGFzc2VzLCBhbmQgb25seSBmb3IgdGhlIGFwcHJvdmVkCiAqIGZpZWxkcy4KICoKICogVGhlIGF1dGhlbnRpY2F0aW9uIGhhbmQtb2ZmIGZvbGxvd3MgdGhlIGZyYW1ld29yayBjb250cmFjdCBleGFjdGx5OgogKiAgIC0gZWFjaCBEYXRhc2V0IGNhcnJpZXMgcHJlc2VudGF0aW9uLW9ubHkgKG51bGwpIHZhbHVlcyBwbHVzIGFuCiAqICAgICBhdXRoZW50aWNhdGlvbiBJbnRlbnRTZW5kZXIgcG9pbnRpbmcgYXQgQXBwcm92ZUFjdGl2aXR5OwogKiAgIC0gQXBwcm92ZUFjdGl2aXR5IHJldHVybnMgYW4gSW50ZW50IHdob3NlCiAqICAgICBBdXRvZmlsbE1hbmFnZXIuRVhUUkFfQVVUSEVOVElDQVRJT05fUkVTVUxUIGV4dHJhIGlzIGEgZnVsbHkKICogICAgIHBvcHVsYXRlZCBEYXRhc2V0IHdpdGggdGhlIHJlYWwgdmFsdWVzLgogKiBUaGUgZnJhbWV3b3JrIHRoZW4gYXBwbGllcyB0aGF0IERhdGFzZXQuIE91ciBjb2RlIG5ldmVyIHNlZXMgdGhlCiAqIHRhcmdldCBhcHAncyBsYXRlciBoYW5kbGluZyBvZiB0aGUgdmFsdWUuCiAqLwpjbGFzcyBWYXVsdEF1dG9maWxsU2VydmljZSA6IEF1dG9maWxsU2VydmljZSgpIHsKCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBzdG9yZTogQnJva2VyQ29uZmlnU3RvcmUKCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoKSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoKQogICAgICAgIHN0b3JlID0gQnJva2VyQ29uZmlnU3RvcmUodGhpcykKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25GaWxsUmVxdWVzdCgKICAgICAgICByZXF1ZXN0OiBGaWxsUmVxdWVzdCwKICAgICAgICBjYW5jZWxsYXRpb25TaWduYWw6IENhbmNlbGxhdGlvblNpZ25hbCwKICAgICAgICBjYWxsYmFjazogRmlsbENhbGxiYWNrLAogICAgKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGNvbnRleHRzID0gcmVxdWVzdC5maWxsQ29udGV4dHMgPzogZW1wdHlMaXN0KCkKICAgICAgICAgICAgaWYgKGNvbnRleHRzLmlzRW1wdHkoKSkgeyBjYWxsYmFjay5vblN1Y2Nlc3MobnVsbCk7IHJldHVybiB9CgogICAgICAgICAgICB2YWwgc3RydWN0dXJlID0gY29udGV4dHMuZmlyc3QoKS5zdHJ1Y3R1cmUKICAgICAgICAgICAgdmFsIHJlcXVlc3RpbmdQYWNrYWdlID0gc3RydWN0dXJlLmFjdGl2aXR5Q29tcG9uZW50LnBhY2thZ2VOYW1lCgogICAgICAgICAgICB2YWwgZmllbGRzID0gZmluZENyZWRlbnRpYWxGaWVsZHMoc3RydWN0dXJlKQogICAgICAgICAgICBpZiAoZmllbGRzLmlzRW1wdHkoKSkgeyBjYWxsYmFjay5vblN1Y2Nlc3MobnVsbCk7IHJldHVybiB9CgogICAgICAgICAgICAvLyBMYWJlbHMgb25seTogYXNrIHRoZSBicm9rZXIgd2hhdCBleGlzdHMuIE5vIHNlY3JldHMgcmVxdWVzdGVkLgogICAgICAgICAgICB2YWwgYnJpZGdlID0gQnJva2VyQnJpZGdlKHN0b3JlLmJyb2tlclVybCwgc3RvcmUuY29udHJvbFRva2VuKQogICAgICAgICAgICB3aGVuICh2YWwgcmVzID0gYnJpZGdlLnByb3ZpZGVycygpKSB7CiAgICAgICAgICAgICAgICBpcyBCcm9rZXJCcmlkZ2UuUmVzdWx0Lk9rIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgcmVjb3JkcyA9IGV4dHJhY3RSZWNvcmRIaW50cyhyZXMuanNvbikKICAgICAgICAgICAgICAgICAgICBpZiAocmVjb3Jkcy5pc0VtcHR5KCkpIHsgY2FsbGJhY2sub25TdWNjZXNzKG51bGwpOyByZXR1cm4gfQogICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrLm9uU3VjY2VzcyhidWlsZFJlc3BvbnNlKHJlY29yZHMsIGZpZWxkcywgcmVxdWVzdGluZ1BhY2thZ2UpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxzZSAtPiBjYWxsYmFjay5vblN1Y2Nlc3MobnVsbCkKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAvLyBOZXZlciBzdXJmYWNlIGFuIGV4Y2VwdGlvbiB0byB0aGUgYXV0b2ZpbGwgZnJhbWV3b3JrOiBhIGNyYXNoZWQKICAgICAgICAgICAgLy8gcHJvdmlkZXIgY2FuIHdlZGdlIHRoZSBzeXN0ZW0gcGlja2VyIChkb2NzL0FORFJPSURfUExBTi5tZCkuCiAgICAgICAgICAgIGNhbGxiYWNrLm9uU3VjY2VzcyhudWxsKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TYXZlUmVxdWVzdChyZXF1ZXN0OiBGaWxsUmVxdWVzdCwgY2FsbGJhY2s6IFNhdmVDYWxsYmFjaykgewogICAgICAgIC8vIFNhdmluZyBhIGNyZWRlbnRpYWwgZnJvbSBhbiBhdXRvZmlsbCBwcm9tcHQgd291bGQgYmUgYSBzaWxlbnQKICAgICAgICAvLyB3cml0ZS4gTmV3IGNyZWRlbnRpYWxzIGVudGVyIHRocm91Z2ggYGRrIGFkZGAsIGRlbGliZXJhdGVseS4KICAgICAgICBjYWxsYmFjay5vbkZhaWx1cmUoIkRpZ2l0YWwgS2V5cyBkb2VzIG5vdCBzYXZlIGNyZWRlbnRpYWxzIGZyb20gYXV0b2ZpbGwgcHJvbXB0cyIpCiAgICB9CgogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAvLyBSZXNwb25zZSBjb25zdHJ1Y3Rpb24KICAgIC8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBSZWNvcmRIaW50KAogICAgICAgIHZhbCBpZDogU3RyaW5nLAogICAgICAgIHZhbCBsYWJlbDogU3RyaW5nLAogICAgICAgIHZhbCB1c2VybmFtZTogU3RyaW5nLAogICAgKQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBGaWVsZCgKICAgICAgICB2YWwgaWQ6IEF1dG9maWxsSWQsCiAgICAgICAgdmFsIGlzUGFzc3dvcmQ6IEJvb2xlYW4sCiAgICAgICAgdmFsIGlzVXNlcm5hbWU6IEJvb2xlYW4sCiAgICApCgogICAgcHJpdmF0ZSBmdW4gZmluZENyZWRlbnRpYWxGaWVsZHMoc3RydWN0dXJlOiBBc3Npc3RTdHJ1Y3R1cmUpOiBMaXN0PEZpZWxkPiB7CiAgICAgICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8RmllbGQ+KCkKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBzdHJ1Y3R1cmUud2luZG93Tm9kZUNvdW50KSB7CiAgICAgICAgICAgIHZhbCB3aW5kb3cgPSBzdHJ1Y3R1cmUuZ2V0V2luZG93Tm9kZUF0KGkpCiAgICAgICAgICAgIGNvbGxlY3Qod2luZG93LnJvb3RWaWV3Tm9kZSwgb3V0KQogICAgICAgIH0KICAgICAgICByZXR1cm4gb3V0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29sbGVjdChub2RlOiBBc3Npc3RTdHJ1Y3R1cmUuVmlld05vZGUsIG91dDogTXV0YWJsZUxpc3Q8RmllbGQ+KSB7CiAgICAgICAgdmFsIGhpbnRzID0gbm9kZS5hdXRvZmlsbEhpbnRzPy5tYXAgeyBpdC5sb3dlcmNhc2UoKSB9Lm9yRW1wdHkoKQogICAgICAgIHZhbCBpZCA9IG5vZGUuYXV0b2ZpbGxJZAogICAgICAgIGlmIChpZCAhPSBudWxsICYmIG5vZGUuYXV0b2ZpbGxUeXBlID09IGFuZHJvaWQudmlldy5WaWV3LkFVVE9GSUxMX1RZUEVfVEVYVCkgewogICAgICAgICAgICB2YWwgaXNQYXNzd29yZCA9IG5vZGUuaXNQYXNzd29yZCB8fAogICAgICAgICAgICAgICAgaGludHMuYW55IHsgaXQuY29udGFpbnMoInBhc3N3b3JkIikgfHwgaXQuY29udGFpbnMoInBpbiIpIH0KICAgICAgICAgICAgdmFsIGlzVXNlcm5hbWUgPSBoaW50cy5hbnkgewogICAgICAgICAgICAgICAgaXQuY29udGFpbnMoInVzZXJuYW1lIikgfHwgaXQuY29udGFpbnMoImVtYWlsYWRkcmVzcyIpIHx8IGl0LmNvbnRhaW5zKCJuZXd1c2VybmFtZSIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGlzUGFzc3dvcmQgfHwgaXNVc2VybmFtZSkgb3V0LmFkZChGaWVsZChpZCwgaXNQYXNzd29yZCwgaXNVc2VybmFtZSkpCiAgICAgICAgfQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIG5vZGUuY2hpbGRDb3VudCkgY29sbGVjdChub2RlLmdldENoaWxkQXQoaSksIG91dCkKICAgIH0KCiAgICAvKioKICAgICAqIExhYmVscy1vbmx5IHJlc3BvbnNlLiBFYWNoIERhdGFzZXQ6CiAgICAgKiAgIC0gcHJlc2VudHMgdGhlIHJlY29yZCBsYWJlbCwKICAgICAqICAgLSBzZXRzIGEgTlVMTCB2YWx1ZSBwZXIgZmllbGQgKG5vIHNlY3JldCwgbm8gdXNlcm5hbWUgeWV0KSwKICAgICAqICAgLSBjYXJyaWVzIHRoZSBhdXRoZW50aWNhdGlvbiBJbnRlbnRTZW5kZXIgLT4gQXBwcm92ZUFjdGl2aXR5LgogICAgICoKICAgICAqIFRoZSBmcmFtZXdvcmsgc2hvd3MgdGhlIGxhYmVsOyB0YXBwaW5nIGl0IGxhdW5jaGVzIEFwcHJvdmVBY3Rpdml0eS4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gYnVpbGRSZXNwb25zZSgKICAgICAgICByZWNvcmRzOiBMaXN0PFJlY29yZEhpbnQ+LAogICAgICAgIGZpZWxkczogTGlzdDxGaWVsZD4sCiAgICAgICAgcmVxdWVzdGluZ1BhY2thZ2U6IFN0cmluZywKICAgICk6IEZpbGxSZXNwb25zZSB7CiAgICAgICAgdmFsIHJlc3BvbnNlID0gRmlsbFJlc3BvbnNlLkJ1aWxkZXIoKQogICAgICAgIGZvciAocmVjb3JkIGluIHJlY29yZHMpIHsKICAgICAgICAgICAgdmFsIGRhdGFzZXQgPSBEYXRhc2V0LkJ1aWxkZXIoKQogICAgICAgICAgICBmb3IgKGZpZWxkIGluIGZpZWxkcykgewogICAgICAgICAgICAgICAgdmFsIHByZXNlbnRhdGlvbiA9IFJlbW90ZVZpZXdzKHBhY2thZ2VOYW1lLCBhbmRyb2lkLlIubGF5b3V0LnNpbXBsZV9saXN0X2l0ZW1fMSkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHNldFRleHRWaWV3VGV4dChhbmRyb2lkLlIuaWQudGV4dDEsICIke3JlY29yZC5sYWJlbH0g4oCUIHRhcCB0byB1bmxvY2siKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZGF0YXNldC5zZXRWYWx1ZShmaWVsZC5pZCwgbnVsbCwgcHJlc2VudGF0aW9uKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQodGhpcywgQXBwcm92ZUFjdGl2aXR5OjpjbGFzcy5qYXZhKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXRFeHRyYShBcHByb3ZlQWN0aXZpdHkuRVhUUkFfUkVDT1JEX0lELCByZWNvcmQuaWQpCiAgICAgICAgICAgICAgICBwdXRFeHRyYShBcHByb3ZlQWN0aXZpdHkuRVhUUkFfUkVDT1JEX0xBQkVMLCByZWNvcmQubGFiZWwpCiAgICAgICAgICAgICAgICBwdXRFeHRyYShBcHByb3ZlQWN0aXZpdHkuRVhUUkFfUkVRVUVTVElOR19QQUNLQUdFLCByZXF1ZXN0aW5nUGFja2FnZSkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKEFwcHJvdmVBY3Rpdml0eS5FWFRSQV9PUklHSU4sIHJlcXVlc3RpbmdQYWNrYWdlKQogICAgICAgICAgICAgICAgLy8gSGFuZCB0aGUgYWN0aXZpdHkgdGhlIGV4YWN0IEF1dG9maWxsSWRzLCBzcGxpdCBieSBraW5kLCBzbyBpdAogICAgICAgICAgICAgICAgLy8gY2FuIGJ1aWxkIHRoZSBhdXRoZW50aWNhdGVkIERhdGFzZXQgZm9yIFRIRVNFIGZpZWxkcyBhbmQgbm8KICAgICAgICAgICAgICAgIC8vIG90aGVycyDigJQgcGFzc3dvcmQgZmllbGRzIGdldCB0aGUgc2VjcmV0LCB1c2VybmFtZSBmaWVsZHMgdGhlCiAgICAgICAgICAgICAgICAvLyB1c2VybmFtZSwgbmV2ZXIgYSBndWVzcy4KICAgICAgICAgICAgICAgIHB1dFBhcmNlbGFibGVBcnJheUxpc3RFeHRyYSgKICAgICAgICAgICAgICAgICAgICBBcHByb3ZlQWN0aXZpdHkuRVhUUkFfUEFTU1dPUkRfRklFTERfSURTLAogICAgICAgICAgICAgICAgICAgIEFycmF5TGlzdChmaWVsZHMuZmlsdGVyIHsgaXQuaXNQYXNzd29yZCB9Lm1hcCB7IGl0LmlkIH0pCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBwdXRQYXJjZWxhYmxlQXJyYXlMaXN0RXh0cmEoCiAgICAgICAgICAgICAgICAgICAgQXBwcm92ZUFjdGl2aXR5LkVYVFJBX1VTRVJOQU1FX0ZJRUxEX0lEUywKICAgICAgICAgICAgICAgICAgICBBcnJheUxpc3QoZmllbGRzLmZpbHRlciB7IGl0LmlzVXNlcm5hbWUgfS5tYXAgeyBpdC5pZCB9KQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBwaSA9IFBlbmRpbmdJbnRlbnQuZ2V0QWN0aXZpdHkoCiAgICAgICAgICAgICAgICB0aGlzLCByZWNvcmQuaWQuaGFzaENvZGUoKSwgaW50ZW50LAogICAgICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUKICAgICAgICAgICAgKQogICAgICAgICAgICBkYXRhc2V0LnNldEF1dGhlbnRpY2F0aW9uKHBpLmludGVudFNlbmRlcikKICAgICAgICAgICAgcmVzcG9uc2UuYWRkRGF0YXNldChkYXRhc2V0LmJ1aWxkKCkpCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXNwb25zZS5idWlsZCgpCiAgICB9CgogICAgLyoqCiAgICAgKiBCcm9rZXIgL3YxL3Byb3ZpZGVycyBpcyBkZWxpYmVyYXRlbHkgbWV0YWRhdGEtb25seTogcHJvdmlkZXIgaWRzLAogICAgICogbGFiZWxzLCBiYXNlIFVSTHMsIGFuZCByZWNvcmQgKmNvdW50cyouIENvbnZlcnQgcmVjb3JkIGVudHJpZXMgdG8KICAgICAqIGxhYmVsIGhpbnRzLiBJZiBhIGZ1dHVyZSBicm9rZXIgYnVpbGQgaW5jbHVkZXMgYHJlY29yZHNgIG1ldGFkYXRhLAogICAgICogdGhpcyBwaWNrcyBsYWJlbHMgdXA7IHdpdGggY291bnRzIG9ubHkgaXQgZmFsbHMgYmFjayB0byBwcm92aWRlciBsYWJlbHMuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGV4dHJhY3RSZWNvcmRIaW50cyhqc29uOiBKU09OT2JqZWN0Pyk6IExpc3Q8UmVjb3JkSGludD4gewogICAgICAgIGlmIChqc29uID09IG51bGwpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHZhbCBwcm92aWRlcnMgPSBqc29uLm9wdEpTT05BcnJheSgicHJvdmlkZXJzIikgPzogcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgdmFsIG91dCA9IG11dGFibGVMaXN0T2Y8UmVjb3JkSGludD4oKQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHByb3ZpZGVycy5sZW5ndGgoKSkgewogICAgICAgICAgICB2YWwgcCA9IHByb3ZpZGVycy5vcHRKU09OT2JqZWN0KGkpID86IGNvbnRpbnVlCiAgICAgICAgICAgIHZhbCBwaWQgPSBwLm9wdFN0cmluZygiaWQiKQogICAgICAgICAgICB2YWwgcGxhYmVsID0gcC5vcHRTdHJpbmcoImxhYmVsIiwgcGlkKQogICAgICAgICAgICB2YWwgcmVjcyA9IHAub3B0SlNPTkFycmF5KCJyZWNvcmRzIikKICAgICAgICAgICAgaWYgKHJlY3MgIT0gbnVsbCAmJiByZWNzLmxlbmd0aCgpID4gMCkgewogICAgICAgICAgICAgICAgZm9yIChqIGluIDAgdW50aWwgcmVjcy5sZW5ndGgoKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCByID0gcmVjcy5vcHRKU09OT2JqZWN0KGopID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgdmFsIGlkID0gci5vcHRTdHJpbmcoImlkIikKICAgICAgICAgICAgICAgICAgICBpZiAoaWQuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG91dC5hZGQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZWNvcmRIaW50KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlkID0gaWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSByLm9wdFN0cmluZygibGFiZWwiLCBwbGFiZWwpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVzZXJuYW1lID0gci5vcHRTdHJpbmcoInVzZXJuYW1lIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAvLyBObyBwZXItcmVjb3JkIG1ldGFkYXRhIGV4cG9zZWQ6IG9mZmVyIHRoZSBwcm92aWRlciBpdHNlbGYgYXMKICAgICAgICAgICAgICAgIC8vIGEgaGludCB3aXRoIGFuIGVtcHR5IGlkLCB3aGljaCBBcHByb3ZlQWN0aXZpdHkgd2lsbCByZWZ1c2UKICAgICAgICAgICAgICAgIC8vIChmYWlsIGNsb3NlZCkgdW50aWwgYSByZWNvcmQtbGV2ZWwgbGlzdGluZyBleGlzdHMuCiAgICAgICAgICAgICAgICB2YWwgY291bnQgPSBwLm9wdEludCgicmVjb3JkX2NvdW50IiwgMCkKICAgICAgICAgICAgICAgIGlmIChjb3VudCA+IDAgJiYgcGlkLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIG91dC5hZGQoUmVjb3JkSGludChpZCA9ICIiLCBsYWJlbCA9IHBsYWJlbCwgdXNlcm5hbWUgPSAiIikpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dAogICAgfQp9Cg==
+package app.digitalkeys.autofill
+
+import android.app.PendingIntent
+import android.content.Intent
+import android.os.CancellationSignal
+import android.service.autofill.AutofillService
+import android.service.autofill.Dataset
+import android.service.autofill.FillRequest
+import android.service.autofill.FillResponse
+import android.service.autofill.SaveRequest
+import android.app.assist.AssistStructure
+import android.view.autofill.AutofillId
+import android.widget.RemoteViews
+import app.digitalkeys.broker.BrokerBridge
+import app.digitalkeys.broker.BrokerConfigStore
+import org.json.JSONObject
+
+/**
+ * System-wide autofill entry point.
+ *
+ * This is how Digital Keys behaves like Google Password Manager / Samsung
+ * Pass: it does NOT write into the system, and the system does not hold its
+ * secrets. It registers as the user's chosen autofill provider, and Android
+ * asks it whenever a credential field appears.
+ *
+ * STRICT RULE (docs/ANDROID_PLAN.md step 3): onFillRequest returns LABELS
+ * ONLY. No secret is ever placed in a FillResponse. The plaintext exists
+ * only after ApproveActivity's biometric passes, and only for the approved
+ * fields.
+ *
+ * The authentication hand-off follows the framework contract exactly:
+ *   - each Dataset carries presentation-only (null) values plus an
+ *     authentication IntentSender pointing at ApproveActivity;
+ *   - ApproveActivity returns an Intent whose
+ *     AutofillManager.EXTRA_AUTHENTICATION_RESULT extra is a fully
+ *     populated Dataset with the real values.
+ * The framework then applies that Dataset. Our code never sees the
+ * target app's later handling of the value.
+ */
+class VaultAutofillService : AutofillService() {
+
+    private lateinit var store: BrokerConfigStore
+
+    override fun onCreate() {
+        super.onCreate()
+        store = BrokerConfigStore(this)
+    }
+
+    override fun onFillRequest(
+        request: FillRequest,
+        cancellationSignal: CancellationSignal,
+        callback: FillCallback,
+    ) {
+        try {
+            val contexts = request.fillContexts ?: emptyList()
+            if (contexts.isEmpty()) { callback.onSuccess(null); return }
+
+            val structure = contexts.first().structure
+            val requestingPackage = structure.activityComponent.packageName
+
+            val fields = findCredentialFields(structure)
+            if (fields.isEmpty()) { callback.onSuccess(null); return }
+
+            // The broker call is blocking HTTP and onFillRequest runs on the
+            // main thread, where Android forbids sockets. Do the round trip
+            // on a worker and hand the response back through the callback.
+            Thread {
+                val response = try {
+                    // Labels only: ask the broker what exists. No secrets requested.
+                    val bridge = BrokerBridge(store.brokerUrl, store.controlToken)
+                    when (val res = bridge.providers()) {
+                        is BrokerBridge.Result.Ok -> {
+                            val records = extractRecordHints(res.json)
+                            if (records.isEmpty()) null
+                            else buildResponse(records, fields, requestingPackage)
+                        }
+                        else -> null
+                    }
+                } catch (e: Exception) {
+                    null
+                }
+                callback.onSuccess(response)
+            }.start()
+        } catch (e: Exception) {
+            // Never surface an exception to the autofill framework: a crashed
+            // provider can wedge the system picker (docs/ANDROID_PLAN.md).
+            callback.onSuccess(null)
+        }
+    }
+
+    override fun onSaveRequest(request: SaveRequest, callback: SaveCallback) {
+        // Saving a credential from an autofill prompt would be a silent
+        // write. New credentials enter through `dk add`, deliberately.
+        callback.onFailure("Digital Keys does not save credentials from autofill prompts")
+    }
+
+    // ------------------------------------------------------------------
+    // Response construction
+    // ------------------------------------------------------------------
+
+    private data class RecordHint(
+        val id: String,
+        val label: String,
+        val username: String,
+    )
+
+    private data class Field(
+        val id: AutofillId,
+        val isPassword: Boolean,
+        val isUsername: Boolean,
+    )
+
+    private fun findCredentialFields(structure: AssistStructure): List<Field> {
+        val out = mutableListOf<Field>()
+        for (i in 0 until structure.windowNodeCount) {
+            val window = structure.getWindowNodeAt(i)
+            collect(window.rootViewNode, out)
+        }
+        return out
+    }
+
+    private fun collect(node: AssistStructure.ViewNode, out: MutableList<Field>) {
+        val hints = node.autofillHints?.map { it.lowercase() }.orEmpty()
+        val id = node.autofillId
+        if (id != null && node.autofillType == android.view.View.AUTOFILL_TYPE_TEXT) {
+            val isPassword = node.isPassword ||
+                hints.any { it.contains("password") || it.contains("pin") }
+            val isUsername = hints.any {
+                it.contains("username") || it.contains("emailaddress") || it.contains("newusername")
+            }
+            if (isPassword || isUsername) out.add(Field(id, isPassword, isUsername))
+        }
+        for (i in 0 until node.childCount) collect(node.getChildAt(i), out)
+    }
+
+    /**
+     * Labels-only response. Each Dataset:
+     *   - presents the record label,
+     *   - sets a NULL value per field (no secret, no username yet),
+     *   - carries the authentication IntentSender -> ApproveActivity.
+     *
+     * The framework shows the label; tapping it launches ApproveActivity.
+     */
+    private fun buildResponse(
+        records: List<RecordHint>,
+        fields: List<Field>,
+        requestingPackage: String,
+    ): FillResponse {
+        val response = FillResponse.Builder()
+        for (record in records) {
+            val dataset = Dataset.Builder()
+            for (field in fields) {
+                val presentation = RemoteViews(packageName, android.R.layout.simple_list_item_1).apply {
+                    setTextViewText(android.R.id.text1, "${record.label} — tap to unlock")
+                }
+                dataset.setValue(field.id, null, presentation)
+            }
+            val intent = Intent(this, ApproveActivity::class.java).apply {
+                putExtra(ApproveActivity.EXTRA_RECORD_ID, record.id)
+                putExtra(ApproveActivity.EXTRA_RECORD_LABEL, record.label)
+                putExtra(ApproveActivity.EXTRA_REQUESTING_PACKAGE, requestingPackage)
+                putExtra(ApproveActivity.EXTRA_ORIGIN, requestingPackage)
+                // Hand the activity the exact AutofillIds, split by kind, so it
+                // can build the authenticated Dataset for THESE fields and no
+                // others — password fields get the secret, username fields the
+                // username, never a guess.
+                putParcelableArrayListExtra(
+                    ApproveActivity.EXTRA_PASSWORD_FIELD_IDS,
+                    ArrayList(fields.filter { it.isPassword }.map { it.id })
+                )
+                putParcelableArrayListExtra(
+                    ApproveActivity.EXTRA_USERNAME_FIELD_IDS,
+                    ArrayList(fields.filter { it.isUsername }.map { it.id })
+                )
+            }
+            val pi = PendingIntent.getActivity(
+                this, record.id.hashCode(), intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
+            dataset.setAuthentication(pi.intentSender)
+            response.addDataset(dataset.build())
+        }
+        return response.build()
+    }
+
+    /**
+     * Broker /v1/providers is deliberately metadata-only: provider ids,
+     * labels, base URLs, and record *counts*. Convert record entries to
+     * label hints. If a future broker build includes `records` metadata,
+     * this picks labels up; with counts only it falls back to provider labels.
+     */
+    private fun extractRecordHints(json: JSONObject?): List<RecordHint> {
+        if (json == null) return emptyList()
+        val providers = json.optJSONArray("providers") ?: return emptyList()
+        val out = mutableListOf<RecordHint>()
+        for (i in 0 until providers.length()) {
+            val p = providers.optJSONObject(i) ?: continue
+            val pid = p.optString("id")
+            val plabel = p.optString("label", pid)
+            val recs = p.optJSONArray("records")
+            if (recs != null && recs.length() > 0) {
+                for (j in 0 until recs.length()) {
+                    val r = recs.optJSONObject(j) ?: continue
+                    val id = r.optString("id")
+                    if (id.isNotEmpty()) {
+                        out.add(
+                            RecordHint(
+                                id = id,
+                                label = r.optString("label", plabel),
+                                username = r.optString("username"),
+                            )
+                        )
+                    }
+                }
+            } else {
+                // No per-record metadata exposed: offer the provider itself as
+                // a hint with an empty id, which ApproveActivity will refuse
+                // (fail closed) until a record-level listing exists.
+                val count = p.optInt("record_count", 0)
+                if (count > 0 && pid.isNotEmpty()) {
+                    out.add(RecordHint(id = "", label = plabel, username = ""))
+                }
+            }
+        }
+        return out
+    }
+}

@@ -1,1 +1,76 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1hbmlmZXN0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIHhtbG5zOnRvb2xzPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS90b29scyIKICAgIHBhY2thZ2U9ImFwcC5kaWdpdGFsa2V5cyI+CgogICAgPCEtLQogICAgICBEaWdpdGFsIEtleXMgKEFuZHJvaWQpCgogICAgICBQb3N0dXJlLCBkZWxpYmVyYXRlbHk6CiAgICAgICAgKiBhbmRyb2lkOmFsbG93QmFja3VwPSJmYWxzZSIg4oCUIHRoZSB2YXVsdCBtdXN0IG5ldmVyIGJlIGNsb3VkLWJhY2tlZC4KICAgICAgICAgIChUZXJtdXggc2V0cyB0aGlzIHRvbzsgYSBjcmVkZW50aWFsIGFwcCB0aGF0IG9taXRzIGl0IGhhcyBhIGhvbGUuKQogICAgICAgICogTk8gSU5URVJORVQgcGVybWlzc2lvbi4gVGhlIGJyb2tlciBpcyBsb29wYmFjay1vbmx5ICgxMjcuMC4wLjE6ODc4NyksCiAgICAgICAgICBzYW1lIGFzIHRoZSBMaW51eCBidWlsZC4gSWYgYSBmdXR1cmUgZmVhdHVyZSBuZWVkcyB0aGUgbmV0d29yayBpdAogICAgICAgICAgbXVzdCBiZSBkZWNsYXJlZCBhbmQganVzdGlmaWVkIGhlcmUsIG5vdCBzbGlwcGVkIGluLgogICAgICAgICAgU2VlIGRvY3MvQU5EUk9JRF9QTEFOLm1kOiAiSWYgdGhlIGFwcCBlbmRzIHVwIHdpdGggSU5URVJORVQgZm9yIHRoZQogICAgICAgICAgYWdlbnQgaW50ZWdyYXRpb24sIGl0IG11c3QgYmUgZGVjbGFyZWQgYW5kIGp1c3RpZmllZCBpbiB0aGUgbWFuaWZlc3QsCiAgICAgICAgICBub3Qgc2xpcHBlZCBpbi4iCiAgICAgICAgKiBObyBzdG9yYWdlIHBlcm1pc3Npb25zLiBUaGUgdmF1bHQgbGl2ZXMgaW4gdGhlIGFwcCdzIHByaXZhdGUgZGlyLgogICAgLS0+CiAgICA8YXBwbGljYXRpb24KICAgICAgICBhbmRyb2lkOm5hbWU9Ii5EaWdpdGFsS2V5c0FwcCIKICAgICAgICBhbmRyb2lkOmFsbG93QmFja3VwPSJmYWxzZSIKICAgICAgICBhbmRyb2lkOmZ1bGxCYWNrdXBDb250ZW50PSJmYWxzZSIKICAgICAgICBhbmRyb2lkOmRhdGFFeHRyYWN0aW9uUnVsZXM9IkB4bWwvZGF0YV9leHRyYWN0aW9uX3J1bGVzIgogICAgICAgIGFuZHJvaWQ6aWNvbj0iQG1pcG1hcC9pY19sYXVuY2hlciIKICAgICAgICBhbmRyb2lkOmxhYmVsPSJEaWdpdGFsIEtleXMiCiAgICAgICAgYW5kcm9pZDpzdXBwb3J0c1J0bD0idHJ1ZSIKICAgICAgICBhbmRyb2lkOnRoZW1lPSJAYW5kcm9pZDpzdHlsZS9UaGVtZS5NYXRlcmlhbC5Ob0FjdGlvbkJhciIKICAgICAgICB0b29sczp0YXJnZXRBcGk9IjMxIj4KCiAgICAgICAgPCEtLQogICAgICAgICAgQXBwcm92YWwgZ2F0ZS4gTGF1bmNoZWQgZnJvbSB0aGUgYXV0b2ZpbGwgSW50ZW50U2VuZGVyIGFuZCBmcm9tIHRoZQogICAgICAgICAgYnJva2VyJ3MgYWdlbnQgZmxvdy4gU2hvd3MgV0hPIGlzIGFza2luZyAocGFja2FnZSAvIG9yaWdpbiksIFdISUNICiAgICAgICAgICByZWNvcmQsIGFuZCB0aGUgZGVzdGluYXRpb24sIHRoZW4gZGVtYW5kcyBhIGJpb21ldHJpYy4gRXhwb3J0ZWQgPQogICAgICAgICAgZmFsc2U6IG9ubHkgdGhpcyBhcHAgKHZpYSBleHBsaWNpdCBpbnRlbnRzKSBjYW4gc3RhcnQgaXQuCiAgICAgICAgLS0+CiAgICAgICAgPGFjdGl2aXR5CiAgICAgICAgICAgIGFuZHJvaWQ6bmFtZT0iLmF1dG9maWxsLkFwcHJvdmVBY3Rpdml0eSIKICAgICAgICAgICAgYW5kcm9pZDpleHBvcnRlZD0iZmFsc2UiCiAgICAgICAgICAgIGFuZHJvaWQ6ZXhjbHVkZUZyb21SZWNlbnRzPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOmxhdW5jaE1vZGU9InNpbmdsZVRvcCIKICAgICAgICAgICAgYW5kcm9pZDp3aW5kb3dTb2Z0SW5wdXRNb2RlPSJhZGp1c3RSZXNpemUiIC8+CgogICAgICAgIDwhLS0gTWFpbiBzY3JlZW46IHN0YXR1cywgdmF1bHQgaW1wb3J0L2V4cG9ydCwgcHJvdmlkZXIgcGlja2VyLiAtLT4KICAgICAgICA8YWN0aXZpdHkKICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIuTWFpbkFjdGl2aXR5IgogICAgICAgICAgICBhbmRyb2lkOmV4cG9ydGVkPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOmxhYmVsPSJEaWdpdGFsIEtleXMiPgogICAgICAgICAgICA8aW50ZW50LWZpbHRlcj4KICAgICAgICAgICAgICAgIDxhY3Rpb24gYW5kcm9pZDpuYW1lPSJhbmRyb2lkLmludGVudC5hY3Rpb24uTUFJTiIgLz4KICAgICAgICAgICAgICAgIDxjYXRlZ29yeSBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuaW50ZW50LmNhdGVnb3J5LkxBVU5DSEVSIiAvPgogICAgICAgICAgICA8L2ludGVudC1maWx0ZXI+CiAgICAgICAgPC9hY3Rpdml0eT4KCiAgICAgICAgPCEtLQogICAgICAgICAgVGhlIHN5c3RlbS13aWRlIGludGVncmF0aW9uLiBBbmRyb2lkIGNhbGxzIHRoaXMgd2hlbiBhbnkgYXBwIHNob3dzCiAgICAgICAgICBhIGNyZWRlbnRpYWwgZmllbGQsIElGIHRoZSB1c2VyIGhhcyBwaWNrZWQgRGlnaXRhbCBLZXlzIGFzIHRoZQogICAgICAgICAgYXV0b2ZpbGwgc2VydmljZSBpbiBTZXR0aW5ncyAtPiBQYXNzd29yZHMgJiBhdXRvZmlsbC4KCiAgICAgICAgICBSZXR1cm5zIExBQkVMUyBPTkxZLiBObyBzZWNyZXQgaXMgZXZlciBwbGFjZWQgaW4gYSBGaWxsUmVzcG9uc2U6CiAgICAgICAgICB0aGUgcGxhaW50ZXh0IGV4aXN0cyBvbmx5IGFmdGVyIEFwcHJvdmVBY3Rpdml0eSdzIGJpb21ldHJpYyBwYXNzZXMuCiAgICAgICAgICBTZWUgVmF1bHRBdXRvZmlsbFNlcnZpY2Uua3QuCiAgICAgICAgLS0+CiAgICAgICAgPHNlcnZpY2UKICAgICAgICAgICAgYW5kcm9pZDpuYW1lPSIuYXV0b2ZpbGwuVmF1bHRBdXRvZmlsbFNlcnZpY2UiCiAgICAgICAgICAgIGFuZHJvaWQ6ZXhwb3J0ZWQ9InRydWUiCiAgICAgICAgICAgIGFuZHJvaWQ6bGFiZWw9IkRpZ2l0YWwgS2V5cyIKICAgICAgICAgICAgYW5kcm9pZDpwZXJtaXNzaW9uPSJhbmRyb2lkLnBlcm1pc3Npb24uQklORF9BVVRPRklMTF9TRVJWSUNFIj4KICAgICAgICAgICAgPGludGVudC1maWx0ZXI+CiAgICAgICAgICAgICAgICA8YWN0aW9uIGFuZHJvaWQ6bmFtZT0iYW5kcm9pZC5zZXJ2aWNlLmF1dG9maWxsLkF1dG9maWxsU2VydmljZSIgLz4KICAgICAgICAgICAgPC9pbnRlbnQtZmlsdGVyPgogICAgICAgICAgICA8bWV0YS1kYXRhCiAgICAgICAgICAgICAgICBhbmRyb2lkOm5hbWU9ImFuZHJvaWQuYXV0b2ZpbGwiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnJlc291cmNlPSJAeG1sL2F1dG9maWxsX3NlcnZpY2UiIC8+CiAgICAgICAgPC9zZXJ2aWNlPgogICAgPC9hcHBsaWNhdGlvbj4KPC9tYW5pZmVzdD4K
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      Digital Keys (Android)
+
+      Posture, deliberately:
+        * android:allowBackup="false" — the vault must never be cloud-backed.
+          (Termux sets this too; a credential app that omits it has a hole.)
+        * NO INTERNET permission. The broker is loopback-only (127.0.0.1:8787),
+          same as the Linux build. If a future feature needs the network it
+          must be declared and justified here, not slipped in.
+          See docs/ANDROID_PLAN.md: "If the app ends up with INTERNET for the
+          agent integration, it must be declared and justified in the manifest,
+          not slipped in."
+        * No storage permissions. The vault lives in the app's private dir.
+    -->
+    <application
+        android:name=".DigitalKeysApp"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Digital Keys"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        tools:targetApi="31">
+
+        <!--
+          Approval gate. Launched from the autofill IntentSender and from the
+          broker's agent flow. Shows WHO is asking (package / origin), WHICH
+          record, and the destination, then demands a biometric. Exported =
+          false: only this app (via explicit intents) can start it.
+        -->
+        <activity
+            android:name=".autofill.ApproveActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Main screen: status, vault import/export, provider picker. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Digital Keys">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          The system-wide integration. Android calls this when any app shows
+          a credential field, IF the user has picked Digital Keys as the
+          autofill service in Settings -> Passwords & autofill.
+
+          Returns LABELS ONLY. No secret is ever placed in a FillResponse:
+          the plaintext exists only after ApproveActivity's biometric passes.
+          See VaultAutofillService.kt.
+        -->
+        <service
+            android:name=".autofill.VaultAutofillService"
+            android:exported="true"
+            android:label="Digital Keys"
+            android:permission="android.permission.BIND_AUTOFILL_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.autofill.AutofillService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.autofill"
+                android:resource="@xml/autofill_service" />
+        </service>
+    </application>
+</manifest>

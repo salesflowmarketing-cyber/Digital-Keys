@@ -1,1 +1,148 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMuYmlvbWV0cmljCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5oYXJkd2FyZS5iaW9tZXRyaWNzLkJpb21ldHJpY01hbmFnZXIKaW1wb3J0IGFuZHJvaWQuc2VjdXJpdHkua2V5c3RvcmUuS2V5R2VuUGFyYW1ldGVyU3BlYwppbXBvcnQgYW5kcm9pZC5zZWN1cml0eS5rZXlzdG9yZS5LZXlQcm9wZXJ0aWVzCmltcG9ydCBqYXZhLnNlY3VyaXR5LktleVN0b3JlCmltcG9ydCBqYXZhLnV0aWwuQmFzZTY0CmltcG9ydCBqYXZheC5jcnlwdG8uQ2lwaGVyCmltcG9ydCBqYXZheC5jcnlwdG8uS2V5R2VuZXJhdG9yCmltcG9ydCBqYXZheC5jcnlwdG8uU2VjcmV0S2V5CmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5HQ01QYXJhbWV0ZXJTcGVjCgovKioKICogSGFyZHdhcmUtYm91bmQgd3JhcHBpbmcgb2YgdGhlIHZhdWx0IG1hc3RlciBrZXkuCiAqCiAqIFRoZSB2YXVsdCBwYXNzcGhyYXNlIChvciwgb25jZSB0aGUgUHl0aG9uIHNpZGUgZGVyaXZlcyBpdCwgdGhlIG1hc3RlciBrZXkpCiAqIGlzIHdyYXBwZWQgYnkgYW4gQUVTLTI1NiBrZXkgdGhhdCBsaXZlcyBpbnNpZGUgdGhlIEFuZHJvaWQgS2V5c3RvcmUKICogKFN0cm9uZ0JveCB3aGVyZSBhdmFpbGFibGUpLiBUaGF0IHdyYXBwaW5nIGtleSBjYW4gb25seSBiZSBVU0VEIGFmdGVyIGEKICogZnJlc2ggYmlvbWV0cmljIGF1dGhlbnRpY2F0aW9uLCBhbmQgaXRzIG1hdGVyaWFsIG5ldmVyIGxlYXZlcyBzZWN1cmUKICogaGFyZHdhcmUuIFRoaXMgcmVwbGFjZXMgdGhlIHJlZmVyZW5jZSBpbXBsZW1lbnRhdGlvbidzIGVudi12YXIgcGFzc3BocmFzZQogKiDigJQgdGhlIGtub3duIHdlYWtuZXNzIHlvdXIgb3duIGRvY3N0cmluZyBmbGFncyBhcyAiTk9UIHRoZSBmaW5hbCBwcm9kdWN0Ii4KICoKICogQ29ycmVjdCB1c2FnZSAodGhlIENyeXB0b09iamVjdCBiaW5kaW5nIGlzIHRoZSB3aG9sZSBwb2ludCk6CiAqCiAqICAgdmFsIGNpcGhlciA9IEtleXN0b3JlVmF1bHRLZXkuZGVjcnlwdENpcGhlcihrZXksIHdyYXBwZWRCbG9iKQogKiAgIHByb21wdC5hdXRoZW50aWNhdGUoaW5mbywgQmlvbWV0cmljUHJvbXB0LkNyeXB0b09iamVjdChjaXBoZXIpKQogKiAgIC8vIG9uQXV0aGVudGljYXRpb25TdWNjZWVkZWQgLT4gYXV0aGVudGljYXRpb25SZXN1bHQuY3J5cHRvT2JqZWN0LmNpcGhlcgogKiAgIHZhbCBtYXN0ZXJLZXkgPSBLZXlzdG9yZVZhdWx0S2V5LnVud3JhcChhdXRoZW50aWNhdGVkQ2lwaGVyLCB3cmFwcGVkQmxvYikKICoKICogUmUtaW5pdGlhbGlzaW5nIHRoZSBjaXBoZXIgYWZ0ZXIgYXV0aGVudGljYXRpb24gd291bGQgaW52YWxpZGF0ZSB0aGUKICogYmluZGluZywgc28gW3Vud3JhcF0gZGVsaWJlcmF0ZWx5IGRvZXMgTk9UIHJlLWluaXQ6IGl0IGZpbmFsaXNlcyB3aXRoIHRoZQogKiBleGFjdCBjaXBoZXIgdGhlIHByb21wdCBhdXRoZW50aWNhdGVkLgogKi8Kb2JqZWN0IEtleXN0b3JlVmF1bHRLZXkgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIEFMSUFTID0gImRrX21hc3Rlcl93cmFwX2tleSIKICAgIHByaXZhdGUgY29uc3QgdmFsIFRSQU5TRk9STUFUSU9OID0gIkFFUy9HQ00vTm9QYWRkaW5nIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgR0NNX1RBR19CSVRTID0gMTI4CiAgICBwcml2YXRlIGNvbnN0IHZhbCBHQ01fSVZfQllURVMgPSAxMgoKICAgIGVudW0gY2xhc3MgQXV0aE1vZGUgewogICAgICAgIEJJT01FVFJJQ19TVFJPTkdfT05MWSwKICAgICAgICBCSU9NRVRSSUNfT1JfREVWSUNFX0NSRURFTlRJQUwsCiAgICB9CgogICAgLyoqIFRydWUgaWYgdGhlIGRldmljZSBoYXMgYSBkZWRpY2F0ZWQgc2VjdXJlIGVsZW1lbnQgKFN0cm9uZ0JveC9Lbm94IFZhdWx0KS4gKi8KICAgIGZ1biBoYXNTdHJvbmdCb3goY29udGV4dDogQ29udGV4dCk6IEJvb2xlYW4gPQogICAgICAgIGNvbnRleHQucGFja2FnZU1hbmFnZXIuaGFzU3lzdGVtRmVhdHVyZSgiYW5kcm9pZC5oYXJkd2FyZS5zdHJvbmdib3hfa2V5c3RvcmUiKQoKICAgIC8qKiBUcnVlIGlmIGEgQ2xhc3MtMyBiaW9tZXRyaWMgaXMgZW5yb2xsZWQgYW5kIHVzYWJsZS4gKi8KICAgIGZ1biBoYXNVc2FibGVCaW9tZXRyaWMoY29udGV4dDogQ29udGV4dCk6IEJvb2xlYW4gewogICAgICAgIHZhbCBibSA9IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShCaW9tZXRyaWNNYW5hZ2VyOjpjbGFzcy5qYXZhKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gYm0uY2FuQXV0aGVudGljYXRlKEJpb21ldHJpY01hbmFnZXIuQXV0aGVudGljYXRvcnMuQklPTUVUUklDX1NUUk9ORykgPT0KICAgICAgICAgICAgQmlvbWV0cmljTWFuYWdlci5CSU9NRVRSSUNfU1VDQ0VTUwogICAgfQoKICAgIHByaXZhdGUgZnVuIGtleVN0b3JlKCk6IEtleVN0b3JlID0KICAgICAgICBLZXlTdG9yZS5nZXRJbnN0YW5jZSgiQW5kcm9pZEtleVN0b3JlIikuYXBwbHkgeyBsb2FkKG51bGwpIH0KCiAgICBmdW4gZXhpc3RpbmdLZXkoKTogU2VjcmV0S2V5PyA9CiAgICAgICAgKGtleVN0b3JlKCkuZ2V0RW50cnkoQUxJQVMsIG51bGwpIGFzPyBLZXlTdG9yZS5TZWNyZXRLZXlFbnRyeSk/LnNlY3JldEtleQoKICAgIC8qKgogICAgICogR2VuZXJhdGUgdGhlIHdyYXBwaW5nIGtleSBpZiBhYnNlbnQsIGVsc2UgcmV0dXJuIHRoZSBleGlzdGluZyBvbmUuCiAgICAgKiBJZGVtcG90ZW50OiBzYWZlIHRvIGNhbGwgb24gZXZlcnkgbGF1bmNoLgogICAgICovCiAgICBmdW4gZ2V0T3JDcmVhdGVLZXkoY29udGV4dDogQ29udGV4dCwgbW9kZTogQXV0aE1vZGUsIHByZWZlclN0cm9uZ0JveDogQm9vbGVhbiA9IHRydWUpOiBTZWNyZXRLZXkgewogICAgICAgIGV4aXN0aW5nS2V5KCk/LmxldCB7IHJldHVybiBpdCB9CgogICAgICAgIHZhbCBhdXRoZW50aWNhdG9ycyA9IHdoZW4gKG1vZGUpIHsKICAgICAgICAgICAgQXV0aE1vZGUuQklPTUVUUklDX1NUUk9OR19PTkxZIC0+CiAgICAgICAgICAgICAgICBCaW9tZXRyaWNNYW5hZ2VyLkF1dGhlbnRpY2F0b3JzLkJJT01FVFJJQ19TVFJPTkcKICAgICAgICAgICAgQXV0aE1vZGUuQklPTUVUUklDX09SX0RFVklDRV9DUkVERU5USUFMIC0+CiAgICAgICAgICAgICAgICBCaW9tZXRyaWNNYW5hZ2VyLkF1dGhlbnRpY2F0b3JzLkJJT01FVFJJQ19TVFJPTkcgb3IKICAgICAgICAgICAgICAgICAgICBCaW9tZXRyaWNNYW5hZ2VyLkF1dGhlbnRpY2F0b3JzLkRFVklDRV9DUkVERU5USUFMCiAgICAgICAgfQoKICAgICAgICB2YWwgYnVpbGRlciA9IEtleUdlblBhcmFtZXRlclNwZWMuQnVpbGRlcihBTElBUywgS2V5UHJvcGVydGllcy5QVVJQT1NFX0VOQ1JZUFQgb3IgS2V5UHJvcGVydGllcy5QVVJQT1NFX0RFQ1JZUFQpCiAgICAgICAgICAgIC5zZXRCbG9ja01vZGVzKEtleVByb3BlcnRpZXMuQkxPQ0tfTU9ERV9HQ00pCiAgICAgICAgICAgIC5zZXRFbmNyeXB0aW9uUGFkZGluZ3MoS2V5UHJvcGVydGllcy5FTkNSWVBUSU9OX1BBRERJTkdfTk9ORSkKICAgICAgICAgICAgLnNldEtleVNpemUoMjU2KQogICAgICAgICAgICAuc2V0VXNlckF1dGhlbnRpY2F0aW9uUmVxdWlyZWQodHJ1ZSkKICAgICAgICAgICAgLy8gMCA9IGF1dGhlbnRpY2F0ZSBvbiBFVkVSWSB1c2UuIE5vIHVubG9jayB3aW5kb3cuCiAgICAgICAgICAgIC5zZXRVc2VyQXV0aGVudGljYXRpb25QYXJhbWV0ZXJzKDAsIGF1dGhlbnRpY2F0b3JzKQogICAgICAgICAgICAvLyBFbnJvbGxpbmcgYSBuZXcgYmlvbWV0cmljIGRlc3Ryb3lzIHRoaXMga2V5LgogICAgICAgICAgICAuc2V0SW52YWxpZGF0ZWRCeUJpb21ldHJpY0Vucm9sbG1lbnQodHJ1ZSkKCiAgICAgICAgaWYgKHByZWZlclN0cm9uZ0JveCAmJiBoYXNTdHJvbmdCb3goY29udGV4dCkpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBidWlsZGVyLnNldElzU3Ryb25nQm94QmFja2VkKHRydWUpIH0KICAgICAgICB9CgogICAgICAgIHZhbCBnZW5lcmF0b3IgPSBLZXlHZW5lcmF0b3IuZ2V0SW5zdGFuY2UoS2V5UHJvcGVydGllcy5LRVlfQUxHT1JJVEhNX0FFUywgIkFuZHJvaWRLZXlTdG9yZSIpCiAgICAgICAgZ2VuZXJhdG9yLmluaXQoYnVpbGRlci5idWlsZCgpKQogICAgICAgIHJldHVybiBnZW5lcmF0b3IuZ2VuZXJhdGVLZXkoKQogICAgfQoKICAgIC8qKiBXcmFwIFt2YXVsdEtleV0uIFJldHVybnMgW2l2KDEyKSB8fCBjaXBoZXJ0ZXh0XSwgc3RvcmFibGUgYXMgb25lIGJsb2IuICovCiAgICBmdW4gd3JhcChrZXk6IFNlY3JldEtleSwgdmF1bHRLZXk6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGNpcGhlciA9IENpcGhlci5nZXRJbnN0YW5jZShUUkFOU0ZPUk1BVElPTikKICAgICAgICBjaXBoZXIuaW5pdChDaXBoZXIuRU5DUllQVF9NT0RFLCBrZXkpCiAgICAgICAgcmV0dXJuIGNpcGhlci5pdiArIGNpcGhlci5kb0ZpbmFsKHZhdWx0S2V5KQogICAgfQoKICAgIC8qKgogICAgICogQnVpbGQgYSBERUNSWVBUIGNpcGhlciBwcmUtcG9pbnRlZCBhdCBbYmxvYl0ncyBJViwgcmVhZHkgdG8gaGFuZCB0byBhCiAgICAgKiBCaW9tZXRyaWNQcm9tcHQgYXMgaXRzIENyeXB0b09iamVjdC4gRG8gTk9UIGNhbGwgZG9GaW5hbCBvbiB0aGlzCiAgICAgKiBpbnN0YW5jZSBiZWZvcmUgYXV0aGVudGljYXRpb24gc3VjY2VlZHMuCiAgICAgKi8KICAgIGZ1biBkZWNyeXB0Q2lwaGVyKGtleTogU2VjcmV0S2V5LCBibG9iOiBCeXRlQXJyYXkpOiBDaXBoZXIgewogICAgICAgIHJlcXVpcmUoYmxvYi5zaXplID4gR0NNX0lWX0JZVEVTKSB7ICJ3cmFwcGVkIGJsb2IgdG9vIHNob3J0IiB9CiAgICAgICAgdmFsIGl2ID0gYmxvYi5jb3B5T2ZSYW5nZSgwLCBHQ01fSVZfQllURVMpCiAgICAgICAgcmV0dXJuIENpcGhlci5nZXRJbnN0YW5jZShUUkFOU0ZPUk1BVElPTikuYXBwbHkgewogICAgICAgICAgICBpbml0KENpcGhlci5ERUNSWVBUX01PREUsIGtleSwgR0NNUGFyYW1ldGVyU3BlYyhHQ01fVEFHX0JJVFMsIGl2KSkKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBGaW5pc2ggdW53cmFwcGluZyB3aXRoIGEgY2lwaGVyIHRoZSBwcm9tcHQgSEFTIGF1dGhlbnRpY2F0ZWQuCiAgICAgKiBPbmx5IGNhbGwgZnJvbSBpbnNpZGUgdGhlIHN1Y2Nlc3MgY2FsbGJhY2ssIHdpdGggdGhhdCBzYW1lIGNpcGhlciBhbmQKICAgICAqIHRoZSBzYW1lIGJsb2IgaXQgd2FzIGluaXRpYWxpc2VkIGZvci4KICAgICAqLwogICAgZnVuIHVud3JhcChhdXRoZW50aWNhdGVkQ2lwaGVyOiBDaXBoZXIsIGJsb2I6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGN0ID0gYmxvYi5jb3B5T2ZSYW5nZShHQ01fSVZfQllURVMsIGJsb2Iuc2l6ZSkKICAgICAgICByZXR1cm4gYXV0aGVudGljYXRlZENpcGhlci5kb0ZpbmFsKGN0KQogICAgfQoKICAgIC8qKiBUcnVlIGlmIGEgd3JhcHBpbmcga2V5IGV4aXN0cyBhbmQgaGFzIG5vdCBiZWVuIGludmFsaWRhdGVkLiAqLwogICAgZnVuIGlzS2V5VXNhYmxlKCk6IEJvb2xlYW4gPSB0cnkgewogICAgICAgIGV4aXN0aW5nS2V5KCkgIT0gbnVsbAogICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgLy8gS2V5UGVybWFuZW50bHlJbnZhbGlkYXRlZEV4Y2VwdGlvbiBsYW5kcyBoZXJlOiBrZXkgZXhpc3RzIGluIG5hbWUKICAgICAgICAvLyBidXQgaXMgZGVhZCAoZS5nLiBhIG5ldyBmaW5nZXJwcmludCB3YXMgZW5yb2xsZWQpLgogICAgICAgIGZhbHNlCiAgICB9CgogICAgLyoqIFBlcm1hbmVudGx5IGRlc3Ryb3kgdGhlIHdyYXBwaW5nIGtleSAocmUtbG9jayAvIHJvdGF0ZSkuICovCiAgICBmdW4gZGVsZXRlS2V5KCkgewogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGtzID0ga2V5U3RvcmUoKQogICAgICAgICAgICBpZiAoa3MuY29udGFpbnNBbGlhcyhBTElBUykpIGtzLmRlbGV0ZUVudHJ5KEFMSUFTKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZW5jb2RlKGJsb2I6IEJ5dGVBcnJheSk6IFN0cmluZyA9IEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcoYmxvYikKICAgIGZ1biBkZWNvZGUodGV4dDogU3RyaW5nKTogQnl0ZUFycmF5ID0gQmFzZTY0LmdldERlY29kZXIoKS5kZWNvZGUodGV4dCkKfQo=
+package app.digitalkeys.biometric
+
+import android.content.Context
+import android.content.pm.PackageManager
+import android.hardware.biometrics.BiometricManager
+import android.security.keystore.KeyGenParameterSpec
+import android.security.keystore.KeyProperties
+import java.security.KeyStore
+import java.util.Base64
+import javax.crypto.Cipher
+import javax.crypto.KeyGenerator
+import javax.crypto.SecretKey
+import javax.crypto.spec.GCMParameterSpec
+
+/**
+ * Hardware-bound wrapping of the vault master key.
+ *
+ * The vault passphrase (or, once the Python side derives it, the master key)
+ * is wrapped by an AES-256 key that lives inside the Android Keystore
+ * (StrongBox where available). That wrapping key can only be USED after a
+ * fresh biometric authentication, and its material never leaves secure
+ * hardware. This replaces the reference implementation's env-var passphrase
+ * — the known weakness your own docstring flags as "NOT the final product".
+ *
+ * Correct usage (the CryptoObject binding is the whole point):
+ *
+ *   val cipher = KeystoreVaultKey.decryptCipher(key, wrappedBlob)
+ *   prompt.authenticate(info, BiometricPrompt.CryptoObject(cipher))
+ *   // onAuthenticationSucceeded -> authenticationResult.cryptoObject.cipher
+ *   val masterKey = KeystoreVaultKey.unwrap(authenticatedCipher, wrappedBlob)
+ *
+ * Re-initialising the cipher after authentication would invalidate the
+ * binding, so [unwrap] deliberately does NOT re-init: it finalises with the
+ * exact cipher the prompt authenticated.
+ */
+object KeystoreVaultKey {
+
+    private const val ALIAS = "dk_master_wrap_key"
+    private const val TRANSFORMATION = "AES/GCM/NoPadding"
+    private const val GCM_TAG_BITS = 128
+    private const val GCM_IV_BYTES = 12
+
+    enum class AuthMode {
+        BIOMETRIC_STRONG_ONLY,
+        BIOMETRIC_OR_DEVICE_CREDENTIAL,
+    }
+
+    /** True if the device has a dedicated secure element (StrongBox/Knox Vault). */
+    fun hasStrongBox(context: Context): Boolean =
+        context.packageManager.hasSystemFeature("android.hardware.strongbox_keystore")
+
+    /** True if a Class-3 biometric is enrolled and usable. */
+    fun hasUsableBiometric(context: Context): Boolean {
+        val bm = context.getSystemService(BiometricManager::class.java) ?: return false
+        return bm.canAuthenticate(BiometricManager.Authenticators.BIOMETRIC_STRONG) ==
+            BiometricManager.BIOMETRIC_SUCCESS
+    }
+
+    private fun keyStore(): KeyStore =
+        KeyStore.getInstance("AndroidKeyStore").apply { load(null) }
+
+    fun existingKey(): SecretKey? =
+        (keyStore().getEntry(ALIAS, null) as? KeyStore.SecretKeyEntry)?.secretKey
+
+    /**
+     * Generate the wrapping key if absent, else return the existing one.
+     * Idempotent: safe to call on every launch.
+     */
+    fun getOrCreateKey(context: Context, mode: AuthMode, preferStrongBox: Boolean = true): SecretKey {
+        existingKey()?.let { return it }
+
+        val authenticators = when (mode) {
+            AuthMode.BIOMETRIC_STRONG_ONLY ->
+                BiometricManager.Authenticators.BIOMETRIC_STRONG
+            AuthMode.BIOMETRIC_OR_DEVICE_CREDENTIAL ->
+                BiometricManager.Authenticators.BIOMETRIC_STRONG or
+                    BiometricManager.Authenticators.DEVICE_CREDENTIAL
+        }
+
+        val builder = KeyGenParameterSpec.Builder(ALIAS, KeyProperties.PURPOSE_ENCRYPT or KeyProperties.PURPOSE_DECRYPT)
+            .setBlockModes(KeyProperties.BLOCK_MODE_GCM)
+            .setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
+            .setKeySize(256)
+            .setUserAuthenticationRequired(true)
+            // 0 = authenticate on EVERY use. No unlock window.
+            .setUserAuthenticationParameters(0, authenticators)
+            // Enrolling a new biometric destroys this key.
+            .setInvalidatedByBiometricEnrollment(true)
+
+        if (preferStrongBox && hasStrongBox(context)) {
+            runCatching { builder.setIsStrongBoxBacked(true) }
+        }
+
+        val generator = KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES, "AndroidKeyStore")
+        generator.init(builder.build())
+        return generator.generateKey()
+    }
+
+    /** Wrap [vaultKey]. Returns [iv(12) || ciphertext], storable as one blob. */
+    fun wrap(key: SecretKey, vaultKey: ByteArray): ByteArray {
+        val cipher = Cipher.getInstance(TRANSFORMATION)
+        cipher.init(Cipher.ENCRYPT_MODE, key)
+        return cipher.iv + cipher.doFinal(vaultKey)
+    }
+
+    /**
+     * Build a DECRYPT cipher pre-pointed at [blob]'s IV, ready to hand to a
+     * BiometricPrompt as its CryptoObject. Do NOT call doFinal on this
+     * instance before authentication succeeds.
+     */
+    fun decryptCipher(key: SecretKey, blob: ByteArray): Cipher {
+        require(blob.size > GCM_IV_BYTES) { "wrapped blob too short" }
+        val iv = blob.copyOfRange(0, GCM_IV_BYTES)
+        return Cipher.getInstance(TRANSFORMATION).apply {
+            init(Cipher.DECRYPT_MODE, key, GCMParameterSpec(GCM_TAG_BITS, iv))
+        }
+    }
+
+    /**
+     * Finish unwrapping with a cipher the prompt HAS authenticated.
+     * Only call from inside the success callback, with that same cipher and
+     * the same blob it was initialised for.
+     */
+    fun unwrap(authenticatedCipher: Cipher, blob: ByteArray): ByteArray {
+        val ct = blob.copyOfRange(GCM_IV_BYTES, blob.size)
+        return authenticatedCipher.doFinal(ct)
+    }
+
+    /** True if a wrapping key exists and has not been invalidated. */
+    fun isKeyUsable(): Boolean = try {
+        existingKey() != null
+    } catch (e: Exception) {
+        // KeyPermanentlyInvalidatedException lands here: key exists in name
+        // but is dead (e.g. a new fingerprint was enrolled).
+        false
+    }
+
+    /** Permanently destroy the wrapping key (re-lock / rotate). */
+    fun deleteKey() {
+        runCatching {
+            val ks = keyStore()
+            if (ks.containsAlias(ALIAS)) ks.deleteEntry(ALIAS)
+        }
+    }
+
+    fun encode(blob: ByteArray): String = Base64.getEncoder().encodeToString(blob)
+    fun decode(text: String): ByteArray = Base64.getDecoder().decode(text)
+}

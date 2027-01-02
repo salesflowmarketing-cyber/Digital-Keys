@@ -1,1 +1,8 @@
-cGx1Z2lucyB7CiAgICBpZCgiY29tLmFuZHJvaWQuYXBwbGljYXRpb24iKSB2ZXJzaW9uICI4LjUuMiIgYXBwbHkgZmFsc2UKICAgIGlkKCJvcmcuamV0YnJhaW5zLmtvdGxpbi5hbmRyb2lkIikgdmVyc2lvbiAiMi4wLjIwIiBhcHBseSBmYWxzZQp9Cgp0YXNrcy5yZWdpc3RlcigiY2xlYW4iLCBEZWxldGU6OmNsYXNzKSB7CiAgICBkZWxldGUocm9vdFByb2plY3QuYnVpbGREaXIpCn0K
+plugins {
+    id("com.android.application") version "8.7.2" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
+}
+
+tasks.register("clean", Delete::class) {
+    delete(rootProject.buildDir)
+}

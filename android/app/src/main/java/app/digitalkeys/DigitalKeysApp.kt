@@ -1,1 +1,22 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgoKLyoqCiAqIERpZ2l0YWwgS2V5cyAoQW5kcm9pZCkgYXBwbGljYXRpb24uCiAqCiAqIERlbGliZXJhdGVseSBOTyB1bmxvY2tlZC12YXVsdCBzdGF0ZSBsaXZlcyBoZXJlLiBUaGUgYXBwIGhvbGRzIG5vCiAqIGxvbmctbGl2ZWQgc2Vzc2lvbiwgbm8gY2FjaGVkIHBhc3NwaHJhc2UsIG5vdGhpbmcgdGhhdCBzdXJ2aXZlcyBhIHNpbmdsZQogKiBhcHByb3ZlZCB1c2UuIEV2ZXJ5IHVubG9jayBpczogcHJvbXB0IC0+IHVud3JhcCAtPiB1c2UgLT4gZHJvcC4KICoKICogU2VlIGRvY3MvQU5EUk9JRF9QTEFOLm1kOiAiTm8gbG9uZy1saXZlZCB1bmxvY2sgc2Vzc2lvbi4gRXZlcnkgZmlsbAogKiByZS1hdXRoZW50aWNhdGVzLiIgYW5kICJObyBiYWNrZ3JvdW5kIHNlcnZpY2UgaG9sZGluZyBhbiB1bmxvY2tlZCB2YXVsdAogKiBiZXR3ZWVuIGZpbGxzLiIKICovCmNsYXNzIERpZ2l0YWxLZXlzQXBwIDogQXBwbGljYXRpb24oKSB7CiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoKSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoKQogICAgICAgIC8vIE5vdGhpbmcgdG8gaW5pdGlhbGlzZSBnbG9iYWxseS4gUGVyLXVzZSB3b3JrIGhhcHBlbnMgaW4KICAgICAgICAvLyBBcHByb3ZlQWN0aXZpdHkgLyBWYXVsdEF1dG9maWxsU2VydmljZS4KICAgIH0KfQo=
+package app.digitalkeys
+
+import android.app.Application
+
+/**
+ * Digital Keys (Android) application.
+ *
+ * Deliberately NO unlocked-vault state lives here. The app holds no
+ * long-lived session, no cached passphrase, nothing that survives a single
+ * approved use. Every unlock is: prompt -> unwrap -> use -> drop.
+ *
+ * See docs/ANDROID_PLAN.md: "No long-lived unlock session. Every fill
+ * re-authenticates." and "No background service holding an unlocked vault
+ * between fills."
+ */
+class DigitalKeysApp : Application() {
+    override fun onCreate() {
+        super.onCreate()
+        // Nothing to initialise globally. Per-use work happens in
+        // ApproveActivity / VaultAutofillService.
+    }
+}

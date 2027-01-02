@@ -1,1 +1,205 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMuYXV0b2ZpbGwKCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQuc2VydmljZS5hdXRvZmlsbC5EYXRhc2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuYXV0b2ZpbGwuQXV0b2ZpbGxJZAppbXBvcnQgYW5kcm9pZC52aWV3LmF1dG9maWxsLkF1dG9maWxsTWFuYWdlcgppbXBvcnQgYW5kcm9pZC52aWV3LmF1dG9maWxsLkF1dG9maWxsVmFsdWUKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkJ1dHRvbgppbXBvcnQgYW5kcm9pZC53aWRnZXQuTGluZWFyTGF5b3V0CmltcG9ydCBhbmRyb2lkLndpZGdldC5TY3JvbGxWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHguYmlvbWV0cmljLkJpb21ldHJpY01hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LmJpb21ldHJpYy5CaW9tZXRyaWNQcm9tcHQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0CmltcG9ydCBhcHAuZGlnaXRhbGtleXMuYmlvbWV0cmljLktleXN0b3JlVmF1bHRLZXkKaW1wb3J0IGFwcC5kaWdpdGFsa2V5cy5icm9rZXIuQnJva2VyQnJpZGdlCmltcG9ydCBhcHAuZGlnaXRhbGtleXMuYnJva2VyLkJyb2tlckNvbmZpZ1N0b3JlCgovKioKICogVGhlIHBlci11c2UgYXBwcm92YWwgZ2F0ZSDigJQgdGhlIHdob2xlIHByb2R1Y3QsIHBlciBkb2NzL0FORFJPSURfUExBTi5tZC4KICoKICogU2hvd3MgV0hPIGlzIGFza2luZyAocGFja2FnZSksIFdISUNIIHJlY29yZCwgYW5kIHRoZSBPUklHSU4gYmVmb3JlIGFueQogKiBzZWNyZXQgbW92ZXM7IGRlbWFuZHMgYSBmcmVzaCBiaW9tZXRyaWM7IHJldHVybnMgYW4gYXV0aGVudGljYXRlZAogKiBEYXRhc2V0IHZpYSBBdXRvZmlsbE1hbmFnZXIuRVhUUkFfQVVUSEVOVElDQVRJT05fUkVTVUxULgogKgogKiBUaGUgcGFzc3BocmFzZSBpcyBuZXZlciBzdG9yZWQuIEF0IHNldHVwIGl0IGlzIHdyYXBwZWQgYnkgdGhlIEtleXN0b3JlCiAqIGtleTsgaGVyZSBpdCBpcyB1bndyYXBwZWQgT05MWSBpbnNpZGUgdGhlIGJpb21ldHJpYyBzdWNjZXNzIGNhbGxiYWNrLAogKiB1c2luZyB0aGUgdmVyeSBjaXBoZXIgdGhlIHByb21wdCBhdXRoZW50aWNhdGVkLCB0aGVuIGRyb3BwZWQuCiAqCiAqIEJyb2tlciBwbGFjZW1lbnQ6IHRoaXMgYXBwIHRhbGtzIHRvIHRoZSBicm9rZXIgb3ZlciBUQ1AgY29udHJvbCB0cmFuc3BvcnQKICogKGBkayBzZXJ2ZSAtLWNvbnRyb2wtdHJhbnNwb3J0IHRjcGApLiBUaGUgY29udHJvbCB0b2tlbiBsaXZlcyBpbgogKiBFbmNyeXB0ZWRTaGFyZWRQcmVmZXJlbmNlcy4gU2VlIFJFQURNRSAiQnJva2VyIHBsYWNlbWVudCIuCiAqLwpjbGFzcyBBcHByb3ZlQWN0aXZpdHkgOiBBY3Rpdml0eSgpIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRVhUUkFfUkVDT1JEX0lEID0gImRrLnJlY29yZF9pZCIKICAgICAgICBjb25zdCB2YWwgRVhUUkFfUkVDT1JEX0xBQkVMID0gImRrLnJlY29yZF9sYWJlbCIKICAgICAgICBjb25zdCB2YWwgRVhUUkFfUkVRVUVTVElOR19QQUNLQUdFID0gImRrLnJlcXVlc3RpbmdfcGFja2FnZSIKICAgICAgICBjb25zdCB2YWwgRVhUUkFfUFJPVklERVJfQkFTRV9VUkwgPSAiZGsucHJvdmlkZXJfYmFzZV91cmwiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX09SSUdJTiA9ICJkay5vcmlnaW4iCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0lTX0FQUFJPVkVEX09SSUdJTiA9ICJkay5vcmlnaW5fYXBwcm92ZWQiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1BBU1NXT1JEX0ZJRUxEX0lEUyA9ICJkay5wYXNzd29yZF9maWVsZF9pZHMiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1VTRVJOQU1FX0ZJRUxEX0lEUyA9ICJkay51c2VybmFtZV9maWVsZF9pZHMiCiAgICB9CgogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgc3RvcmU6IEJyb2tlckNvbmZpZ1N0b3JlCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBicmlkZ2U6IEJyb2tlckJyaWRnZQogICAgcHJpdmF0ZSB2YXIgcmVjb3JkSWQ6IFN0cmluZyA9ICIiCiAgICBwcml2YXRlIHZhciBvcmlnaW46IFN0cmluZyA9ICIiCiAgICBwcml2YXRlIHZhciBvcmlnaW5BcHByb3ZlZDogQm9vbGVhbiA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBwYXNzd29yZEZpZWxkSWRzOiBMaXN0PEF1dG9maWxsSWQ+ID0gZW1wdHlMaXN0KCkKICAgIHByaXZhdGUgdmFyIHVzZXJuYW1lRmllbGRJZHM6IExpc3Q8QXV0b2ZpbGxJZD4gPSBlbXB0eUxpc3QoKQoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgc3RvcmUgPSBCcm9rZXJDb25maWdTdG9yZSh0aGlzKQogICAgICAgIGJyaWRnZSA9IEJyb2tlckJyaWRnZShzdG9yZS5icm9rZXJVcmwsIHN0b3JlLmNvbnRyb2xUb2tlbikKCiAgICAgICAgcmVjb3JkSWQgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfUkVDT1JEX0lEKS5vckVtcHR5KCkKICAgICAgICBvcmlnaW4gPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfT1JJR0lOKS5vckVtcHR5KCkKICAgICAgICBvcmlnaW5BcHByb3ZlZCA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoRVhUUkFfSVNfQVBQUk9WRURfT1JJR0lOLCBmYWxzZSkKICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICBwYXNzd29yZEZpZWxkSWRzID0gaW50ZW50LmdldFBhcmNlbGFibGVBcnJheUxpc3RFeHRyYTxBdXRvZmlsbElkPihFWFRSQV9QQVNTV09SRF9GSUVMRF9JRFMpLm9yRW1wdHkoKQogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIHVzZXJuYW1lRmllbGRJZHMgPSBpbnRlbnQuZ2V0UGFyY2VsYWJsZUFycmF5TGlzdEV4dHJhPEF1dG9maWxsSWQ+KEVYVFJBX1VTRVJOQU1FX0ZJRUxEX0lEUykub3JFbXB0eSgpCgogICAgICAgIHZhbCByb290ID0gTGluZWFyTGF5b3V0KHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgb3JpZW50YXRpb24gPSBMaW5lYXJMYXlvdXQuVkVSVElDQUwKICAgICAgICAgICAgc2V0UGFkZGluZyg0OCwgNjQsIDQ4LCA0OCkKICAgICAgICB9CiAgICAgICAgcm9vdC5hZGRWaWV3KFRleHRWaWV3KHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgdGV4dCA9ICJEaWdpdGFsIEtleXMg4oCUIGFwcHJvdmUgb25lIHVzZSIKICAgICAgICAgICAgdGV4dFNpemUgPSAyMGYKICAgICAgICB9KQogICAgICAgIHJvb3QuYWRkVmlldyhUZXh0Vmlldyh0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIHRleHQgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCJBcHA6ICR7aW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX1JFUVVFU1RJTkdfUEFDS0FHRSkub3JFbXB0eSgpfSIpCiAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCJSZWNvcmQ6ICR7aW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX1JFQ09SRF9MQUJFTCkub3JFbXB0eSgpfSIpCiAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCJPcmlnaW46ICRvcmlnaW4iKQogICAgICAgICAgICAgICAgYXBwZW5kTGluZSgiRmllbGRzOiAke2J1aWxkU3RyaW5nIHsKICAgICAgICAgICAgICAgICAgICBpZiAodXNlcm5hbWVGaWVsZElkcy5pc05vdEVtcHR5KCkpIGFwcGVuZCgidXNlcm5hbWUgIikKICAgICAgICAgICAgICAgICAgICBpZiAocGFzc3dvcmRGaWVsZElkcy5pc05vdEVtcHR5KCkpIGFwcGVuZCgicGFzc3dvcmQiKQogICAgICAgICAgICAgICAgfS50cmltKCl9IikKICAgICAgICAgICAgICAgIGlmICghb3JpZ2luQXBwcm92ZWQpIHsKICAgICAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCkKICAgICAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCLimqAgVGhpcyBvcmlnaW4gaXMgTk9UIG9uIHRoaXMgcmVjb3JkJ3MgYWxsb3dsaXN0LiIpCiAgICAgICAgICAgICAgICAgICAgYXBwZW5kTGluZSgiQXBwcm92aW5nIHdpbGwgYWRkIGl0LiBBIGxvb2stYWxpa2UgcGFja2FnZSBuYW1lIGlzIikKICAgICAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCJob3cgcGhpc2hpbmcgY2xvbmVzIGdldCB0cnVzdGVkIOKAlCBjaGVjayBjYXJlZnVsbHkuIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFwcGVuZExpbmUoKQogICAgICAgICAgICAgICAgYXBwZW5kKCJUaGUgc2VjcmV0IGlzIHJldmVhbGVkIG9uY2UsIGZvciB0aGlzIG9yaWdpbiBvbmx5LiAiCiAgICAgICAgICAgICAgICAgICAgKyAiTm90aGluZyBzdGF5cyB1bmxvY2tlZCBhZnRlcndhcmRzLiIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGV4dFNpemUgPSAxNmYKICAgICAgICB9KQogICAgICAgIHJvb3QuYWRkVmlldyhCdXR0b24odGhpcykuYXBwbHkgewogICAgICAgICAgICB0ZXh0ID0gaWYgKG9yaWdpbkFwcHJvdmVkKSAiVW5sb2NrIHdpdGggZmluZ2VycHJpbnQiIGVsc2UgIkFwcHJvdmUgb3JpZ2luICsgdW5sb2NrIgogICAgICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgeyBwcm9tcHRCaW9tZXRyaWMoKSB9CiAgICAgICAgfSkKICAgICAgICByb290LmFkZFZpZXcoQnV0dG9uKHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgdGV4dCA9ICJEZW55IgogICAgICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgeyBkZW55KCkgfQogICAgICAgIH0pCiAgICAgICAgc2V0Q29udGVudFZpZXcoU2Nyb2xsVmlldyh0aGlzKS5hcHBseSB7IGFkZFZpZXcocm9vdCkgfSkKCiAgICAgICAgaWYgKHJlY29yZElkLmlzRW1wdHkoKSkgZGVueSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJvbXB0QmlvbWV0cmljKCkgewogICAgICAgIHZhbCB3cmFwcGVkVGV4dCA9IHN0b3JlLndyYXBwZWRQYXNzcGhyYXNlCiAgICAgICAgaWYgKHdyYXBwZWRUZXh0LmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAvLyBObyB3cmFwcGVkIHBhc3NwaHJhc2UgeWV0OiBzZXR1cCBoYXMgbm90IHJ1biBvbiB0aGlzIGRldmljZS4KICAgICAgICAgICAgLy8gRmFpbCBjbG9zZWQgcmF0aGVyIHRoYW4gZ3Vlc3NpbmcuCiAgICAgICAgICAgIGRlbnkoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGJsb2IgPSBLZXlzdG9yZVZhdWx0S2V5LmRlY29kZSh3cmFwcGVkVGV4dCkKICAgICAgICB2YWwga2V5ID0gS2V5c3RvcmVWYXVsdEtleS5leGlzdGluZ0tleSgpID86IHJ1biB7IGRlbnkoKTsgcmV0dXJuIH0KICAgICAgICB2YWwgY2lwaGVyID0gS2V5c3RvcmVWYXVsdEtleS5kZWNyeXB0Q2lwaGVyKGtleSwgYmxvYikKCiAgICAgICAgdmFsIHByb21wdCA9IEJpb21ldHJpY1Byb21wdCgKICAgICAgICAgICAgdGhpcywgQ29udGV4dENvbXBhdC5nZXRNYWluRXhlY3V0b3IodGhpcyksCiAgICAgICAgICAgIG9iamVjdCA6IEJpb21ldHJpY1Byb21wdC5DYWxsYmFjaygpIHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkF1dGhlbnRpY2F0aW9uU3VjY2VlZGVkKHJlc3VsdDogQmlvbWV0cmljUHJvbXB0LkF1dGhlbnRpY2F0aW9uUmVzdWx0KSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGF1dGhlZCA9IHJlc3VsdC5jcnlwdG9PYmplY3Q/LmNpcGhlcgogICAgICAgICAgICAgICAgICAgIGlmIChhdXRoZWQgPT0gbnVsbCkgeyBkZW55KCk7IHJldHVybiB9CiAgICAgICAgICAgICAgICAgICAgdmFsIHBhc3NwaHJhc2VCeXRlcyA9IEtleXN0b3JlVmF1bHRLZXkudW53cmFwKGF1dGhlZCwgYmxvYikKICAgICAgICAgICAgICAgICAgICB2YWwgcGFzc3BocmFzZSA9IFN0cmluZyhwYXNzcGhyYXNlQnl0ZXMsIENoYXJzZXRzLlVURl84KQogICAgICAgICAgICAgICAgICAgIHBhc3NwaHJhc2VCeXRlcy5maWxsKDApCiAgICAgICAgICAgICAgICAgICAgcmV2ZWFsKHBhc3NwaHJhc2UpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQXV0aGVudGljYXRpb25FcnJvcihlcnJvckNvZGU6IEludCwgZXJyU3RyaW5nOiBDaGFyU2VxdWVuY2UpIHsKICAgICAgICAgICAgICAgICAgICBkZW55KCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25BdXRoZW50aWNhdGlvbkZhaWxlZCgpIHsKICAgICAgICAgICAgICAgICAgICAvLyBXcm9uZyBmaW5nZXI6IHN0YXkgb24gc2NyZWVuOyB0aGUgdXNlciBtYXkgcmV0cnkgb3IgZGVueS4KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkKICAgICAgICB2YWwgaW5mbyA9IEJpb21ldHJpY1Byb21wdC5Qcm9tcHRJbmZvLkJ1aWxkZXIoKQogICAgICAgICAgICAuc2V0VGl0bGUoIlVubG9jayBEaWdpdGFsIEtleXMgZm9yIG9uZSB1c2UiKQogICAgICAgICAgICAuc2V0U3VidGl0bGUoIlJlY29yZDogJHtpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfUkVDT1JEX0xBQkVMKS5vckVtcHR5KCl9IikKICAgICAgICAgICAgLnNldEFsbG93ZWRBdXRoZW50aWNhdG9ycyhCaW9tZXRyaWNNYW5hZ2VyLkF1dGhlbnRpY2F0b3JzLkJJT01FVFJJQ19TVFJPTkcpCiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgcHJvbXB0LmF1dGhlbnRpY2F0ZShpbmZvLCBCaW9tZXRyaWNQcm9tcHQuQ3J5cHRvT2JqZWN0KGNpcGhlcikpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmV2ZWFsKHBhc3NwaHJhc2U6IFN0cmluZykgewogICAgICAgIFRocmVhZCB7CiAgICAgICAgICAgIHZhbCByZXMgPSBicmlkZ2UucmV2ZWFsKAogICAgICAgICAgICAgICAgcmVjb3JkSWQgPSByZWNvcmRJZCwKICAgICAgICAgICAgICAgIHBhc3NwaHJhc2UgPSBwYXNzcGhyYXNlLAogICAgICAgICAgICAgICAgb3JpZ2luID0gb3JpZ2luLAogICAgICAgICAgICAgICAgYXBwcm92ZU5ld09yaWdpbiA9ICFvcmlnaW5BcHByb3ZlZCwKICAgICAgICAgICAgKQogICAgICAgICAgICBydW5PblVpVGhyZWFkIHsKICAgICAgICAgICAgICAgIHdoZW4gKHJlcykgewogICAgICAgICAgICAgICAgICAgIGlzIEJyb2tlckJyaWRnZS5SZXN1bHQuT2sgLT4gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc2VjcmV0ID0gcmVzLmpzb24/Lm9wdFN0cmluZygic2VjcmV0Iikub3JFbXB0eSgpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB1c2VybmFtZSA9IHJlcy5qc29uPy5vcHRTdHJpbmcoInVzZXJuYW1lIikub3JFbXB0eSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChzZWNyZXQuaXNFbXB0eSgpKSBkZW55KCkgZWxzZSBmdWxmaWxsKHNlY3JldCwgdXNlcm5hbWUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gZGVueSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LnN0YXJ0KCkKICAgIH0KCiAgICAvKioKICAgICAqIEJ1aWxkIHRoZSBhdXRoZW50aWNhdGVkIERhdGFzZXQgdGhlIGZyYW1ld29yayBleHBlY3RzIGFuZCByZXR1cm4gaXQgaW4KICAgICAqIEVYVFJBX0FVVEhFTlRJQ0FUSU9OX1JFU1VMVC4gT25seSB0aGUgYXBwcm92ZWQgZmllbGRzIGFyZSBwb3B1bGF0ZWQsCiAgICAgKiBlYWNoIHdpdGggZXhhY3RseSB0aGUgdmFsdWUgdHlwZSB0aGF0IGZpZWxkIG5lZWRzLgogICAgICovCiAgICBwcml2YXRlIGZ1biBmdWxmaWxsKHNlY3JldDogU3RyaW5nLCB1c2VybmFtZTogU3RyaW5nKSB7CiAgICAgICAgdmFsIGRhdGFzZXQgPSBEYXRhc2V0LkJ1aWxkZXIoKQogICAgICAgIC8vIFBlci1maWVsZC1raW5kIGZpbGxpbmc6IHBhc3N3b3JkIGZpZWxkcyBnZXQgdGhlIHNlY3JldCwgdXNlcm5hbWUKICAgICAgICAvLyBmaWVsZHMgZ2V0IHRoZSB1c2VybmFtZS4gVGhlIGZpZWxkIGxpc3RzIGFycml2ZWQgc3BsaXQgYnkga2luZAogICAgICAgIC8vIGZyb20gdGhlIHNlcnZpY2UsIHNvIHRoZXJlIGlzIG5vIGd1ZXNzaW5nIGhlcmUuCiAgICAgICAgZm9yIChpZCBpbiB1c2VybmFtZUZpZWxkSWRzKSB7CiAgICAgICAgICAgIGlmICh1c2VybmFtZS5pc05vdEVtcHR5KCkpIGRhdGFzZXQuc2V0VmFsdWUoaWQsIEF1dG9maWxsVmFsdWUuZm9yVGV4dCh1c2VybmFtZSkpCiAgICAgICAgfQogICAgICAgIGZvciAoaWQgaW4gcGFzc3dvcmRGaWVsZElkcykgewogICAgICAgICAgICBkYXRhc2V0LnNldFZhbHVlKGlkLCBBdXRvZmlsbFZhbHVlLmZvclRleHQoc2VjcmV0KSkKICAgICAgICB9CiAgICAgICAgdmFsIGRhdGEgPSBJbnRlbnQoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dEV4dHJhKEF1dG9maWxsTWFuYWdlci5FWFRSQV9BVVRIRU5USUNBVElPTl9SRVNVTFQsIGRhdGFzZXQuYnVpbGQoKSkKICAgICAgICAgICAgLy8gRXBoZW1lcmFsOiBkbyBub3QgY2FjaGUgdGhpcyBEYXRhc2V0IGluIHRoZSBhdXRvZmlsbCBzZXNzaW9uLgogICAgICAgICAgICBwdXRFeHRyYShBdXRvZmlsbE1hbmFnZXIuRVhUUkFfQVVUSEVOVElDQVRJT05fUkVTVUxUX0VQSEVNRVJBTF9EQVRBU0VULCB0cnVlKQogICAgICAgIH0KICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX09LLCBkYXRhKQogICAgICAgIGZpbmlzaCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVueSgpIHsKICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX0NBTkNFTEVEKQogICAgICAgIGZpbmlzaCgpCiAgICB9Cn0K
+package app.digitalkeys.autofill
+
+import android.content.Intent
+import android.os.Bundle
+import android.service.autofill.Dataset
+import android.view.autofill.AutofillId
+import android.view.autofill.AutofillManager
+import android.view.autofill.AutofillValue
+import android.widget.Button
+import android.widget.LinearLayout
+import android.widget.ScrollView
+import android.widget.TextView
+import androidx.biometric.BiometricManager
+import androidx.biometric.BiometricPrompt
+import androidx.core.content.ContextCompat
+import androidx.fragment.app.FragmentActivity
+import app.digitalkeys.biometric.KeystoreVaultKey
+import app.digitalkeys.broker.BrokerBridge
+import app.digitalkeys.broker.BrokerConfigStore
+
+/**
+ * The per-use approval gate — the whole product, per docs/ANDROID_PLAN.md.
+ *
+ * Shows WHO is asking (package), WHICH record, and the ORIGIN before any
+ * secret moves; demands a fresh biometric; returns an authenticated
+ * Dataset via AutofillManager.EXTRA_AUTHENTICATION_RESULT.
+ *
+ * The passphrase is never stored. At setup it is wrapped by the Keystore
+ * key; here it is unwrapped ONLY inside the biometric success callback,
+ * using the very cipher the prompt authenticated, then dropped.
+ *
+ * Broker placement: this app talks to the broker over TCP control transport
+ * (`dk serve --control-transport tcp`). The control token lives in
+ * EncryptedSharedPreferences. See README "Broker placement".
+ */
+class ApproveActivity : FragmentActivity() {
+
+    companion object {
+        const val EXTRA_RECORD_ID = "dk.record_id"
+        const val EXTRA_RECORD_LABEL = "dk.record_label"
+        const val EXTRA_REQUESTING_PACKAGE = "dk.requesting_package"
+        const val EXTRA_PROVIDER_BASE_URL = "dk.provider_base_url"
+        const val EXTRA_ORIGIN = "dk.origin"
+        const val EXTRA_IS_APPROVED_ORIGIN = "dk.origin_approved"
+        const val EXTRA_PASSWORD_FIELD_IDS = "dk.password_field_ids"
+        const val EXTRA_USERNAME_FIELD_IDS = "dk.username_field_ids"
+    }
+
+    private lateinit var store: BrokerConfigStore
+    private lateinit var bridge: BrokerBridge
+    private var recordId: String = ""
+    private var origin: String = ""
+    private var originApproved: Boolean = false
+    private var passwordFieldIds: List<AutofillId> = emptyList()
+    private var usernameFieldIds: List<AutofillId> = emptyList()
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        store = BrokerConfigStore(this)
+        bridge = BrokerBridge(store.brokerUrl, store.controlToken)
+
+        recordId = intent.getStringExtra(EXTRA_RECORD_ID).orEmpty()
+        origin = intent.getStringExtra(EXTRA_ORIGIN).orEmpty()
+        originApproved = intent.getBooleanExtra(EXTRA_IS_APPROVED_ORIGIN, false)
+        @Suppress("DEPRECATION")
+        passwordFieldIds = intent.getParcelableArrayListExtra<AutofillId>(EXTRA_PASSWORD_FIELD_IDS).orEmpty()
+        @Suppress("DEPRECATION")
+        usernameFieldIds = intent.getParcelableArrayListExtra<AutofillId>(EXTRA_USERNAME_FIELD_IDS).orEmpty()
+
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(48, 64, 48, 48)
+        }
+        root.addView(TextView(this).apply {
+            text = "Digital Keys — approve one use"
+            textSize = 20f
+        })
+        root.addView(TextView(this).apply {
+            text = buildString {
+                appendLine("App: ${intent.getStringExtra(EXTRA_REQUESTING_PACKAGE).orEmpty()}")
+                appendLine("Record: ${intent.getStringExtra(EXTRA_RECORD_LABEL).orEmpty()}")
+                appendLine("Origin: $origin")
+                appendLine("Fields: ${buildString {
+                    if (usernameFieldIds.isNotEmpty()) append("username ")
+                    if (passwordFieldIds.isNotEmpty()) append("password")
+                }.trim()}")
+                if (!originApproved) {
+                    appendLine()
+                    appendLine("⚠ This origin is NOT on this record's allowlist.")
+                    appendLine("Approving will add it. A look-alike package name is")
+                    appendLine("how phishing clones get trusted — check carefully.")
+                }
+                appendLine()
+                append("The secret is revealed once, for this origin only. "
+                    + "Nothing stays unlocked afterwards.")
+            }
+            textSize = 16f
+        })
+        root.addView(Button(this).apply {
+            text = if (originApproved) "Unlock with fingerprint" else "Approve origin + unlock"
+            setOnClickListener { promptBiometric() }
+        })
+        root.addView(Button(this).apply {
+            text = "Deny"
+            setOnClickListener { deny() }
+        })
+        setContentView(ScrollView(this).apply { addView(root) })
+
+        if (recordId.isEmpty()) deny()
+    }
+
+    private fun promptBiometric() {
+        val wrappedText = store.wrappedPassphrase
+        if (wrappedText.isNullOrEmpty()) {
+            // No wrapped passphrase yet: setup has not run on this device.
+            // Fail closed rather than guessing.
+            deny()
+            return
+        }
+        val blob = KeystoreVaultKey.decode(wrappedText)
+        val key = KeystoreVaultKey.existingKey() ?: run { deny(); return }
+        val cipher = KeystoreVaultKey.decryptCipher(key, blob)
+
+        val prompt = BiometricPrompt(
+            this, ContextCompat.getMainExecutor(this),
+            object : BiometricPrompt.AuthenticationCallback() {
+                override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+                    val authed = result.cryptoObject?.cipher
+                    if (authed == null) { deny(); return }
+                    val passphraseBytes = KeystoreVaultKey.unwrap(authed, blob)
+                    val passphrase = String(passphraseBytes, Charsets.UTF_8)
+                    passphraseBytes.fill(0)
+                    reveal(passphrase)
+                }
+
+                override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
+                    deny()
+                }
+
+                override fun onAuthenticationFailed() {
+                    // Wrong finger: stay on screen; the user may retry or deny.
+                }
+            }
+        )
+        val info = BiometricPrompt.PromptInfo.Builder()
+            .setTitle("Unlock Digital Keys for one use")
+            .setSubtitle("Record: ${intent.getStringExtra(EXTRA_RECORD_LABEL).orEmpty()}")
+            .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG)
+            // A negative button is mandatory when device credential is not allowed.
+            .setNegativeButtonText("Cancel")
+            .build()
+        prompt.authenticate(info, BiometricPrompt.CryptoObject(cipher))
+    }
+
+    private fun reveal(passphrase: String) {
+        Thread {
+            val res = bridge.reveal(
+                recordId = recordId,
+                passphrase = passphrase,
+                origin = origin,
+                approveNewOrigin = !originApproved,
+            )
+            runOnUiThread {
+                when (res) {
+                    is BrokerBridge.Result.Ok -> {
+                        val secret = res.json?.optString("secret").orEmpty()
+                        val username = res.json?.optString("username").orEmpty()
+                        if (secret.isEmpty()) deny() else fulfill(secret, username)
+                    }
+                    else -> deny()
+                }
+            }
+        }.start()
+    }
+
+    /**
+     * Build the authenticated Dataset the framework expects and return it in
+     * EXTRA_AUTHENTICATION_RESULT. Only the approved fields are populated,
+     * each with exactly the value type that field needs.
+     */
+    private fun fulfill(secret: String, username: String) {
+        val dataset = Dataset.Builder()
+        // Per-field-kind filling: password fields get the secret, username
+        // fields get the username. The field lists arrived split by kind
+        // from the service, so there is no guessing here.
+        for (id in usernameFieldIds) {
+            if (username.isNotEmpty()) dataset.setValue(id, AutofillValue.forText(username))
+        }
+        for (id in passwordFieldIds) {
+            dataset.setValue(id, AutofillValue.forText(secret))
+        }
+        val data = Intent().apply {
+            putExtra(AutofillManager.EXTRA_AUTHENTICATION_RESULT, dataset.build())
+            // Ephemeral: do not cache this Dataset in the autofill session.
+            putExtra(AutofillManager.EXTRA_AUTHENTICATION_RESULT_EPHEMERAL_DATASET, true)
+        }
+        setResult(RESULT_OK, data)
+        finish()
+    }
+
+    private fun deny() {
+        setResult(RESULT_CANCELED)
+        finish()
+    }
+}

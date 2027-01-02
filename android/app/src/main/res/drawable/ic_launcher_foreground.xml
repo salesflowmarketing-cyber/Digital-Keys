@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- key bow: outer ring with an even-odd hole -->
+    <path
+        android:fillColor="#F5C542"
+        android:fillType="evenOdd"
+        android:pathData="M40,54 m-17,0 a17,17 0 1,0 34,0 a17,17 0 1,0 -34,0 M40,54 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0" />
+    <!-- key shaft with two teeth -->
+    <path
+        android:fillColor="#F5C542"
+        android:pathData="M56,47 h36 v14 h-9 v-8 h-7 v8 h-8 v-8 h-6 v8 h-6 z" />
+</vector>

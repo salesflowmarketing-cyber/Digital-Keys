@@ -1,1 +1,68 @@
-cGFja2FnZSBhcHAuZGlnaXRhbGtleXMuYnJva2VyCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5TaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgYW5kcm9pZHguc2VjdXJpdHkuY3J5cHRvLkVuY3J5cHRlZFNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBhbmRyb2lkeC5zZWN1cml0eS5jcnlwdG8uTWFzdGVyS2V5CmltcG9ydCBhcHAuZGlnaXRhbGtleXMuYmlvbWV0cmljLktleXN0b3JlVmF1bHRLZXkKCi8qKgogKiBMb2NhbCBzZXR0aW5ncyB0aGF0IG11c3QgbmV2ZXIgYmUgcmVhZGFibGUgYnkgdGhlIGFnZW50IHNhbmRib3ggb3IgYW55CiAqIG90aGVyIGFwcDogdGhlIGJyb2tlciBiYXNlIFVSTCwgdGhlIGNvbnRyb2wgdG9rZW4sIGFuZCB0aGUgd3JhcHBlZCB2YXVsdAogKiBwYXNzcGhyYXNlLgogKgogKiBTdG9yZWQgd2l0aCBFbmNyeXB0ZWRTaGFyZWRQcmVmZXJlbmNlcyAoQUVTLTI1Ni1HQ00gdW5kZXIgYW4gQW5kcm9pZAogKiBLZXlzdG9yZSBtYXN0ZXIga2V5KSwgaW4gdGhlIGFwcCdzIHByaXZhdGUgZGlyLgogKgogKiBUaGUgdmF1bHQgcGFzc3BocmFzZSBpdHNlbGYgaXMgTkVWRVIgc3RvcmVkIGhlcmUuIEF0IHNldHVwIHRoZSB1c2VyIHR5cGVzCiAqIGl0IG9uY2U7IGl0IGlzIHdyYXBwZWQgYnkgW0tleXN0b3JlVmF1bHRLZXldIGFuZCBvbmx5IHRoZSB3cmFwcGVkIGJsb2IgaXMKICoga2VwdC4gSXQgaXMgdW53cmFwcGVkIHNvbGVseSBpbnNpZGUgYSBiaW9tZXRyaWMtYXV0aGVudGljYXRlZCBjYWxsYmFjawogKiBpbiBBcHByb3ZlQWN0aXZpdHkuCiAqLwpjbGFzcyBCcm9rZXJDb25maWdTdG9yZShjb250ZXh0OiBDb250ZXh0KSB7CgogICAgcHJpdmF0ZSB2YWwgYXBwQ29udGV4dDogQ29udGV4dCA9IGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0CgogICAgcHJpdmF0ZSB2YWwgcHJlZnM6IFNoYXJlZFByZWZlcmVuY2VzIGJ5IGxhenkgewogICAgICAgIHZhbCBtYXN0ZXJLZXkgPSBNYXN0ZXJLZXkuQnVpbGRlcihhcHBDb250ZXh0KQogICAgICAgICAgICAuc2V0S2V5U2NoZW1lKE1hc3RlcktleS5LZXlTY2hlbWUuQUVTMjU2X0dDTSkKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICBFbmNyeXB0ZWRTaGFyZWRQcmVmZXJlbmNlcy5jcmVhdGUoCiAgICAgICAgICAgIGFwcENvbnRleHQsCiAgICAgICAgICAgIEZJTEUsCiAgICAgICAgICAgIG1hc3RlcktleSwKICAgICAgICAgICAgRW5jcnlwdGVkU2hhcmVkUHJlZmVyZW5jZXMuUHJlZktleUVuY3J5cHRpb25TY2hlbWUuQUVTMjU2X1NJViwKICAgICAgICAgICAgRW5jcnlwdGVkU2hhcmVkUHJlZmVyZW5jZXMuUHJlZlZhbHVlRW5jcnlwdGlvblNjaGVtZS5BRVMyNTZfR0NNLAogICAgICAgICkKICAgIH0KCiAgICB2YXIgYnJva2VyVXJsOiBTdHJpbmcKICAgICAgICBnZXQoKSA9IHByZWZzLmdldFN0cmluZyhLRVlfQlJPS0VSX1VSTCwgREVGQVVMVF9CUk9LRVJfVVJMKSA/OiBERUZBVUxUX0JST0tFUl9VUkwKICAgICAgICBzZXQodmFsdWUpID0gcHJlZnMuZWRpdCgpLnB1dFN0cmluZyhLRVlfQlJPS0VSX1VSTCwgdmFsdWUpLmFwcGx5KCkKCiAgICAvKiogQmVhcmVyIHRva2VuIGZvciB0aGUgYnJva2VyJ3MgVENQIGNvbnRyb2wgdHJhbnNwb3J0LiBOdWxsID0gbm90IHNldCB1cC4gKi8KICAgIHZhciBjb250cm9sVG9rZW46IFN0cmluZz8KICAgICAgICBnZXQoKSA9IHByZWZzLmdldFN0cmluZyhLRVlfQ09OVFJPTF9UT0tFTiwgbnVsbCkKICAgICAgICBzZXQodmFsdWUpID0gcHJlZnMuZWRpdCgpLnB1dFN0cmluZyhLRVlfQ09OVFJPTF9UT0tFTiwgdmFsdWUpLmFwcGx5KCkKCiAgICAvKiogQmFzZTY0IHdyYXBwZWQgcGFzc3BocmFzZSAoS2V5c3RvcmUtd3JhcHBlZCkuIE51bGwgdW50aWwgc2V0dXAuICovCiAgICB2YXIgd3JhcHBlZFBhc3NwaHJhc2U6IFN0cmluZz8KICAgICAgICBnZXQoKSA9IHByZWZzLmdldFN0cmluZyhLRVlfV1JBUFBFRF9QQVNTUEhSQVNFLCBudWxsKQogICAgICAgIHNldCh2YWx1ZSkgPSBwcmVmcy5lZGl0KCkucHV0U3RyaW5nKEtFWV9XUkFQUEVEX1BBU1NQSFJBU0UsIHZhbHVlKS5hcHBseSgpCgogICAgZnVuIGhhc1dyYXBwZWRQYXNzcGhyYXNlKCk6IEJvb2xlYW4gPSB3cmFwcGVkUGFzc3BocmFzZSAhPSBudWxsCgogICAgLyoqIFdpcGUgYWxsIGxvY2FsIHNlY3JldHMgYW5kIGRlc3Ryb3kgdGhlIHdyYXBwaW5nIGtleS4gKi8KICAgIGZ1biBjbGVhckFsbCgpIHsKICAgICAgICBwcmVmcy5lZGl0KCkuY2xlYXIoKS5hcHBseSgpCiAgICAgICAgS2V5c3RvcmVWYXVsdEtleS5kZWxldGVLZXkoKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZJTEUgPSAiZGtfYnJva2VyX2NvbmZpZyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfQlJPS0VSX1VSTCA9ICJicm9rZXJfdXJsIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9DT05UUk9MX1RPS0VOID0gImNvbnRyb2xfdG9rZW4iCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX1dSQVBQRURfUEFTU1BIUkFTRSA9ICJ3cmFwcGVkX3Bhc3NwaHJhc2UiCiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfQlJPS0VSX1VSTCA9ICJodHRwOi8vMTI3LjAuMC4xOjg3ODciCiAgICB9Cn0K
+package app.digitalkeys.broker
+
+import android.content.Context
+import android.content.SharedPreferences
+import androidx.security.crypto.EncryptedSharedPreferences
+import androidx.security.crypto.MasterKey
+import app.digitalkeys.biometric.KeystoreVaultKey
+
+/**
+ * Local settings that must never be readable by the agent sandbox or any
+ * other app: the broker base URL, the control token, and the wrapped vault
+ * passphrase.
+ *
+ * Stored with EncryptedSharedPreferences (AES-256-GCM under an Android
+ * Keystore master key), in the app's private dir.
+ *
+ * The vault passphrase itself is NEVER stored here. At setup the user types
+ * it once; it is wrapped by [KeystoreVaultKey] and only the wrapped blob is
+ * kept. It is unwrapped solely inside a biometric-authenticated callback
+ * in ApproveActivity.
+ */
+class BrokerConfigStore(context: Context) {
+
+    private val appContext: Context = context.applicationContext
+
+    private val prefs: SharedPreferences by lazy {
+        val masterKey = MasterKey.Builder(appContext)
+            .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
+            .build()
+        EncryptedSharedPreferences.create(
+            appContext,
+            FILE,
+            masterKey,
+            EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+            EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM,
+        )
+    }
+
+    var brokerUrl: String
+        get() = prefs.getString(KEY_BROKER_URL, DEFAULT_BROKER_URL) ?: DEFAULT_BROKER_URL
+        set(value) = prefs.edit().putString(KEY_BROKER_URL, value).apply()
+
+    /** Bearer token for the broker's TCP control transport. Null = not set up. */
+    var controlToken: String?
+        get() = prefs.getString(KEY_CONTROL_TOKEN, null)
+        set(value) = prefs.edit().putString(KEY_CONTROL_TOKEN, value).apply()
+
+    /** Base64 wrapped passphrase (Keystore-wrapped). Null until setup. */
+    var wrappedPassphrase: String?
+        get() = prefs.getString(KEY_WRAPPED_PASSPHRASE, null)
+        set(value) = prefs.edit().putString(KEY_WRAPPED_PASSPHRASE, value).apply()
+
+    fun hasWrappedPassphrase(): Boolean = wrappedPassphrase != null
+
+    /** Wipe all local secrets and destroy the wrapping key. */
+    fun clearAll() {
+        prefs.edit().clear().apply()
+        KeystoreVaultKey.deleteKey()
+    }
+
+    companion object {
+        private const val FILE = "dk_broker_config"
+        private const val KEY_BROKER_URL = "broker_url"
+        private const val KEY_CONTROL_TOKEN = "control_token"
+        private const val KEY_WRAPPED_PASSPHRASE = "wrapped_passphrase"
+        const val DEFAULT_BROKER_URL = "http://127.0.0.1:8787"
+    }
+}

@@ -1,1 +1,9 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLQogIERpZ2l0YWwgS2V5cyDigJQgYXV0b2ZpbGwgc2VydmljZSBkZXNjcmlwdG9yLgoKICBUaGUgc2VydmljZSBpcyBpbnRlbnRpb25hbGx5IG1pbmltYWw6IGl0IGFkdmVydGlzZXMgdGhpcyBhcHAgYXMgYW4gYXV0b2ZpbGwKICBwcm92aWRlci4gQWxsIGNyZWRlbnRpYWwgYmVoYXZpb3VyIGxpdmVzIGluIFZhdWx0QXV0b2ZpbGxTZXJ2aWNlLmt0LCBhbmQgdGhlCiAgc2VjcmV0IGl0c2VsZiBvbmx5IGV2ZXIgYXBwZWFycyBBRlRFUiBhIHBlci11c2UgYmlvbWV0cmljIGFwcHJvdmFsLgotLT4KPGF1dG9maWxsLXNlcnZpY2UgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIiAvPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Digital Keys — autofill service descriptor.
+
+  The service is intentionally minimal: it advertises this app as an autofill
+  provider. All credential behaviour lives in VaultAutofillService.kt, and the
+  secret itself only ever appears AFTER a per-use biometric approval.
+-->
+<autofill-service xmlns:android="http://schemas.android.com/apk/res/android" />
