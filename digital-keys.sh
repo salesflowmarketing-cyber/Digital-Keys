@@ -25,7 +25,9 @@ fi
 
 say "installing Digital Keys"
 "$VENV/bin/python" -m pip install --quiet --upgrade pip
-"$VENV/bin/python" -m pip install --quiet -e . || die "pip install failed"
+# ".[gui]" pulls CustomTkinter + Pillow for `dk gui`. Drop the extra on a
+# headless box (or Termux) — the CLI and the broker do not need it.
+"$VENV/bin/python" -m pip install --quiet -e ".[gui]" || die "pip install failed"
 
 say "running the test suite"
 echo

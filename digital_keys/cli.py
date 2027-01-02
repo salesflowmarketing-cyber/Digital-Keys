@@ -416,6 +416,33 @@ def cmd_token(args) -> int:
     return 2
 
 
+def cmd_connect(args) -> int:
+    """Print what the Android app needs in order to reach this broker."""
+    from . import control
+
+    port = args.port or control.read_port()
+    if port is None:
+        print(
+            "No TCP control channel is published.\n"
+            "Start the broker with:  dk serve --control-transport tcp",
+            file=sys.stderr,
+        )
+        return 1
+    token = control.load_token()
+
+    print("Digital Keys - Android app setup")
+    print()
+    print(f"  Broker URL    : http://127.0.0.1:{port}")
+    print(f"  Control token : {token or '(none - is the broker running?)'}")
+    print()
+    print("  Passphrase    : the one that unlocks the vault (never printed here).")
+    print()
+    print("  Same device (Termux) -> use the URL above as-is.")
+    print("  Broker on a laptop  -> forward the port first:")
+    print(f"        ssh -N -L {port}:127.0.0.1:{port} user@laptop")
+    print("     then point the app at the same http://127.0.0.1:%d" % port)
+    return 0
+
 def cmd_stop(args) -> int:
     from . import control
 
@@ -569,6 +596,12 @@ def build_parser() -> argparse.ArgumentParser:
     stok.add_argument("action", choices=("show", "rotate"))
     stok.add_argument("--port", type=int, default=None, help="control port override (default: discovered)")
     stok.set_defaults(func=cmd_token)
+
+    scon = sub.add_parser(
+        "connect", help="print the broker URL + control token the Android app needs"
+    )
+    scon.add_argument("--port", type=int, default=None, help="control port override (default: discovered)")
+    scon.set_defaults(func=cmd_connect)
 
     sst = sub.add_parser("stop", help="revoke every outstanding grant")
     sst.add_argument("--port", type=int, default=None, help="control port override (default: discovered)")

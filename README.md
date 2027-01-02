@@ -76,7 +76,7 @@ Creates the virtualenv, installs the package, and runs the full test suite.
 ```bash
 python3 -m venv digital-keys-venv
 source digital-keys-venv/bin/activate
-pip install -e .
+pip install -e ".[gui]"     # drop the [gui] extra on a headless box or Termux
 ```
 
 ### First vault
@@ -133,6 +133,32 @@ minutes). See [`docs/THREAT_MODEL.md`](docs/THREAT_MODEL.md) for the full model.
 > credential on `/v1/request`, which breaks the core guarantee that an agent holds
 > exactly one short-lived token. Turning it on means giving every agent a long-lived
 > secret. Only use it if you have a specific reason.
+
+## 📱 Android
+
+The Android client is the autofill front-end: biometric gate + system Autofill,
+talking to the same Python broker over loopback. See
+[`android/README.md`](android/README.md).
+
+```bash
+# on the phone, in Termux — the vault and the broker are the same Python code
+bash install-termux.sh
+dk init
+dk add --label "GitHub" --provider github --kind api_key --category dev --secret "ghp_..."
+dk serve --control-transport tcp        # prints the control port on startup
+
+# in another Termux session — what the app needs
+dk connect                              # broker URL + control token
+```
+
+Then install the debug APK (built by `.github/workflows/android.yml`, attached to
+each run as the `digital-keys-debug-apk` artifact), open **Digital Keys**, paste
+the URL and control token, type the vault passphrase once to wrap it under the
+Keystore key, and pick the app as your Autofill service.
+
+The broker's control channel is loopback-only, so the app and the broker must be
+on the same device — or forward the port first
+(`ssh -N -L <port>:127.0.0.1:<port> user@laptop`).
 
 ## 🔌 Agent integration
 
@@ -273,7 +299,7 @@ Stable enough to use daily on a single machine.
 | Streaming responses | ⚠️ buffered — SSE and token-by-token output not yet supported |
 | Audit persistence | ⚠️ in-memory |
 | Multi-device sync | ⏳ planned — copy `vault.json` today |
-| Android | ⏳ design only ([`docs/ANDROID_PLAN.md`](docs/ANDROID_PLAN.md)) |
+| Android | ✅ builds in CI — debug APK artifact; Autofill + per-use biometric ([`android/README.md`](android/README.md)) |
 
 ## 🔐 Security
 

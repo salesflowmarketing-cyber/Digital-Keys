@@ -96,12 +96,21 @@ object KeystoreVaultKey {
         return generator.generateKey()
     }
 
-    /** Wrap [vaultKey]. Returns [iv(12) || ciphertext], storable as one blob. */
-    fun wrap(key: SecretKey, vaultKey: ByteArray): ByteArray {
-        val cipher = Cipher.getInstance(TRANSFORMATION)
-        cipher.init(Cipher.ENCRYPT_MODE, key)
-        return cipher.iv + cipher.doFinal(vaultKey)
-    }
+    /**
+     * Build an ENCRYPT cipher for a key that requires authentication on every
+     * use. init() succeeds and picks an IV; doFinal() throws
+     * UserNotAuthenticatedException until the prompt has authenticated this
+     * exact cipher — so the wrap has to go through a BiometricPrompt too.
+     */
+    fun encryptCipher(key: SecretKey): Cipher =
+        Cipher.getInstance(TRANSFORMATION).apply { init(Cipher.ENCRYPT_MODE, key) }
+
+    /**
+     * Finish wrapping with a cipher the prompt HAS authenticated.
+     * Returns [iv(12) || ciphertext], storable as one blob.
+     */
+    fun wrap(authenticatedCipher: Cipher, vaultKey: ByteArray): ByteArray =
+        authenticatedCipher.iv + authenticatedCipher.doFinal(vaultKey)
 
     /**
      * Build a DECRYPT cipher pre-pointed at [blob]'s IV, ready to hand to a

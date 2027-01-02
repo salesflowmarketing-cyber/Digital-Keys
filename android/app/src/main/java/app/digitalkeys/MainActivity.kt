@@ -1,6 +1,5 @@
 package app.digitalkeys
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.provider.Settings
@@ -10,6 +9,10 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import androidx.biometric.BiometricManager
+import androidx.biometric.BiometricPrompt
+import androidx.core.content.ContextCompat
+import androidx.fragment.app.FragmentActivity
 import app.digitalkeys.biometric.KeystoreVaultKey
 import app.digitalkeys.broker.BrokerBridge
 import app.digitalkeys.broker.BrokerConfigStore
@@ -29,7 +32,7 @@ import app.digitalkeys.broker.BrokerConfigStore
  * The passphrase is never stored in plaintext anywhere. Setup wraps it;
  * reveals unwrap it inside a biometric callback and drop it.
  */
-class MainActivity : Activity() {
+class MainActivity : FragmentActivity() {
 
     private lateinit var store: BrokerConfigStore
     private lateinit var status: TextView
@@ -52,11 +55,11 @@ class MainActivity : Activity() {
         status = TextView(this).apply { textSize = 14f }
         root.addView(status)
 
-        root.addView(TextView(this).apply { text = "\nBroker URL (loopback default)" })
+        root.addView(TextView(this).apply { text = "\nBroker URL — the control port printed by `dk connect`" })
         urlField = EditText(this).apply { setText(store.brokerUrl); hint = "http://127.0.0.1:8787" }
         root.addView(urlField)
 
-        root.addView(TextView(this).apply { text = "\nControl token (from `dk token show`)" })
+        root.addView(TextView(this).apply { text = "\nControl token — also printed by `dk connect`" })
         tokenField = EditText(this).apply { hint = "paste control token" }
         root.addView(tokenField)
 
@@ -115,25 +118,63 @@ class MainActivity : Activity() {
 
     private fun wrapPassphrase() {
         val pass = passphraseField.text.toString()
-        if (pass.isEmpty()) {
-            Toast.makeText(this, "Type the passphrase first", Toast.LENGTH_LONG).show()
-            return
-        }
+        if (pass.isEmpty()) { toast("Type the passphrase first"); return }
         if (!KeystoreVaultKey.hasUsableBiometric(this)) {
-            Toast.makeText(this, "No fingerprint enrolled — add one in Settings first", Toast.LENGTH_LONG).show()
+            toast("No fingerprint enrolled — add one in Settings first")
             return
         }
-        try {
-            val key = KeystoreVaultKey.getOrCreateKey(this, KeystoreVaultKey.AuthMode.BIOMETRIC_STRONG_ONLY)
-            val wrapped = KeystoreVaultKey.wrap(key, pass.toByteArray(Charsets.UTF_8))
-            store.wrappedPassphrase = KeystoreVaultKey.encode(wrapped)
-            passphraseField.setText("")
-            Toast.makeText(this, "Passphrase wrapped. It is now fingerprint-gated.", Toast.LENGTH_LONG).show()
+        val key = try {
+            KeystoreVaultKey.getOrCreateKey(this, KeystoreVaultKey.AuthMode.BIOMETRIC_STRONG_ONLY)
         } catch (e: Exception) {
-            Toast.makeText(this, "Wrap failed: ${e.message}", Toast.LENGTH_LONG).show()
+            toast("Keystore key failed: ${e.javaClass.simpleName} ${e.message ?: ""}")
+            return
         }
-        refreshStatus()
+        // Auth-per-use keys cannot encrypt without a fresh authentication:
+        // init() works, doFinal() throws UserNotAuthenticatedException. So the
+        // wrap goes through the same prompt as the reveal.
+        val cipher = try {
+            KeystoreVaultKey.encryptCipher(key)
+        } catch (e: Exception) {
+            toast("Cipher init failed: ${e.javaClass.simpleName} ${e.message ?: ""}")
+            return
+        }
+
+        val prompt = BiometricPrompt(
+            this, ContextCompat.getMainExecutor(this),
+            object : BiometricPrompt.AuthenticationCallback() {
+                override fun onAuthenticationSucceeded(result: BiometricPrompt.AuthenticationResult) {
+                    val authed = result.cryptoObject?.cipher
+                    if (authed == null) { toast("No cipher after authentication"); return }
+                    try {
+                        val wrapped = KeystoreVaultKey.wrap(authed, pass.toByteArray(Charsets.UTF_8))
+                        store.wrappedPassphrase = KeystoreVaultKey.encode(wrapped)
+                        passphraseField.setText("")
+                        toast("Passphrase wrapped. It is now fingerprint-gated.")
+                    } catch (e: Exception) {
+                        toast("Wrap failed: ${e.javaClass.simpleName} ${e.message ?: ""}")
+                    }
+                    refreshStatus()
+                }
+
+                override fun onAuthenticationError(errorCode: Int, errString: CharSequence) {
+                    toast("Biometric error: $errString")
+                }
+
+                override fun onAuthenticationFailed() {
+                    // Wrong finger: the prompt stays up for another try.
+                }
+            }
+        )
+        val info = BiometricPrompt.PromptInfo.Builder()
+            .setTitle("Protect the vault passphrase")
+            .setSubtitle("Fingerprint to wrap it under the Keystore key")
+            .setAllowedAuthenticators(BiometricManager.Authenticators.BIOMETRIC_STRONG)
+            .setNegativeButtonText("Cancel")
+            .build()
+        prompt.authenticate(info, BiometricPrompt.CryptoObject(cipher))
     }
+
+    private fun toast(msg: String) = Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
 
     private fun checkBroker() {
         Thread {
