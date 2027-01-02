@@ -104,12 +104,14 @@ class VaultAutofillService : AutofillService() {
         val id: String,
         val label: String,
         val username: String,
+        val origins: List<String> = emptyList(),
     )
 
     private data class Field(
         val id: AutofillId,
         val isPassword: Boolean,
         val isUsername: Boolean,
+        val webDomain: String? = null,
     )
 
     private fun findCredentialFields(structure: AssistStructure): List<Field> {
@@ -135,7 +137,7 @@ class VaultAutofillService : AutofillService() {
             val isUsername = hints.any {
                 it.contains("username") || it.contains("emailaddress") || it.contains("newusername")
             }
-            if (isPassword || isUsername) out.add(Field(id, isPassword, isUsername))
+            if (isPassword || isUsername) out.add(Field(id, isPassword, isUsername, node.webDomain))
         }
         for (i in 0 until node.childCount) collect(node.getChildAt(i), out)
     }
@@ -153,6 +155,12 @@ class VaultAutofillService : AutofillService() {
         fields: List<Field>,
         requestingPackage: String,
     ): FillResponse {
+        // A browser field belongs to a SITE, not to Chrome: the package name
+        // is the same for every site, so trusting it once would trust them
+        // all. When the structure carries a web domain, that is the origin.
+        val webDomain = fields.firstNotNullOfOrNull { it.webDomain }
+        val origin = if (webDomain != null) "web:$webDomain" else "app:$requestingPackage"
+
         val response = FillResponse.Builder()
         for (record in records) {
             val dataset = Dataset.Builder()
@@ -166,7 +174,11 @@ class VaultAutofillService : AutofillService() {
                 putExtra(ApproveActivity.EXTRA_RECORD_ID, record.id)
                 putExtra(ApproveActivity.EXTRA_RECORD_LABEL, record.label)
                 putExtra(ApproveActivity.EXTRA_REQUESTING_PACKAGE, requestingPackage)
-                putExtra(ApproveActivity.EXTRA_ORIGIN, requestingPackage)
+                putExtra(ApproveActivity.EXTRA_ORIGIN, origin)
+                // Tell the gate whether this origin is already on the record's
+                // allowlist. Without this the screen warned on every fill and
+                // the warning stopped meaning anything.
+                putExtra(ApproveActivity.EXTRA_IS_APPROVED_ORIGIN, record.origins.contains(origin))
                 // Hand the activity the exact AutofillIds, split by kind, so it
                 // can build the authenticated Dataset for THESE fields and no
                 // others — password fields get the secret, username fields the
@@ -210,11 +222,19 @@ class VaultAutofillService : AutofillService() {
                     val r = recs.optJSONObject(j) ?: continue
                     val id = r.optString("id")
                     if (id.isNotEmpty()) {
+                        val origins = r.optJSONArray("origins")
+                        val originList = ArrayList<String>()
+                        if (origins != null) {
+                            for (k in 0 until origins.length()) {
+                                originList.add(origins.optString(k))
+                            }
+                        }
                         out.add(
                             RecordHint(
                                 id = id,
                                 label = r.optString("label", plabel),
                                 username = r.optString("username"),
+                                origins = originList,
                             )
                         )
                     }

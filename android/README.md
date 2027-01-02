@@ -2,8 +2,8 @@
 
 The Android client for Digital Keys: a credential vault that agents can **use without ever seeing**.
 
-Status: **source complete, not yet built**. Written against `docs/ANDROID_PLAN.md`. No APK has been
-produced yet — see "Building" below.
+Status: **builds in CI** (`.github/workflows/android.yml`, artifact `digital-keys-debug-apk`),
+unit tests green, installed and exercised on a Galaxy S25. Written against `docs/ANDROID_PLAN.md`.
 
 ## What this is
 

@@ -179,15 +179,24 @@ class MainActivity : FragmentActivity() {
     private fun checkBroker() {
         Thread {
             val bridge = BrokerBridge(store.brokerUrl, store.controlToken)
-            val res = bridge.health()
-            runOnUiThread {
-                val msg = when (res) {
-                    is BrokerBridge.Result.Ok -> "Broker OK: ${res.json}"
-                    is BrokerBridge.Result.Err -> "Broker error ${res.status}: ${res.message}"
-                    is BrokerBridge.Result.Unreachable -> "Broker unreachable: ${res.why}"
+            val health = bridge.health()
+            val msg = when (health) {
+                is BrokerBridge.Result.Ok -> {
+                    // Reachable. Now prove the token too: an audit read is a
+                    // control route, so 401 here means the token is missing
+                    // or stale — the usual reason a fill silently fails.
+                    when (val auth = bridge.audit(1)) {
+                        is BrokerBridge.Result.Ok -> "Broker OK — control token accepted"
+                        is BrokerBridge.Result.Err ->
+                            if (auth.status == 401) "Broker OK — control token missing or wrong (401)"
+                            else "Broker OK — audit call failed (${auth.status}): ${auth.message}"
+                        is BrokerBridge.Result.Unreachable -> "Broker OK — then unreachable: ${auth.why}"
+                    }
                 }
-                Toast.makeText(this, msg, Toast.LENGTH_LONG).show()
+                is BrokerBridge.Result.Err -> "Broker error ${health.status}: ${health.message}"
+                is BrokerBridge.Result.Unreachable -> "Broker unreachable: ${health.why}"
             }
+            runOnUiThread { Toast.makeText(this, msg, Toast.LENGTH_LONG).show() }
         }.start()
     }
 
