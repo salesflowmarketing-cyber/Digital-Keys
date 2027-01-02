@@ -49,7 +49,7 @@ class VaultAutofillService : AutofillService() {
     override fun onFillRequest(
         request: FillRequest,
         cancellationSignal: CancellationSignal,
-        callback: FillCallback,
+        callback: AutofillService.FillCallback,
     ) {
         try {
             val contexts = request.fillContexts ?: emptyList()
@@ -88,7 +88,7 @@ class VaultAutofillService : AutofillService() {
         }
     }
 
-    override fun onSaveRequest(request: SaveRequest, callback: SaveCallback) {
+    override fun onSaveRequest(request: SaveRequest, callback: AutofillService.SaveCallback) {
         // Saving a credential from an autofill prompt would be a silent
         // write. New credentials enter through `dk add`, deliberately.
         callback.onFailure("Digital Keys does not save credentials from autofill prompts")
@@ -123,8 +123,13 @@ class VaultAutofillService : AutofillService() {
         val hints = node.autofillHints?.map { it.lowercase() }.orEmpty()
         val id = node.autofillId
         if (id != null && node.autofillType == android.view.View.AUTOFILL_TYPE_TEXT) {
-            val isPassword = node.isPassword ||
-                hints.any { it.contains("password") || it.contains("pin") }
+            // ViewNode has no isPassword(); the input type carries it.
+            val variation = node.inputType and android.text.InputType.TYPE_MASK_VARIATION
+            val isPassword =
+                variation == android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD ||
+                    variation == android.text.InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD ||
+                    variation == android.text.InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD ||
+                    hints.any { it.contains("password") || it.contains("pin") }
             val isUsername = hints.any {
                 it.contains("username") || it.contains("emailaddress") || it.contains("newusername")
             }
