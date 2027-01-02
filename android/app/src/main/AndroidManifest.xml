@@ -8,17 +8,22 @@
       Posture, deliberately:
         * android:allowBackup="false" — the vault must never be cloud-backed.
           (Termux sets this too; a credential app that omits it has a hole.)
-        * NO INTERNET permission. The broker is loopback-only (127.0.0.1:8787),
-          same as the Linux build. If a future feature needs the network it
-          must be declared and justified here, not slipped in.
-          See docs/ANDROID_PLAN.md: "If the app ends up with INTERNET for the
-          agent integration, it must be declared and justified in the manifest,
-          not slipped in."
+        * INTERNET is declared, and only because Android requires it to open
+          ANY socket — including 127.0.0.1. Loopback is not exempt from the
+          permission (socket() fails with EACCES without it), and the broker
+          is reached over HTTP on loopback. The app opens no connection to
+          anything except the broker URL the operator configured.
+        * Cleartext HTTP is permitted because the broker is a local service
+          (loopback, or a laptop on the LAN/Tailscale). Do not point the app
+          at a broker on an untrusted network without a tunnel.
         * No storage permissions. The vault lives in the app's private dir.
     -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:name=".DigitalKeysApp"
         android:allowBackup="false"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
         android:fullBackupContent="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:icon="@mipmap/ic_launcher"

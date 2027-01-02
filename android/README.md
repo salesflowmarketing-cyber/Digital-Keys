@@ -22,7 +22,7 @@ A thin Android front-end over the existing Python broker. It does **not** reimpl
 | Vault key wrapping | AES-256 key generated **inside the Android Keystore** (StrongBox where available), `BIOMETRIC_STRONG`, auth on every use |
 | Key invalidation | Enrolling a new biometric destroys the wrapping key |
 | Cloud backup | `android:allowBackup="false"` **plus** `data_extraction_rules.xml` (cloud + device transfer both excluded) |
-| Network | **No INTERNET permission declared.** The broker is loopback-only (127.0.0.1), which Android does not gate behind INTERNET |
+| Network | `INTERNET` is declared — Android requires it to open *any* socket, loopback included. The app connects to nothing but the configured broker URL. Cleartext is allowed because the broker is a local service |
 | Permissions held | **None.** No storage, no overlay, no notifications |
 | Autofill | Labels only in `FillResponse`; plaintext exists only after per-use biometric approval, for the approved fields, once |
 | Origin allowlist | Per-record `allowed_origins` enforced server-side by `/v1/reveal` |
@@ -104,6 +104,6 @@ Treat the first build as the verification step, not a formality.
 - No cloud sync of a decrypted vault. Ever.
 - No long-lived unlock session. Every fill re-authenticates.
 - No background service holding an unlocked vault between fills.
-- No INTERNET permission (see above).
+- No connection to anything except the configured broker URL. (INTERNET itself is unavoidable: without it even 127.0.0.1 sockets fail with EACCES.)
 - No saving credentials from autofill prompts (`onSaveRequest` refuses).
 - No bulk export route in the broker. `/v1/reveal` returns exactly one secret, for one approved origin.
