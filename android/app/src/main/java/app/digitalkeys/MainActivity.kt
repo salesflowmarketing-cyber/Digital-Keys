@@ -9,6 +9,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import androidx.activity.OnBackPressedCallback
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
 import androidx.core.content.ContextCompat
@@ -43,6 +44,20 @@ class MainActivity : FragmentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         store = BrokerConfigStore(this)
+
+        // A stray BACK used to finish this activity ~2 s after launch: some
+        // other component's bring-to-front nudge delivered a BACK keypress
+        // the user never made, and with the default back behaviour that
+        // exited the setup screen mid-type (focus, typed text and the whole
+        // flow lost). A setup screen has nowhere to navigate "back" to, so
+        // swallow BACK here — leaving via Home/Recents still works. This is
+        // deliberately NOT a double-back-to-exit: a second stray BACK would
+        // still exit, which is exactly the failure we are fixing.
+        onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                // Intentionally ignored: stay on the setup screen.
+            }
+        })
 
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
