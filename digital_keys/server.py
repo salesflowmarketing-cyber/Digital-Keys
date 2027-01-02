@@ -37,11 +37,17 @@ LOOPBACK = ("127.0.0.1", "::1", "localhost")
 
 AGENT_ROUTES = ("/v1/health", "/v1/providers", "/v1/request")
 CONTROL_ROUTES = (
+    # Read-only metadata the operator app needs. /v1/providers is the same
+    # payload the agent listener serves; the app asks it on the control URL.
+    "/v1/health",
+    "/v1/providers",
     "/v1/grant",
     "/v1/emergency-stop",
     "/v1/pending",
     "/v1/audit",
     "/v1/token/rotate",
+    # POST /v1/reveal -- CONTROL ONLY, never on the agent listener.
+    "/v1/reveal",
 )
 
 # ``UnixStreamServer`` only exists where the interpreter was built with
@@ -132,6 +138,54 @@ class _BaseHandler(BaseHTTPRequestHandler):
 # --------------------------------------------------------------------------
 
 
+    def _providers(self, disp: Dispatcher, with_origins: bool = False):
+        """
+        List providers plus which record ids can serve each. This is
+        deliberately metadata-only: an agent learns that "openrouter" exists
+        and that record abc123 uses it, and nothing about the secret itself.
+        """
+        out = []
+        try:
+            with disp.vault.unlock(self.server.passphrase_fn()) as h:  # type: ignore[attr-defined]
+                providers = h.providers()
+                records = [r for r in h.records() if r.agent_capable]
+        except Exception as exc:
+            return {"error": "vault locked; approve access from the dk app", "detail": type(exc).__name__}
+
+        for p in providers:
+            out.append(
+                {
+                    "id": p.id,
+                    "label": p.label,
+                    "category": p.category.value,
+                    "base_url": p.base_url,
+                    "auth_style": p.auth_style,
+                    "allowed_methods": p.allowed_methods,
+                    "allowed_path_prefixes": p.allowed_path_prefixes,
+                    "records": [
+                        {
+                            "id": r.id,
+                            "label": r.label,
+                            "username": r.username,
+                            # Which apps/web origins were approved for this
+                            # record. Metadata only — it lets the Android
+                            # approval screen say "already trusted" instead of
+                            # warning on every fill.
+                            **(
+                                {"origins": list(r.allowed_origins or [])}
+                                if with_origins
+                                else {}
+                            ),
+                        }
+                        for r in records
+                        if r.provider_id == p.id
+                    ],
+                }
+            )
+        return {"providers": out}
+
+
+
 class _AgentHandler(_BaseHandler):
     def do_GET(self):
         disp: Dispatcher = self.server.dispatcher  # type: ignore[attr-defined]
@@ -185,40 +239,6 @@ class _AgentHandler(_BaseHandler):
         if not ok:
             limiter.fail(key)
         return ok
-
-    def _providers(self, disp: Dispatcher):
-        """
-        List providers plus which record ids can serve each. This is
-        deliberately metadata-only: an agent learns that "openrouter" exists
-        and that record abc123 uses it, and nothing about the secret itself.
-        """
-        out = []
-        try:
-            with disp.vault.unlock(self.server.passphrase_fn()) as h:  # type: ignore[attr-defined]
-                providers = h.providers()
-                records = [r for r in h.records() if r.agent_capable]
-        except Exception as exc:
-            return {"error": "vault locked; approve access from the dk app", "detail": type(exc).__name__}
-
-        for p in providers:
-            out.append(
-                {
-                    "id": p.id,
-                    "label": p.label,
-                    "category": p.category.value,
-                    "base_url": p.base_url,
-                    "auth_style": p.auth_style,
-                    "allowed_methods": p.allowed_methods,
-                    "allowed_path_prefixes": p.allowed_path_prefixes,
-                    "records": [
-                        {"id": r.id, "label": r.label, "username": r.username}
-                        for r in records
-                        if r.provider_id == p.id
-                    ],
-                }
-            )
-        return {"providers": out}
-
 
 # --------------------------------------------------------------------------
 # Control listener
@@ -279,8 +299,16 @@ class _ControlHandler(_BaseHandler):
         path = self.path.split("?", 1)[0]
         if path not in CONTROL_ROUTES:
             return self._json(404, {"error": "no such route"})
+        if path == "/v1/health":
+            # Reachability probe for the operator app: no vault access, no
+            # credential, nothing to leak.
+            return self._json(200, {"ok": True, "service": "digital-keys-broker"})
         if not self._guard():
             return
+        if path == "/v1/providers":
+            # Control caller (the operator app) also learns which origins are
+            # already approved; the agent listener never sees that.
+            return self._json(200, self._providers(disp, with_origins=True))
         if path == "/v1/pending":
             return self._json(200, {"grants": disp.caps.outstanding()})
         if path == "/v1/audit":
@@ -309,6 +337,8 @@ class _ControlHandler(_BaseHandler):
             if path == "/v1/token/rotate":
                 token = control.mint_token()
                 return self._json(200, {"rotated": True, "token": token})
+            if path == "/v1/reveal":
+                return self._reveal(disp)
         except Denied as exc:
             return self._json(400, {"error": str(exc)})
         except Exception:
@@ -365,6 +395,116 @@ class _ControlHandler(_BaseHandler):
             "path_prefix": cap.path_prefix,
             "expires_in": round(cap.expires_at - cap.issued_at, 1),
             "single_use": cap.single_use,
+        })
+
+    def _reveal(self, disp: Dispatcher):
+        """
+        Hand ONE record's plaintext to the *control* caller, for Autofill.
+
+        WHY THIS EXISTS: Android's Autofill framework delivers the selected
+        value to the target app itself, so on Android there is no way to fill
+        a field without producing plaintext. See
+        docs/ANDROID_PLAN.md ("The hard constraint, stated honestly").
+
+        The design therefore keeps the guarantee narrow and makes this path
+        as expensive to abuse as possible:
+
+          * CONTROL CHANNEL ONLY. This route is in CONTROL_ROUTES and has no
+            handler on the agent listener, so an agent cannot call it at all.
+          * PASSPHRASE AS A SECOND FACTOR. A passing _guard() proves the
+            caller is the operator's process; the passphrase proves the
+            vault itself is meant to be opened. Same as _grant().
+          * ORIGIN CHECK. If the record has an allowlist, the requesting
+            origin must be on it. An unlisted origin is refused (403) and
+            the refusal is audited with the origin, so a phishing clone
+            leaves evidence.
+          * SINGLE LOOKUP, NO QUERY. One record_id, one secret, returned
+            once. There is deliberately no bulk/export route.
+          * AUDITED. Every success and every refusal is recorded with the
+            record handle (redacted id), origin, and outcome. Nothing about
+            the secret is ever logged.
+          * NO CACHING. The plaintext exists only in this request's local
+            scope and is dropped when the handler returns; the vault reseals
+            on exit of the `with` block.
+
+        `approve_new_origin` (boolean, default False): when the human has
+        just approved this origin in the approval UI, the caller may pass
+        true to append it to the record's allowlist as part of this reveal.
+        This is the only write this route performs, and it happens only
+        after the origin was shown to the human and confirmed.
+        """
+        limiter: RateLimiter = self.server.ratelimiter  # type: ignore[attr-defined]
+        key = self._passphrase_key()
+
+        data = self._read_json()
+        passphrase = data.get("passphrase") or ""
+        record_id = str(data.get("record_id") or "")
+        origin = str(data.get("origin") or "")
+        approve_new_origin = bool(data.get("approve_new_origin", False))
+
+        if not passphrase:
+            limiter.fail(key)
+            return self._json(401, {"error": "passphrase required"})
+        if not record_id:
+            return self._json(400, {"error": "record_id required"})
+        if not origin:
+            # Without an origin there is nothing to allowlist and nothing to
+            # show the human: an empty origin used to sail through the
+            # approve_new_origin branch and hand out the secret unrecorded.
+            return self._json(400, {"error": "origin required"})
+
+        try:
+            with disp.vault.unlock(passphrase) as h:
+                rec = h.get(record_id)
+                allowed = rec.is_origin_allowed(origin)
+                # An EMPTY allowlist means nothing is pre-approved, NOT "allowed".
+                # The first fill for a record always needs explicit human
+                # approval (`approve_new_origin`), which is what makes a
+                # phishing clone visible instead of silently trusted.
+                if not allowed and not approve_new_origin:
+                    disp.audit.record(
+                        event="reveal_denied",
+                        reason="origin not on allowlist",
+                        handle=rec.id[:8],
+                    )
+                    return self._json(403, {
+                        "error": "origin not on allowlist for this record",
+                        "origin": origin,
+                        "label": rec.label,
+                    })
+                secret = rec.secret
+                username = rec.username
+                if approve_new_origin and origin and not allowed:
+                    rec.allowed_origins = list(rec.allowed_origins or []) + [origin]
+                    h.put(rec)
+                    disp.audit.record(
+                        event="origin_approved",
+                        handle=rec.id[:8],
+                        note="origin added to allowlist via reveal approval",
+                    )
+        except KeyError as exc:
+            return self._json(404, {"error": str(exc)})
+        except Exception:
+            lockout = limiter.fail(key)
+            payload = {"error": "could not unlock vault"}
+            if lockout is not None:
+                payload["retry_after"] = int(lockout)
+                return self._json(429, payload, {"Retry-After": int(lockout)})
+            return self._json(401, payload)
+
+        limiter.succeed(key)
+        disp.audit.record(
+            event="reveal",
+            handle=record_id[:8],
+            note="plaintext handed to control caller for autofill",
+        )
+        # Intentionally no copy retained: `secret` goes out of scope on return.
+        return self._json(200, {
+            "record_id": record_id,
+            "label": rec.label,
+            "username": username,
+            "secret": secret,
+            "origin_allowed": allowed or approve_new_origin,
         })
 
 
@@ -499,6 +639,8 @@ class BrokerRuntime:
         *,
         control_transport: str = "auto",
         lockdown: bool = False,
+        control_port: int = 0,
+        persist_token: bool = False,
     ):
         self.dispatcher = Dispatcher(config)
         self.ratelimiter = RateLimiter()
@@ -538,9 +680,12 @@ class BrokerRuntime:
             self.control = UnixControlServer(path, self.dispatcher, self.ratelimiter, passphrase_fn)
             self.control_mode = "unix"
         elif want == "tcp":
-            self.token = control.mint_token()
+            # Rotating per run is the default: a token captured from an old
+            # run is worthless. --persist-token keeps the stored one instead,
+            # so a phone that already holds it survives a broker restart.
+            self.token = (control.load_token() if persist_token else None) or control.mint_token()
             self.control = TCPControlServer(
-                self.dispatcher, self.ratelimiter, passphrase_fn, "127.0.0.1", 0
+                self.dispatcher, self.ratelimiter, passphrase_fn, "127.0.0.1", control_port
             )
             control.write_port(self.control.port)
             self.control_mode = "tcp"

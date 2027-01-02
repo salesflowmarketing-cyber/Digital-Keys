@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Digital Keys — autofill service descriptor.
+
+  The service is intentionally minimal: it advertises this app as an autofill
+  provider. All credential behaviour lives in VaultAutofillService.kt, and the
+  secret itself only ever appears AFTER a per-use biometric approval.
+-->
+<autofill-service xmlns:android="http://schemas.android.com/apk/res/android" />

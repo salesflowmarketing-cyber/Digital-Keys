@@ -221,6 +221,10 @@ class _OpenVault:
                     updated_at=raw.get("updated_at", ""),
                     agent_capable=bool(raw.get("agent_capable", True)),
                     favourite=bool(raw.get("favourite", False)),
+                    # Absent in every record written before this field existed.
+                    # Default is an empty list = nothing pre-approved, which is
+                    # the safe behaviour: the first fill for each record asks.
+                    allowed_origins=list(raw.get("allowed_origins") or []),
                 )
             )
         out.sort(key=lambda r: (not r.favourite, r.label.lower()))
@@ -265,6 +269,7 @@ class _OpenVault:
                 "updated_at": record.updated_at,
                 "agent_capable": record.agent_capable,
                 "favourite": record.favourite,
+                "allowed_origins": list(record.allowed_origins or []),
                 "category": record.category.value,
                 "kind": record.kind.value,
             },

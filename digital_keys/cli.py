@@ -309,6 +309,11 @@ def cmd_serve(args) -> int:
     except (AttributeError, ValueError):
         pass
 
+    # A TCP control listener with an ephemeral port changes URL on every
+    # restart; default it to 8788 so the Android app's saved URL survives.
+    if args.control_port is None and args.control_transport == "tcp":
+        args.control_port = 8788
+
     v = open_vault(args)
     passphrase = ask_passphrase("Vault passphrase (held for this session): ")
 
@@ -328,6 +333,8 @@ def cmd_serve(args) -> int:
             port=args.port,
             control_transport=args.control_transport,
             lockdown=args.lockdown,
+            control_port=getattr(args, "control_port", 0) or 0,
+            persist_token=getattr(args, "persist_token", False),
         )
     except Denied as exc:
         print(f"Cannot start broker: {exc}", file=sys.stderr)
@@ -343,7 +350,7 @@ def cmd_serve(args) -> int:
     runtime.start()
     print(f"dk broker listening on {runtime.agent_url}")
     print("Agent routes : /v1/health /v1/providers /v1/request")
-    print("Control      : /v1/grant /v1/emergency-stop /v1/pending /v1/audit")
+    print("Control      : /v1/grant /v1/emergency-stop /v1/pending /v1/audit /v1/reveal")
     print(f"  {control.describe(runtime.control_mode)}")
     if args.lockdown:
         print(
@@ -352,6 +359,7 @@ def cmd_serve(args) -> int:
             file=sys.stderr,
         )
     print("This service is local-only. Press Ctrl-C to stop.")
+    print("Android app  : run `dk connect` for the control URL + token.")
 
     # Close the listeners on SIGTERM as well as Ctrl-C, so the control socket
     # does not survive as a stale file when the process is killed politely.
@@ -415,6 +423,33 @@ def cmd_token(args) -> int:
     print(f"Unknown action {args.action!r}", file=sys.stderr)
     return 2
 
+
+def cmd_connect(args) -> int:
+    """Print what the Android app needs in order to reach this broker."""
+    from . import control
+
+    port = args.port or control.read_port()
+    if port is None:
+        print(
+            "No TCP control channel is published.\n"
+            "Start the broker with:  dk serve --control-transport tcp",
+            file=sys.stderr,
+        )
+        return 1
+    token = control.load_token()
+
+    print("Digital Keys - Android app setup")
+    print()
+    print(f"  Broker URL    : http://127.0.0.1:{port}")
+    print(f"  Control token : {token or '(none - is the broker running?)'}")
+    print()
+    print("  Passphrase    : the one that unlocks the vault (never printed here).")
+    print()
+    print("  Same device (Termux) -> use the URL above as-is.")
+    print("  Broker on a laptop  -> forward the port first:")
+    print(f"        ssh -N -L {port}:127.0.0.1:{port} user@laptop")
+    print("     then point the app at the same http://127.0.0.1:%d" % port)
+    return 0
 
 def cmd_stop(args) -> int:
     from . import control
@@ -555,6 +590,19 @@ def build_parser() -> argparse.ArgumentParser:
         help="how the human control channel is reached (default: unix on POSIX, tcp elsewhere)",
     )
     sv.add_argument(
+        "--control-port",
+        type=int,
+        default=None,
+        help="fixed port for the TCP control listener (default: an ephemeral port, "
+        "which changes on every restart — pin it so the Android app's URL survives)",
+    )
+    sv.add_argument(
+        "--persist-token",
+        action="store_true",
+        help="reuse the stored control token across restarts instead of minting a new "
+        "one (convenient for the Android app; the default rotation is stricter)",
+    )
+    sv.add_argument(
         "--lockdown",
         action="store_true",
         help=(
@@ -569,6 +617,12 @@ def build_parser() -> argparse.ArgumentParser:
     stok.add_argument("action", choices=("show", "rotate"))
     stok.add_argument("--port", type=int, default=None, help="control port override (default: discovered)")
     stok.set_defaults(func=cmd_token)
+
+    scon = sub.add_parser(
+        "connect", help="print the broker URL + control token the Android app needs"
+    )
+    scon.add_argument("--port", type=int, default=None, help="control port override (default: discovered)")
+    scon.set_defaults(func=cmd_connect)
 
     sst = sub.add_parser("stop", help="revoke every outstanding grant")
     sst.add_argument("--port", type=int, default=None, help="control port override (default: discovered)")

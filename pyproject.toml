@@ -16,7 +16,12 @@ classifiers = [
     "Topic :: Security",
     "Environment :: X11 Applications",
 ]
-dependencies = ["argon2-cffi>=23.1", "cryptography>=42.0", "customtkinter", "Pillow>=10.0"]
+dependencies = ["argon2-cffi>=23.1", "cryptography>=42.0"]
+
+[project.optional-dependencies]
+# The desktop GUI. Not needed for the CLI, the broker, or the Android app —
+# and it is what makes a headless install (Termux, server) painful.
+gui = ["customtkinter", "Pillow>=10.0"]
 
 [project.urls]
 Homepage = "https://github.com/salesflowmarketing-cyber/Digital-Keys"

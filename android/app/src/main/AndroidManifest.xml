@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      Digital Keys (Android)
+
+      Posture, deliberately:
+        * android:allowBackup="false" — the vault must never be cloud-backed.
+          (Termux sets this too; a credential app that omits it has a hole.)
+        * INTERNET is declared, and only because Android requires it to open
+          ANY socket — including 127.0.0.1. Loopback is not exempt from the
+          permission (socket() fails with EACCES without it), and the broker
+          is reached over HTTP on loopback. The app opens no connection to
+          anything except the broker URL the operator configured.
+        * Cleartext HTTP is permitted because the broker is a local service
+          (loopback, or a laptop on the LAN/Tailscale). Do not point the app
+          at a broker on an untrusted network without a tunnel.
+        * No storage permissions. The vault lives in the app's private dir.
+    -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application
+        android:name=".DigitalKeysApp"
+        android:allowBackup="false"
+        android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Digital Keys"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        tools:targetApi="31">
+
+        <!--
+          Approval gate. Launched from the autofill IntentSender and from the
+          broker's agent flow. Shows WHO is asking (package / origin), WHICH
+          record, and the destination, then demands a biometric. Exported =
+          false: only this app (via explicit intents) can start it.
+        -->
+        <activity
+            android:name=".autofill.ApproveActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Main screen: status, vault import/export, provider picker. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Digital Keys"
+            android:launchMode="singleTop"
+            android:configChanges="keyboardHidden|orientation|screenSize|screenLayout|uiMode">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          The system-wide integration. Android calls this when any app shows
+          a credential field, IF the user has picked Digital Keys as the
+          autofill service in Settings -> Passwords & autofill.
+
+          Returns LABELS ONLY. No secret is ever placed in a FillResponse:
+          the plaintext exists only after ApproveActivity's biometric passes.
+          See VaultAutofillService.kt.
+        -->
+        <service
+            android:name=".autofill.VaultAutofillService"
+            android:exported="true"
+            android:label="Digital Keys"
+            android:permission="android.permission.BIND_AUTOFILL_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.autofill.AutofillService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.autofill"
+                android:resource="@xml/autofill_service" />
+        </service>
+    </application>
+</manifest>

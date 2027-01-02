@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Digital Keys — data extraction rules (Android 12+).
+
+  Excludes BOTH cloud backup and device-to-device transfer of the vault.
+  Belt and braces on top of android:allowBackup="false": the rules file
+  governs the modern BackupTransport, and it is the mechanism a reviewer
+  will look for.
+
+  The `oauth/` token bridge files live beside the vault and get the same
+  treatment automatically (same private dir).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- nothing -->
+    </cloud-backup>
+    <device-transfer>
+        <!-- nothing -->
+    </device-transfer>
+</data-extraction-rules>

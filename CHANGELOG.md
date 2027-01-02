@@ -4,6 +4,41 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **Android client** (`android/`): Autofill service, per-use biometric approval gate,
+  Keystore/StrongBox-wrapped passphrase, broker bridge. Built by CI
+  (`.github/workflows/android.yml`) as a debug APK artifact.
+- **`POST /v1/reveal`** — control-channel-only route that hands one record's plaintext to
+  the Autofill flow. Bearer token + vault passphrase + per-record origin allowlist.
+- **`Record.allowed_origins`** — exact-match allowlist per record, persisted in the vault.
+- **`dk connect`** — prints the control URL and token the Android app needs.
+- **`dk serve --control-port N`** — pin the TCP control port (defaults to 8788 when TCP is chosen).
+- **`dk serve --persist-token`** — keep the control token across restarts so the Android app's
+  saved token keeps working (the default still rotates it every run).
+- **`install-termux.sh`** — CLI + broker inside Termux.
+- `tests/test_reveal.py` — 8 tests for the reveal route and the allowlist.
+
+### Fixed
+- `/v1/providers` and `/v1/health` are now served on the control listener too — the Android
+  Autofill service was getting 404s and never offered a single record.
+- `/v1/reveal` refused an empty `origin` (it used to return the secret through the
+  `approve_new_origin` branch without recording any approval).
+- Browser fields use the **web domain** as their origin; the package name alone would have
+  trusted every site in Chrome once Chrome was approved.
+- The approval screen is told whether an origin is already allowlisted instead of warning
+  on every fill.
+- Origin strings are now `app:<package>` for apps and `web:<domain>` for browser fields
+  (they used to be the bare package name). Existing allowlist entries in the old form no
+  longer match and will be re-approved once.
+- Android: `INTERNET` permission declared (Android requires it even for loopback sockets)
+  and cleartext HTTP allowed for the local broker.
+- Android: passphrase wrap goes through `BiometricPrompt` — an auth-per-use Keystore key
+  cannot encrypt without a fresh authentication.
+- F1: `pytest tests/` now runs the 17 agent-flow checks (shim).
+- F2: `autofill.sh` no longer echoes a secret to stdout when no clipboard tool exists.
+
 ## [2.0.0] — 2026-10-26
 
 The **Digital Keys** release. A full rename from Highline Vault, with a deliberate

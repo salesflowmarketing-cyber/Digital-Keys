@@ -96,6 +96,36 @@ class Record:
     # Per-record flags the user controls.
     agent_capable: bool = True
     favourite: bool = False
+    # Per-record origin allowlist for AUTOFILL (Android) and, in future, the
+    # broker. Each entry is either an Android package name ("com.example.app")
+    # or a web origin ("https://example.com"). An empty list means "nothing is
+    # pre-approved": every fill for this record requires a fresh human
+    # approval, and the user can then add the origin. Approving "GitHub" once
+    # must never mean a phishing clone of GitHub gets it next time.
+    #
+    # This field is additive and backward compatible: records written before
+    # it existed deserialize with an empty list. See docs/ANDROID_PLAN.md,
+    # "Per-credential app allowlist (a real requirement, not optional)".
+    allowed_origins: list[str] | None = None
+
+    def __post_init__(self) -> None:
+        # Normalise once so every consumer can assume a real list.
+        if self.allowed_origins is None:
+            self.allowed_origins = []
+        elif isinstance(self.allowed_origins, str):
+            # Tolerate a single origin stored bare (defensive; put() writes a list).
+            self.allowed_origins = [self.allowed_origins]
+
+    def is_origin_allowed(self, origin: str) -> bool:
+        """True only if `origin` is on this record's allowlist. Exact match.
+
+        No wildcards, no suffix matching: a suffix match is how a phishing
+        clone (`evil-github.com`) inherits trust. Approval is per-origin,
+        stored explicitly, and removable by editing the record.
+        """
+        if not origin:
+            return False
+        return origin in (self.allowed_origins or [])
 
     def public_view(self) -> dict:
         """

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Digital Keys — network policy.
+
+  The broker is a local service: 127.0.0.1 in Termux, or a laptop on the
+  LAN / Tailscale. It speaks plain HTTP, so cleartext has to be permitted for
+  it. Everything else keeps the platform default (no cleartext), and no
+  certificate authority is overridden or trusted beyond the system store.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

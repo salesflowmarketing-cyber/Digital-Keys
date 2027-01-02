@@ -80,12 +80,15 @@ except: print('')
     fi
     
     if [ -n "$SECRET" ]; then
-        echo -n "$SECRET" | xclip -selection clipboard 2>/dev/null || \
-        echo -n "$SECRET" | xsel -b 2>/dev/null || \
-        echo -n "$SECRET" | wl-copy 2>/dev/null || {
-            warn "No clipboard tool found (install xclip, xsel, or wl-clipboard)"
-            echo "$SECRET"
-        }
+        if   echo -n "$SECRET" | xclip -selection clipboard 2>/dev/null; then :
+        elif echo -n "$SECRET" | xsel -b 2>/dev/null;                 then :
+        elif echo -n "$SECRET" | wl-copy 2>/dev/null;                 then :
+        else
+            warn "No clipboard tool found — install one of: xclip, xsel, wl-clipboard"
+            warn "Refusing to print the secret to stdout."
+            SECRET=""
+            return 1
+        fi
         say "Copied to clipboard!"
     else
         warn "Could not retrieve credential. Check passphrase or UI server."

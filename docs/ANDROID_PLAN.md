@@ -1,8 +1,8 @@
 # Digital Keys on Android
 
-Status: **plan only — nothing built yet.** This document exists so the Android
-client is designed against the same vault format and broker protocol as the
-Linux one, instead of being retrofitted later.
+Status: **implemented** — see `android/README.md` for what exists and how it is
+built. This document is kept as the design record: the constraints it names
+(what Autofill can and cannot promise, why the broker is shared) still hold.
 
 ## The hard constraint, stated honestly
 
