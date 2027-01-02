@@ -309,6 +309,11 @@ def cmd_serve(args) -> int:
     except (AttributeError, ValueError):
         pass
 
+    # A TCP control listener with an ephemeral port changes URL on every
+    # restart; default it to 8788 so the Android app's saved URL survives.
+    if args.control_port is None and args.control_transport == "tcp":
+        args.control_port = 8788
+
     v = open_vault(args)
     passphrase = ask_passphrase("Vault passphrase (held for this session): ")
 
@@ -586,7 +591,7 @@ def build_parser() -> argparse.ArgumentParser:
     sv.add_argument(
         "--control-port",
         type=int,
-        default=0,
+        default=None,
         help="fixed port for the TCP control listener (default: an ephemeral port, "
         "which changes on every restart — pin it so the Android app's URL survives)",
     )

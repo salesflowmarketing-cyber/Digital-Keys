@@ -41,7 +41,12 @@ class BrokerBridge(
 
     fun health(): Result = call("GET", "/v1/health")
 
-    fun providers(): Result = call("GET", "/v1/providers")
+    /**
+     * Record metadata for the Autofill picker. On the control listener this
+     * route is token-gated (same payload the agent listener serves, plus the
+     * per-record allowlist), so the control credential goes with it.
+     */
+    fun providers(): Result = call("GET", "/v1/providers", control = true)
 
     /**
      * Brokered request. [path] MUST be relative — the broker refuses

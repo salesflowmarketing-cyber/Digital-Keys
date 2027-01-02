@@ -63,6 +63,6 @@ class BrokerConfigStore(context: Context) {
         private const val KEY_BROKER_URL = "broker_url"
         private const val KEY_CONTROL_TOKEN = "control_token"
         private const val KEY_WRAPPED_PASSPHRASE = "wrapped_passphrase"
-        const val DEFAULT_BROKER_URL = "http://127.0.0.1:8787"
+        const val DEFAULT_BROKER_URL = "http://127.0.0.1:8788"
     }
 }

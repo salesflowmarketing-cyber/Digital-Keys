@@ -22,7 +22,7 @@ import app.digitalkeys.broker.BrokerConfigStore
  *
  * Responsibilities (only these — the vault itself is owned by the Python
  * broker):
- *   1. Point at the broker (default http://127.0.0.1:8787).
+ *   1. Point at the broker (default http://127.0.0.1:8788 — the control port).
  *   2. Store the control token the operator minted with `dk token show`.
  *   3. Wrap the vault passphrase under the Keystore key (one-time setup,
  *      requires a biometric so the wrap is bound to a real finger).
@@ -56,7 +56,7 @@ class MainActivity : FragmentActivity() {
         root.addView(status)
 
         root.addView(TextView(this).apply { text = "\nBroker URL — the control port printed by `dk connect`" })
-        urlField = EditText(this).apply { setText(store.brokerUrl); hint = "http://127.0.0.1:8787" }
+        urlField = EditText(this).apply { setText(store.brokerUrl); hint = "http://127.0.0.1:8788" }
         root.addView(urlField)
 
         root.addView(TextView(this).apply { text = "\nControl token — also printed by `dk connect`" })

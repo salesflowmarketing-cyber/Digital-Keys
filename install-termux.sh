@@ -28,7 +28,7 @@ say "installing system packages"
 # python-cryptography is a Termux package (prebuilt); argon2-cffi has no
 # Termux package and compiles through cffi, which needs clang + libffi.
 pkg update -y >/dev/null 2>&1 || warn "pkg update failed — continuing with what is installed"
-pkg install -y python python-cryptography clang libffi binutils openssl \
+pkg install -y python python-cryptography clang libffi binutils openssl pkg-config \
   || die "pkg install failed"
 
 say "installing Digital Keys (no [gui] extra — there is no Tk on Android)"
@@ -46,7 +46,7 @@ cat <<'NEXT'
 Next:
   1. dk init                      # create the vault (~/.local/share/digital-keys/vault.json)
   2. dk add --label "GitHub" --provider github --kind api_key --category dev --secret "ghp_..."
-  3. dk serve --control-transport tcp     # leave it running; note the control port
+  3. dk serve --control-transport tcp     # control port defaults to 8788
   4. dk connect                   # in a second Termux session: URL + control token
   5. Paste both into the Digital Keys app, then wrap the passphrase with your fingerprint.
 
