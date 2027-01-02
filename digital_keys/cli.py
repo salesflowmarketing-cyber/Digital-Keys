@@ -334,6 +334,7 @@ def cmd_serve(args) -> int:
             control_transport=args.control_transport,
             lockdown=args.lockdown,
             control_port=getattr(args, "control_port", 0) or 0,
+            persist_token=getattr(args, "persist_token", False),
         )
     except Denied as exc:
         print(f"Cannot start broker: {exc}", file=sys.stderr)
@@ -594,6 +595,12 @@ def build_parser() -> argparse.ArgumentParser:
         default=None,
         help="fixed port for the TCP control listener (default: an ephemeral port, "
         "which changes on every restart — pin it so the Android app's URL survives)",
+    )
+    sv.add_argument(
+        "--persist-token",
+        action="store_true",
+        help="reuse the stored control token across restarts instead of minting a new "
+        "one (convenient for the Android app; the default rotation is stricter)",
     )
     sv.add_argument(
         "--lockdown",

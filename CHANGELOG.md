@@ -14,7 +14,9 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   the Autofill flow. Bearer token + vault passphrase + per-record origin allowlist.
 - **`Record.allowed_origins`** — exact-match allowlist per record, persisted in the vault.
 - **`dk connect`** — prints the control URL and token the Android app needs.
-- **`dk serve --control-port N`** — pin the TCP control port so the app's URL survives restarts.
+- **`dk serve --control-port N`** — pin the TCP control port (defaults to 8788 when TCP is chosen).
+- **`dk serve --persist-token`** — keep the control token across restarts so the Android app's
+  saved token keeps working (the default still rotates it every run).
 - **`install-termux.sh`** — CLI + broker inside Termux.
 - `tests/test_reveal.py` — 8 tests for the reveal route and the allowlist.
 

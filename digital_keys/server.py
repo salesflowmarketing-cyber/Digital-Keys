@@ -640,6 +640,7 @@ class BrokerRuntime:
         control_transport: str = "auto",
         lockdown: bool = False,
         control_port: int = 0,
+        persist_token: bool = False,
     ):
         self.dispatcher = Dispatcher(config)
         self.ratelimiter = RateLimiter()
@@ -679,7 +680,10 @@ class BrokerRuntime:
             self.control = UnixControlServer(path, self.dispatcher, self.ratelimiter, passphrase_fn)
             self.control_mode = "unix"
         elif want == "tcp":
-            self.token = control.mint_token()
+            # Rotating per run is the default: a token captured from an old
+            # run is worthless. --persist-token keeps the stored one instead,
+            # so a phone that already holds it survives a broker restart.
+            self.token = (control.load_token() if persist_token else None) or control.mint_token()
             self.control = TCPControlServer(
                 self.dispatcher, self.ratelimiter, passphrase_fn, "127.0.0.1", control_port
             )

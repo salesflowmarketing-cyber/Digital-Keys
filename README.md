@@ -145,7 +145,7 @@ talking to the same Python broker over loopback. See
 bash install-termux.sh
 dk init
 dk add --label "GitHub" --provider github --kind api_key --category dev --secret "ghp_..."
-dk serve --control-transport tcp        # control port 8788 — the app's default URL
+dk serve --control-transport tcp --persist-token   # control port 8788, token survives restarts
 
 # in another Termux session — what the app needs
 dk connect                              # broker URL + control token
